@@ -27,7 +27,7 @@ diagram_style: outline
 
 In early 2026 engineers reached Quillmere Retail Group's Linux servers through four bastion hosts with shared accounts. An audit found about 2,300 public keys in authorized key files on those servers; about 310 belonged to former staff or contractors [@ima-handbook-2-5]. Nobody could say which person had opened which session, and removing a leaver meant finding their key on every server.
 
-The servers sit in four places: about 450 in the primary cloud, about 830 Linux and Windows servers in the data centre, 260 in the stores and about 40 in the colocation site [@ima-handbook-2-6]. The landing zone already denies inbound SSH from the internet, and the data centre servers will retire within three years [@ima-handbook-2-6]. How should engineers reach servers in each place, without shared accounts and without keys that outlive the person who holds them?
+The servers sit in four places: about 450 in the primary cloud, about 1,190 in the data centre, 260 in the stores and about 140 in the colocation site [@ima-handbook-2-6]. About 830 of the data centre servers run Linux and the rest Windows Server [@ima-handbook-2-1]. The landing zone already denies inbound SSH from the internet, and the data centre servers will retire within three years [@ima-handbook-2-6]. How should engineers reach servers in each place, without shared accounts and without keys that outlive the person who holds them?
 
 <!-- standards -->
 
@@ -53,9 +53,9 @@ Chosen option: "Managed sessions in the cloud, SSH certificates elsewhere", beca
 | Place | Servers | Method | Inbound SSH after |
 | :--- | :--- | :--- | :--- |
 | Primary cloud | About 450 | Provider managed sessions | Closed |
-| Data centre | About 830 Linux and Windows | SSH certificates with an 8-hour lifetime; remote desktop gateway for Windows | From the management network only |
+| Data centre | About 1,190: about 830 Linux, the rest Windows | SSH certificates with an 8-hour lifetime; remote desktop gateway for Windows | From the management network only |
 | Stores | 260 | SSH certificates through the store management service | From the management network only |
-| Colocation | About 40 | SSH certificates | From the management network only |
+| Colocation | About 140 | SSH certificates | From the management network only |
 
 : Method by place [@ima-handbook-2-6] {#tbl-methods}
 

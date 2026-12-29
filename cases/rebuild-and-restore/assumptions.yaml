@@ -25,7 +25,7 @@ assumptions:
     why: "The handbook gives the scope, the objective, the steps and times of the two drills, the backups and the test cadence; it says later drills stayed below three hours."
     status: proposed
   - id: review-additions
-    value: "the break-glass pause of two working days; one agent per sandbox cluster; the broker's RPO justified by republishing from the replenishment database; the search index rebuilt with snapshots to shorten the rebuild; the MTPD of the broker and catalogue"
+    value: "the break-glass pause of two working days; one agent per sandbox cluster; the broker's RPO justified by republishing from the replenishment database; the MTPD of the broker and catalogue"
     used_in: [adr, bcdr]
-    why: "The handbook gives one agent per cluster, the write-back within two working days and the search engine rebuilt from source data."
+    why: "The handbook gives one agent per cluster, the write-back within two working days and the product search index rebuilt from source data."
     status: proposed

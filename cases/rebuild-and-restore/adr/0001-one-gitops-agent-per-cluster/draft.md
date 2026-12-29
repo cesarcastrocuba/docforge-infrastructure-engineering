@@ -26,7 +26,7 @@ diagram_style: outline
 
 In September 2026, when the shared clusters were rebuilt with their final address plan, the Kubernetes platform team installed one GitOps agent in the non-production cluster of the primary region and pointed it at all four shared clusters [@rr-handbook-9-1] [@rr-assumptions]. Within a month it reverted about 40 changes that engineers had made by hand during incidents and load tests [@rr-handbook-9-1]. GitOps was working; the question was how to run it for 2027.
 
-Two more clusters arrive with the data and AI platforms, and the 220 store clusters are still configured by a script per store [@rr-handbook-13-5] [@rr-assumptions]. The central agent holds administrator credentials for production clusters in a non-production cluster, and when it stops, no cluster is reconciled. Where should the agents run, and how should a change reach production?
+Two more clusters arrive with the data and AI platforms. The store clusters, in 12 pilot stores now and in all 220 stores by 2028, are configured by a script per store [@rr-handbook-13-5] [@rr-assumptions]. The central agent holds administrator credentials for production clusters in a non-production cluster, and when it stops, no cluster is reconciled. Where should the agents run, and how should a change reach production?
 
 <!-- standards -->
 
@@ -36,7 +36,7 @@ Two more clusters arrive with the data and AI platforms, and the 220 store clust
 - No production credentials outside production [@rr-assumptions].
 - A change to a shared add-on reaches primary production last, after it has run elsewhere [@rr-handbook-9-3].
 - Six engineers run the platform; the agents themselves must be cheap to operate [@rr-handbook-1-6] [@rr-assumptions].
-- 220 store clusters behind store links that can be offline for hours [@rr-handbook-13-5].
+- Up to 220 store clusters behind store links that can be offline for hours [@rr-handbook-13-5].
 
 # Considered Options {#sec-options}
 
@@ -57,7 +57,7 @@ Chosen option: "One agent per cluster, pulling from Git, and a fleet tool for th
 : The options compared [@rr-handbook-9-2] [@rr-assumptions] {#tbl-options}
 
 - **Regional clusters.** One agent in each of the four shared and two dedicated clusters, pulling from the platform repository with read-only access [@rr-handbook-9-2].
-- **Store clusters.** The fleet tool applies the same repositories to the 220 store clusters in waves by country; a store that is offline catches up when its link returns [@rr-handbook-9-2] [@rr-handbook-13-5].
+- **Store clusters.** The fleet tool applies the same repositories to the store clusters, up to 220, in waves by country; a store that is offline catches up when its link returns [@rr-handbook-9-2] [@rr-handbook-13-5].
 - **Promotion.** Shared add-ons move through four folders: sandbox, non-production, production in the second region and production in the primary region. Each step waits 24 hours without new alerts [@rr-handbook-9-3]. @fig-promotion shows the path.
 - **Emergency changes.** Break-glass access stays for incidents. A break-glass change pauses the agent's sync for that resource; the pause expires after two working days, by when the change is written back to Git or the agent restores what Git says [@rr-handbook-9-5] [@rr-assumptions].
 

@@ -40,7 +40,7 @@ document_control:
 
 # Scope and Context {#sec-scope_and_context}
 
-Quillmere Retail Group's four shared clusters, production and non-production in each EU region, run about 180 services from 14 delivery teams on a managed Kubernetes service [@rr-handbook-10-1] [@rr-handbook-11-1]. This plan covers the shared production cluster of the primary region, which carries most of them, and its restore into the second region. The objective for a regional loss is 4 hours [@rr-handbook-12-6].
+Quillmere Retail Group's four shared clusters, production and non-production in each EU region, run about 180 services from nine of the 14 delivery teams on a managed Kubernetes service [@rr-handbook-10-1] [@rr-handbook-11-1]. This plan covers the shared production cluster of the primary region, which carries most of them, and its restore into the second region. The objective for a regional loss is 4 hours [@rr-handbook-12-6].
 
 The order platform runs in the same cluster but has its own warm standby in the second region and its own continuity plan; it is out of scope here [@rr-handbook-12-6]. So are the managed databases, which have their own backups [@rr-handbook-12-2]. What remains is 31 namespaces, 9 of them with persistent data, about 2.4 TB [@rr-handbook-12-6].
 
@@ -77,7 +77,7 @@ The store replenishment service sets the plan's most visible deadline. Without i
 
 The strategy is backup and restore. A warm standby of the whole shared cluster would double its cost for services whose tolerances allow a restore [@rr-assumptions]. The backup tool copies cluster objects and volume snapshots daily to the vault, immutable for 35 days [@rr-handbook-12-3]. The cluster itself is not backed up: it is rebuilt from code, and its add-ons are synced from Git [@rr-handbook-12-6].
 
-The three storage classes, zonal standard, zonal fast and regional replicated, all have snapshot copies in the second region since November 2027 [@rr-handbook-12-1] [@rr-handbook-12-6]. The message broker runs three replicas and is restored from its volumes; its 24-hour RPO is acceptable because the replenishment service republishes the day's orders to stores from its own database after a restore [@rr-assumptions]. The search engine's index is rebuilt from its source data rather than restored; its snapshots are kept only to shorten that rebuild, which is why it is listed with the restored services [@rr-handbook-12-2] [@rr-assumptions].
+The three storage classes, zonal standard, zonal fast and regional replicated, all have snapshot copies in the second region since November 2027 [@rr-handbook-12-1] [@rr-handbook-12-6]. The message broker runs three replicas and is restored from its volumes; its 24-hour RPO is acceptable because the replenishment service republishes the day's orders to stores from its own database after a restore [@rr-assumptions]. Product search is not in the cluster: it is a managed service, and its index is rebuilt from source data in recovery [@rr-handbook-12-2].
 
 @fig-restore shows the restore in the order the first drill taught.
 

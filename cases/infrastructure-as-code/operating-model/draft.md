@@ -116,7 +116,7 @@ steps: ["Year 0 groups", "Year 1 teams"]
 series: [{label: "Servers", counts: [10, 3]}, {label: "Network", counts: [8, 6]}, {label: "Cloud and platform", counts: [6, 7]}, {label: "Store, edge, tooling", counts: [0, 8]}]
 ```
 
-**Working as code.** Every product is defined in code and changed through review and a pipeline [@iac-handbook-1-4]. From 2027 the pipeline is the only writer to production accounts; engineers keep read access and elevate through break-glass roles for incidents [@iac-handbook-1-4]. Every infrastructure repository has a development container with the same pinned tools as the pipeline runners [@iac-handbook-1-3].
+**Working as code.** Every product is defined in code and changed through review and a pipeline [@iac-handbook-1-4]. From May 2027 the pipeline is the only writer to production accounts; engineers keep read access and elevate through break-glass roles for incidents [@iac-handbook-1-4]. Every infrastructure repository has a development container with the same pinned tools as the pipeline runners [@iac-handbook-1-3].
 
 **Toil, measured and capped.** Before choosing what to automate, every engineer recorded manual work for two weeks [@iac-handbook-1-6]. The three largest sources became the first automation targets: account vending, certificate renewal and image rebuilds. Toil is capped at half of each engineer's time; above the cap, the team's product work stops until automation brings it back [@iac-handbook-1-6].
 
@@ -155,21 +155,21 @@ flows:
 The changes ran in three steps [@iac-assumptions]:
 
 1. **January to March 2026: teams and measures.** Teams formed with their owners; two weeks of toil measurement; one default infrastructure tool; the landing zone, module library and shared network repositories created [@iac-handbook-5-3] [@iac-handbook-6-1].
-2. **March 2026 to April 2027: code and self-service.** Account vending from a pull request, live in April 2026; the import of the 31 existing accounts in four batches; certificate renewal automated; development containers in every repository [@iac-handbook-6-6] [@iac-handbook-5-6].
-3. **From January 2027: pipeline only.** Console write access, removed account by account as each batch finished from April 2026, is gone everywhere; the pipeline becomes the only writer to production [@iac-handbook-1-4].
+2. **March 2026 to April 2027: code and self-service.** Account vending from a pull request, live in April 2026; the import of the 31 existing accounts in four batches; certificate renewal automated [@iac-handbook-6-6] [@iac-handbook-5-6].
+3. **From May 2027: pipeline only.** From April 2026 console write access was removed for each account on the day its code was merged. It was gone everywhere on 30 April 2027. The pipeline is the only writer to production [@iac-handbook-1-4]. Development containers reached every repository during 2027 [@iac-handbook-1-3].
 
-**The July 2026 outage.** On 16 July 2026 a store network change by the network team broke the store edge clusters' access to the registry. The outage lasted 2 hours 10 minutes in 31 stores, which sold through offline tills [@iac-handbook-1-6]. The store and edge team was paged within minutes, but could not see the change or run its rollback; the network on-call found it. Version 1.1 added the responsibility tables, read access to changes for the teams they can break, and the edge review of store network changes.
+**The July 2026 outage.** On 16 July 2026 a store network change broke the store edge clusters' access to the registry. The network team had requested it, and the managed service provider applied it. The outage lasted 2 hours 10 minutes in the 12 pilot stores, which sold through offline tills [@iac-handbook-1-6]. The store and edge team was paged within minutes, but could not see the change or run its rollback; the network on-call found it. Version 1.1 added the responsibility tables, read access to changes for the teams they can break, and the edge review of store network changes.
 
 # Governance {#sec-governance}
 
 The head of infrastructure owns the model and reviews it every year with the team leads. Four measures are reported every quarter to the chief information officer, with toil by team [@iac-handbook-1-5]:
 
-| Measure | Year 0 | Target in 1.0 | Year 3 (2028) |
+| Measure | Year 0 | Targets in 1.0 (year 1 / year 3) | Year 3 (2028) |
 | :--- | :--- | :--- | :--- |
-| Lead time for a new account | Two to three weeks | Under one day | Within an hour of approval [@iac-handbook-6-6] |
-| Cloud resources from code | About 60 % | About 90 % by end of 2027 | About 97 %; the rest documented exceptions [@iac-handbook-1-2] |
-| Infrastructure change failure rate | About 14 % | Under 7 % | About 5 % [@iac-handbook-1-5] |
-| Toil | About 55 % | Below the cap of half | About 30 % [@iac-handbook-1-6] |
+| Lead time for a new account | Two to three weeks | Under one day | Under an hour for non-production; one day for production, after security review [@iac-handbook-6-6] |
+| Cloud resources from code | About 60 %, much of it scripts or code without remote state | About 90 % by end of 2027 | About 97 %; the rest documented exceptions [@iac-handbook-1-2] |
+| Infrastructure change failure rate | About 14 % | Under 7 % / about 5 % | About 5 % [@iac-handbook-1-5] |
+| Toil | About 55 % | Below the cap of half / about 30 % | About 30 % [@iac-handbook-1-6] |
 
 : Measures of the model {#tbl-measures}
 

@@ -17,10 +17,11 @@ Engineering Handbook* named in brackets; figures marked *(assumed)* are illustra
 
 Quillmere Retail Group runs four shared Kubernetes clusters, production and non-production in each of
 two EU regions, and two dedicated clusters for its data and AI platforms, on a managed Kubernetes
-service *(handbook 10.1)*. The shared clusters serve about 180 services from 14 delivery teams
+service *(handbook 10.1)*. The shared clusters serve about 180 services from nine of the 14 delivery teams
 *(handbook 11.1)*. The order platform, the largest tenant, has its own warm standby in the second region
-(cloud and network architecture cases). 220 store clusters run a lightweight distribution on one node
-each, two in the 12 largest stores *(handbook 13.5)*.
+(cloud and network architecture cases). Store clusters run a lightweight distribution on one node
+each, two in the 12 largest stores: 12 pilot stores in 2026, about 150 at the end of 2027 and all 220 in
+2028 *(handbook 13.5; enterprise cloud strategy cases)*.
 
 ## 2. Business context and drivers
 
@@ -31,8 +32,9 @@ each, two in the 12 largest stores *(handbook 13.5)*.
   manual steps *(handbook 9.4)*.
 - **A regional objective.** Recovery of the shared production cluster in the second region within 4
   hours *(handbook 12.6)*.
-- **Data in the clusters.** A message broker with three replicas and a search engine run in the shared
-  clusters; the order database stays on a managed service *(handbook 12.2)*.
+- **Data in the clusters.** A message broker with three replicas runs in the shared clusters; product
+  search uses 12 virtual machines until month 20, then a managed search service, and the order database
+  stays on a managed service *(handbook 12.2)*.
 
 ## 3. Current state
 
@@ -76,7 +78,7 @@ operations case of this site).
 | Kubernetes platform team lead | Clusters that match Git and can be rebuilt | Owns the GitOps model and the restore plan (A) |
 | Order platform team lead | A test environment that is like production | Owns the rebuild with the platform team (R) |
 | Resilience lead | Proof of rebuild and restore | Consulted; receives results (C) |
-| Store and edge team lead | 220 store clusters | Consulted on the fleet tool (C) |
+| Store and edge team lead | Store clusters, all 220 by 2028 | Consulted on the fleet tool (C) |
 | Risk team | Restore results | Informed (I) |
 | Security architecture | No standing write access to clusters | Approves break-glass rules (A) |
 

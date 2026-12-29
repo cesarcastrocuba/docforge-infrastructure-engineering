@@ -24,8 +24,10 @@ colocation site, the cloud and the stores *(handbook 1.6)*.
 
 - **A migration that needs accounts quickly.** The exit waves need new cloud accounts every month, and
   a new account takes two to three weeks and four tickets *(handbook 6.6)*.
-- **Hand-made cloud resources.** About 40 % of the cloud resources in the 31 hand-built accounts were created in
-  consoles, some without an owner tag, and production cannot stop for rebuilds *(handbook 5.6)*.
+- **Hand-made cloud resources.** About 40 % of the retailer's cloud resources were created in consoles,
+  almost all in the 31 accounts built before the landing zone; the rest of those accounts came from
+  scripts or early declarative code without shared state. Some have no owner tag, and production cannot
+  stop for rebuilds *(handbook 5.6)*.
 - **Toil.** Engineers spend about 55 % of their time on manual tasks: account requests, certificate
   renewals and server patching *(handbook 1.1)*.
 - **Changes that fail.** About 14 % of infrastructure changes fail or need a second attempt *(handbook
@@ -37,7 +39,7 @@ colocation site, the cloud and the stores *(handbook 1.6)*.
 | --- | --- |
 | Organization | Three groups, servers, network and cloud, taking work by ticket *(handbook 1.6)* |
 | Methods | Consoles, shell scripts and declarative code for a few accounts, side by side *(handbook 5.1)* |
-| Cloud resources | About 7,400 in 31 accounts; about 40 % made by hand *(handbook 5.6; total from the batch table)* |
+| Cloud resources | About 7,400 in the 31 hand-built accounts, which hold almost all of the 40 % made by hand *(handbook 5.6; total from the batch table)* |
 | Accounts | Two to three weeks and four tickets each; about 15 more expected a year *(handbook 6.6)* |
 | Addresses | Allocated by the network team in a spreadsheet *(handbook 6.6)* |
 
@@ -62,7 +64,7 @@ every change goes through review and a pipeline?*
 **In scope:** the infrastructure teams and their responsibilities; the import or rebuild of every
 resource in the 31 hand-built accounts (the other 11 of the 42 came from the landing zone's early code); account vending from the landing zone repository.
 
-**Out of scope:** the landing zone's design and its guardrails (the enterprise cloud strategy cases),
+**Out of scope:** the landing zone's design and its guardrail policies (the enterprise cloud strategy cases),
 base images and administrative access (the images and access case of this site), the data centre
 servers that retire with the exit.
 
@@ -75,7 +77,7 @@ servers that retire with the exit.
 | Network team lead | Address plan, hubs and store networks | Owns address allocation (R) |
 | Store and edge team lead | Store clusters that keep trading | Consulted on changes that reach stores (C) |
 | Solution teams | Accounts on time, no outage during import | Approve the batch of their own accounts (A) |
-| Head of cloud platform | The landing zone and its guardrails | Approves changes to the landing zone code (A) |
+| Head of cloud platform | The landing zone's design and guardrail policies, which the cloud foundation team builds and runs | Approves changes to the landing zone code (A) |
 | Security architecture | No standing write access to production | Consulted (C) |
 
 ## 8. Requirements
@@ -95,7 +97,8 @@ servers that retire with the exit.
 ## 10. Assumptions and open questions
 
 The calendar, the names of the accounts in the incident, the batch dates and the counts beyond the
-handbook's are illustrative; `assumptions.yaml` lists them.
+handbook's are illustrative; `assumptions.yaml` lists them. The story runs to December 2028, past this
+site's release; later events belong to the illustrative calendar.
 
 ## 11. What is asked of the engineers
 
@@ -115,24 +118,26 @@ handbook's are illustrative; `assumptions.yaml` lists them.
 
 - Import, slower and fiddly, for long-lived resources such as networks and data stores; rebuild from
   modules for simple ones *(handbook 5.6)*.
-- Console write access removed after each batch, with a break-glass path and a pull request within two
-  working days after any emergency change *(handbook 5.6)*.
+- Console write access removed for each account on the day its code is merged, with a break-glass
+  path and a pull request within two working days after any emergency change *(handbook 5.6)*.
 - A short period in which vending read addresses from a spreadsheet, before the address management
   system was connected *(handbook 6.6)*.
 
 ## What happened
 
-- **A cleaned default.** In March 2026 the first import batch removed a property that matched a provider default and
-  raised 220 DNS times to live from 300 seconds to one hour, which slowed a planned failover test *(handbook 5.6; date assumed)*.
+- **A cleaned default.** In March 2026 the first import batch removed a property believed to match a
+  provider default and raised 220 DNS times to live from 300 seconds to one hour, which slowed a planned failover test *(handbook 5.6; date assumed)*.
 - **Two accounts in one range.** In April 2026 two vending runs read the same free range; one account
   could not attach to the hub. Vending moved to atomic reservations in the address management system
   *(handbook 6.6; date assumed)*.
-- **A store outage from a network change.** In July 2026 a network change cut the store edge clusters
-  off their registry for 2 hours 10 minutes in 31 stores; the edge team could neither see nor roll back
-  the change, and the teams wrote responsibility tables *(handbook 1.6; date assumed)*.
+- **A store outage from a network change.** In July 2026 a network change, requested by the network
+  team and applied by the managed service provider, cut the store edge clusters off their registry for
+  2 hours 10 minutes in the 12 pilot stores; the edge team could neither see nor roll back the change,
+  and the teams wrote responsibility tables *(handbook 1.6; date assumed)*.
 - **The outcome.** About 90 % of cloud resources came from code at the end of 2027 and about 97 % in
-  2028; about 120 accounts were vended or rebuilt from the same code; toil fell to about 30 % and the
-  change failure rate to about 5 % *(handbook 1.5, 1.6, 5.6, 6.6)*.
+  2028. The retailer had 88 accounts in May 2027 and about 120 in 2028, all vended or brought into the
+  same code; the exit waves raised the expected 15 new accounts a year to about 30 *(assumed)*. Toil
+  fell to about 30 % and the change failure rate to about 5 % *(handbook 1.5, 1.6, 5.6, 6.6; enterprise cloud strategy cases)*.
 
 ## Provenance
 
