@@ -1,0 +1,7 @@
+id,action,type,priority,owner,due,status,ticket
+AS-01,Metrics adapter runs three replicas across zones with a disruption budget and a priority class above application pods; verified by draining the node of one replica in non-production,prevent,p0,Kubernetes platform team lead,2027-12-10,done,KP-611
+AS-02,Every pod autoscaler has CPU as a second metric so that it keeps scaling when a custom metric is missing; verified by a policy that rejects autoscalers with one custom metric only,mitigate,p0,Order platform team lead,2027-12-10,done,OP-388
+AS-03,Node consolidation paused for the order platform's node pools and the general pool that holds the scaling add-ons from mid-November to early January every year,prevent,p0,Kubernetes platform team lead,2027-12-10,done,KP-612
+AS-04,Alert when a pod autoscaler reports a missing metric for more than two minutes,detect,p1,Kubernetes platform team lead,2028-01-14,open,KP-618
+AS-05,Peak scaling tests remove one replica of every scaling dependency during the test,process,p1,Kubernetes platform team lead,2028-03-31,open,KP-620
+AS-06,Readiness review checklist asks for redundancy and disruption budgets of supporting components on the scaling path,process,p2,Kubernetes platform team lead,2028-06-30,open,KP-624

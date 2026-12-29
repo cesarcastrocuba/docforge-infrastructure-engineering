@@ -1,0 +1,5 @@
+summary: "The cluster fleet's plan for 2028: three Kubernetes upgrades in five rings, the last one through two sandbox, six regional and 220 store clusters in ten weeks; operators and add-ons owned per cluster version; and the peak changes the December 2027 freeze taught."
+section: "13.6, 13.1, 13.2, 13.3, 13.4, 13.5, 10.5"
+shows:
+  - "Work packages by quarter and plateau from a CSV file"
+  - "The five rings of an upgrade and the waves of the stores"

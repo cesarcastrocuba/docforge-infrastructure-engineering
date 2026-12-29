@@ -1,0 +1,7 @@
+id,action,type,priority,owner,due,status,ticket
+NP-01,Camera uploads in the affected store moved to 02:00 with a rate limit,mitigate,p0,Facilities lead,2028-05-11,done,FAC-77
+NP-02,Store template classifies payment traffic by application signature and destination instead of port; lab test on every router model; rolled out in waves,prevent,p0,Network team lead,2028-05-24,done,NET-512
+NP-03,Camera system installations in the 80 stores due this quarter upload at 02:00 with a rate limit by default,prevent,p0,Facilities lead,2028-05-31,done,FAC-79
+NP-04,Synthetic payment test alerts at 2 % loss in every store,detect,p1,Network team lead,2028-06-09,done,NET-515
+NP-05,New store devices need a network review before installation: bandwidth and schedule and traffic class,process,p1,Network team lead,2028-06-09,done,NET-516
+NP-06,Terminal vendor announces port or protocol changes to the network team before a firmware rollout,process,p2,Payment team lead,2028-07-31,open,PAY-233

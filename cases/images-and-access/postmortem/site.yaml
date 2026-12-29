@@ -1,0 +1,5 @@
+summary: "The first colocation servers from the new image pipeline booted without host names or network settings because the first-boot tool had no data source for the hypervisor, and the boot tests used a pre-configured network; eight servers were rebuilt by hand overnight."
+section: "7.6, 7.3, 7.4"
+shows:
+  - "Timeline and action items generated from CSV files"
+  - "A sequence of a boot test that passed and a real boot that did not"

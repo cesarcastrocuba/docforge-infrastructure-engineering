@@ -1,0 +1,6 @@
+summary: "One central GitOps agent syncing four shared clusters from the non-production cluster gives way to one agent per cluster, add-ons promoted through four folders with 24 hours between steps, a fleet tool for 220 store clusters and break-glass changes written back within two working days."
+section: "9.2, 9.1, 9.3, 9.5"
+shows:
+  - "Options compared on blast radius, credentials and operating work"
+  - "The promotion of an add-on through four folders"
+  - "A decision confirmed a year later, with the appended note"

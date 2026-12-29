@@ -1,0 +1,5 @@
+summary: "Four months after the AI platform team began serving an open-weight model for product translation: cost about 45 % of the catalogue model, quality 4.2 against 4.3, and a recommendation to keep it for batch work and leave customer-facing models on the catalogue."
+section: "21.6, 21.4, 21.5, 21.2"
+shows:
+  - "A scoring matrix generated from a CSV file"
+  - "Measured results of four months in service instead of vendor claims"

@@ -1,0 +1,6 @@
+summary: "About 7,400 hand-made or scripted resources in 31 cloud accounts are imported or rebuilt as code in four batches without stopping production; a cleaned default lengthens 220 DNS times to live, and imported resources keep every property until a plan shows no changes."
+section: "5.6, 5.2, 5.3, 6.1, 6.4"
+shows:
+  - "Batches of accounts with import, rebuild or retirement per kind of resource, from a CSV file"
+  - "The loop that turns one account into code, ending with a plan that shows no changes"
+  - "How a cleaned default reached 220 DNS records"

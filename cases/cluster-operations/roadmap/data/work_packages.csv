@@ -1,0 +1,10 @@
+id,name,plateau,start,end,depends_on,owner
+WP-01,Add-on sets pinned per cluster version: 16 regional and 7 store add-ons in one Git folder per version,T1 The fleet as code,2028-Q1,2028-Q1,,Kubernetes platform team lead
+WP-02,Named owner and upgrade rule for each of the 14 operators,T1 The fleet as code,2028-Q1,2028-Q1,,Kubernetes platform team lead
+WP-03,First upgrade of 2028 through the five rings,T1 The fleet as code,2028-Q1,2028-Q1,WP-01,Kubernetes platform team lead
+WP-04,Controller for queues and buckets allowed in development accounts only,T2 Upgrades without heroics,2028-Q1,2028-Q2,WP-02,Cloud foundation team lead
+WP-05,Second upgrade of 2028; services that block node drains fixed in ring 1,T2 Upgrades without heroics,2028-Q2,2028-Q2,WP-03,Kubernetes platform team lead
+WP-06,Canary node pool for 72 hours before a node image reaches production,T2 Upgrades without heroics,2028-Q3,2028-Q3,,Kubernetes platform team lead
+WP-07,Third upgrade: 2 sandbox and 6 regional clusters and 220 store clusters in ten weeks,T3 A peak-ready fleet,2028-Q3,2028-Q4,WP-05,Kubernetes platform team lead
+WP-08,Disk space check and image clean-up before every store upgrade,T3 A peak-ready fleet,2028-Q4,2028-Q4,WP-07,Store and edge team lead
+WP-09,Peak changes: consolidation paused for the order platform and scaling dependencies tested by removing replicas,T3 A peak-ready fleet,2028-Q4,2028-Q4,,Order platform team lead

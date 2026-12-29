@@ -1,0 +1,5 @@
+summary: "On the busiest morning of December 2027, node consolidation replaced the node that held the only metrics adapter replica; the order platform's web pods stayed at 24 for 35 minutes, checkout reached 2.1 seconds and about 3 % of checkouts were abandoned, with headroom free the whole time."
+section: "11.6, 11.4, 11.5"
+shows:
+  - "Timeline and action items generated from CSV files"
+  - "A sequence of an autoscaler that kept its count when its only metric disappeared"

@@ -1,0 +1,5 @@
+summary: "Two account vending runs read the same free range from the address spreadsheet at the same minute; the second account could not attach to the hub. Reservations move to the address management system's API and runs are serialized."
+section: "6.6, 6.5, 16.1"
+shows:
+  - "Timeline and action items generated from CSV files"
+  - "A sequence of two pipeline runs reading one free range"

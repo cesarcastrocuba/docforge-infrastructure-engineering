@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: agents-and-models
+assumptions:
+  - id: calendar
+    value: "year 2 = 2027, year 3 = 2028, month N = N months after December 2025; sandbox architecture 1.0 on 23 February 2027, 1.1 on 14 September 2027 and 1.2 on 25 January 2028; security test in August 2027 (month 20); infrastructure agent pilot from January 2028; translation service live on 4 January 2028, first Monday batch on 10 January, evaluation on 16 May 2028; queue incident on Tuesday 18 April 2028 (month 28), postmortem on 5 May 2028"
+    used_in: [case, reference-arch, postmortem, tech-eval]
+    why: "The handbook gives year 2 for the sandbox service, month 20 for the security test, year 3 for the agent pilot and the translation service, month 28 for the queue incident and month 4 of the translation service for its results."
+    status: proposed
+  - id: sandbox-design
+    value: "ordinary containers on the build cluster before the sandbox service; the January 2028 date for about 4,000 sandboxes a working day; an average task of about 15 minutes and about 100 busy sandboxes over a ten-hour day; the one-minute wait target; added services per agent with the security architect's approval; security tests twice a year; the review each January"
+    used_in: [reference-arch]
+    why: "The handbook gives the microVM per task, 1.5 seconds from a snapshot, 45 minutes, the proxy with three services, the task token, 150 sandboxes on six hosts, the month-20 finding and its three fixes, about 4,000 sandboxes a working day by year 3 and the median start below two seconds."
+    status: proposed
+  - id: queue-incident
+    value: "the times of the day; the order events team as owner of the queue; 14 files and about 600 changed lines; about 40,000 test messages replayed from a test generator; about four hours of blocked tests; the tickets, owners and dates of the actions; the pilot's start in January 2028"
+    used_in: [postmortem, case]
+    why: "The handbook gives the agent upgrading a queue module, the removed deletion protection, the replacement not counted by the second-review rule, one reviewer of a long diff, the lost test messages, the policy, the size limit and the new counting rule."
+    status: proposed
+  - id: translation-evaluation
+    value: "the nightly and Monday loads; finance asking about online models; the criteria, weights and scores; the quality threshold of 4.0 with no country below 3.8; the cost index of about 60 at half the volume; the monthly check and the return rule; eight and two days of effort; the October review"
+    used_in: [tech-eval]
+    why: "The handbook gives the nine countries, about 1.8 million texts a month, the licence approval, four accelerator nodes in the primary region, the fallback, cost about 45 against 100, quality 4.2 against 4.3, 25 then 3 minutes per replica, about 2 % to fallback, the first week, the long description, scaling on queue length, night batches on spot and online models staying on the catalogue."
+    status: proposed
+  - id: review-additions
+    value: "the lowest country score of 3.9 in April 2028; the cloud foundation team as owner of the agent pilot; the sandbox account under the shared services unit"
+    used_in: [case, postmortem, reference-arch, tech-eval]
+    why: "The handbook gives the overall quality score and the sandbox account of its own; the owner follows the operating model of the infrastructure as code case."
+    status: proposed

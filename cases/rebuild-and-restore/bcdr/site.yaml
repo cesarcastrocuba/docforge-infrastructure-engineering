@@ -1,0 +1,6 @@
+summary: "The continuity plan of the shared clusters: daily copies to an immutable vault, monthly and quarterly restore tests, and a regional restore that took 7 hours 10 minutes at its first drill and 2 hours 40 minutes at its second, against 4 hours."
+section: "12.6, 12.3, 12.4, 12.5, 12.1, 12.2"
+shows:
+  - "Services of the shared production cluster with objectives and last tests, from a CSV file"
+  - "A restore into an isolated account of the second region, in the order the drills taught"
+  - "The drill steps planned and measured"

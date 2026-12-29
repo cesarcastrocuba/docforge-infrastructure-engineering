@@ -1,0 +1,532 @@
+# Sources the example documents cite with [@id]. One registry for the repository,
+# with ids prefixed by case.
+sources:
+  - id: iac-handbook-1-1
+    title: "Infrastructure Engineering Handbook, Section 1.1: The Craft of Infrastructure Engineering"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"
+  - id: iac-handbook-1-2
+    title: "Infrastructure Engineering Handbook, Section 1.2: The Lifecycle of Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"
+  - id: iac-handbook-1-3
+    title: "Infrastructure Engineering Handbook, Section 1.3: Toolbox and Workstation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"
+  - id: iac-handbook-1-4
+    title: "Infrastructure Engineering Handbook, Section 1.4: Working as Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"
+  - id: iac-handbook-1-5
+    title: "Infrastructure Engineering Handbook, Section 1.5: Teams and Responsibilities"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"
+  - id: iac-handbook-1-6
+    title: "Infrastructure Engineering Handbook, Section 1.6: Worked Example — The Infrastructure Team of the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"
+  - id: iac-handbook-4-5
+    title: "Infrastructure Engineering Handbook, Section 4.5: A Home Lab and Test Bench"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: iac-handbook-5-1
+    title: "Infrastructure Engineering Handbook, Section 5.1: Declarative and Imperative"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch05-infrastructure-as-code-foundations.qmd"
+  - id: iac-handbook-5-2
+    title: "Infrastructure Engineering Handbook, Section 5.2: State and Drift"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch05-infrastructure-as-code-foundations.qmd"
+  - id: iac-handbook-5-3
+    title: "Infrastructure Engineering Handbook, Section 5.3: Tools and Languages"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch05-infrastructure-as-code-foundations.qmd"
+  - id: iac-handbook-5-5
+    title: "Infrastructure Engineering Handbook, Section 5.5: Principles of Good Infrastructure Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch05-infrastructure-as-code-foundations.qmd"
+  - id: iac-handbook-5-6
+    title: "Infrastructure Engineering Handbook, Section 5.6: Worked Example — From Click Operations to Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch05-infrastructure-as-code-foundations.qmd"
+  - id: iac-handbook-6-1
+    title: "Infrastructure Engineering Handbook, Section 6.1: Repository Layouts"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch06-modules-environments-and-repositories.qmd"
+  - id: iac-handbook-6-4
+    title: "Infrastructure Engineering Handbook, Section 6.4: Secrets in Infrastructure Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch06-modules-environments-and-repositories.qmd"
+  - id: iac-handbook-6-5
+    title: "Infrastructure Engineering Handbook, Section 6.5: The Landing Zone as Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch06-modules-environments-and-repositories.qmd"
+  - id: iac-handbook-6-6
+    title: "Infrastructure Engineering Handbook, Section 6.6: Worked Example — Vending a New Account from a Pull Request"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch06-modules-environments-and-repositories.qmd"
+  - id: iac-handbook-8-2
+    title: "Infrastructure Engineering Handbook, Section 8.2: Policy as Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch08-testing-infrastructure-code.qmd"
+  - id: iac-handbook-16-1
+    title: "Infrastructure Engineering Handbook, Section 16.1: Cloud Networks in Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: iac-handbook-22-3
+    title: "Infrastructure Engineering Handbook, Section 22.3: Federated Identity in Pipelines"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch22-identity-secrets-and-hardening-in-practice.qmd"
+  - id: iac-handbook-23-4
+    title: "Infrastructure Engineering Handbook, Section 23.4: Retiring Infrastructure Safely"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch23-evolving-infrastructure-code.qmd"
+  - id: iac-handbook-23-5
+    title: "Infrastructure Engineering Handbook, Section 23.5: Keeping the Codebase Healthy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch23-evolving-infrastructure-code.qmd"
+  - id: iac-assumptions
+    title: "Forty-eight engineers as product teams, 7,400 resources brought into code, and two accounts vended into one range: illustrative assumptions (cases/infrastructure-as-code/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: ima-handbook-2-1
+    title: "Infrastructure Engineering Handbook, Section 2.1: Linux for Infrastructure Engineers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch02-linux-and-cloud-administration.qmd"
+  - id: ima-handbook-2-4
+    title: "Infrastructure Engineering Handbook, Section 2.4: Cloud Command Lines and APIs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch02-linux-and-cloud-administration.qmd"
+  - id: ima-handbook-2-5
+    title: "Infrastructure Engineering Handbook, Section 2.5: Administrative Access: Bastions and Managed Sessions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch02-linux-and-cloud-administration.qmd"
+  - id: ima-handbook-2-6
+    title: "Infrastructure Engineering Handbook, Section 2.6: Worked Example — Replacing SSH Keys with Managed Sessions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch02-linux-and-cloud-administration.qmd"
+  - id: ima-handbook-3-3
+    title: "Infrastructure Engineering Handbook, Section 3.3: Images for AI Workloads and Local Models"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch03-base-images-for-servers-and-containers.qmd"
+  - id: ima-handbook-3-4
+    title: "Infrastructure Engineering Handbook, Section 3.4: Building and Signing Images"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch03-base-images-for-servers-and-containers.qmd"
+  - id: ima-handbook-3-5
+    title: "Infrastructure Engineering Handbook, Section 3.5: Patching by Rebuilding"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch03-base-images-for-servers-and-containers.qmd"
+  - id: ima-handbook-3-6
+    title: "Infrastructure Engineering Handbook, Section 3.6: Worked Example — Rebuilding the Container Base Images Weekly"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch03-base-images-for-servers-and-containers.qmd"
+  - id: ima-handbook-7-2
+    title: "Infrastructure Engineering Handbook, Section 7.2: Golden Images"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch07-configuration-management-and-image-pipelines.qmd"
+  - id: ima-handbook-7-3
+    title: "Infrastructure Engineering Handbook, Section 7.3: Image Pipelines"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch07-configuration-management-and-image-pipelines.qmd"
+  - id: ima-handbook-7-4
+    title: "Infrastructure Engineering Handbook, Section 7.4: Operating System Images as Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch07-configuration-management-and-image-pipelines.qmd"
+  - id: ima-handbook-7-5
+    title: "Infrastructure Engineering Handbook, Section 7.5: Immutable Servers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch07-configuration-management-and-image-pipelines.qmd"
+  - id: ima-handbook-7-6
+    title: "Infrastructure Engineering Handbook, Section 7.6: Worked Example — One Pipeline for Server and Container Images"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch07-configuration-management-and-image-pipelines.qmd"
+  - id: ima-handbook-22-4
+    title: "Infrastructure Engineering Handbook, Section 22.4: Hardening Hosts and Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch22-identity-secrets-and-hardening-in-practice.qmd"
+  - id: ima-handbook-22-5
+    title: "Infrastructure Engineering Handbook, Section 22.5: Patching Windows and Immutable Rollouts"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch22-identity-secrets-and-hardening-in-practice.qmd"
+  - id: ima-handbook-23-4
+    title: "Infrastructure Engineering Handbook, Section 23.4: Retiring Infrastructure Safely"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch23-evolving-infrastructure-code.qmd"
+  - id: ima-assumptions
+    title: "Ten images instead of fifty-eight, SSH keys replaced by sessions, and servers that booted without a name: illustrative assumptions (cases/images-and-access/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: rr-handbook-9-1
+    title: "Infrastructure Engineering Handbook, Section 9.1: Reconciliation Loops"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-2
+    title: "Infrastructure Engineering Handbook, Section 9.2: GitOps Tools"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-3
+    title: "Infrastructure Engineering Handbook, Section 9.3: Promotion between Environments"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-4
+    title: "Infrastructure Engineering Handbook, Section 9.4: Rebuilding an Environment from Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-5
+    title: "Infrastructure Engineering Handbook, Section 9.5: Emergency Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-6
+    title: "Infrastructure Engineering Handbook, Section 9.6: Worked Example — Rebuilding the Test Environment in Two Hours"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-10-1
+    title: "Infrastructure Engineering Handbook, Section 10.1: The Control Plane"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: rr-handbook-11-1
+    title: "Infrastructure Engineering Handbook, Section 11.1: Workload Resources"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: rr-handbook-11-3
+    title: "Infrastructure Engineering Handbook, Section 11.3: Affinity, Taints and Topology"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: rr-handbook-12-1
+    title: "Infrastructure Engineering Handbook, Section 12.1: Volumes and the Container Storage Interface"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-2
+    title: "Infrastructure Engineering Handbook, Section 12.2: Databases on Kubernetes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-3
+    title: "Infrastructure Engineering Handbook, Section 12.3: Backing up Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-4
+    title: "Infrastructure Engineering Handbook, Section 12.4: Restoring Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-5
+    title: "Infrastructure Engineering Handbook, Section 12.5: Restore Drills"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-6
+    title: "Infrastructure Engineering Handbook, Section 12.6: Worked Example — Restoring a Cluster into Another Region"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-13-5
+    title: "Infrastructure Engineering Handbook, Section 13.5: Fleet Operations"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: rr-handbook-17-1
+    title: "Infrastructure Engineering Handbook, Section 17.1: Running DNS"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch17-dns-proxies-vpns-and-certificates.qmd"
+  - id: rr-assumptions
+    title: "A GitOps agent in every cluster, a test environment rebuilt in two hours, and a cluster restored into the other region: illustrative assumptions (cases/rebuild-and-restore/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: co-handbook-10-1
+    title: "Infrastructure Engineering Handbook, Section 10.1: The Control Plane"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-10-4
+    title: "Infrastructure Engineering Handbook, Section 10.4: Nodes and the Container Runtime"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-10-5
+    title: "Infrastructure Engineering Handbook, Section 10.5: Upgrades and Versions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-10-6
+    title: "Infrastructure Engineering Handbook, Section 10.6: Worked Example — Diagnosing a Slow API Server"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-11-1
+    title: "Infrastructure Engineering Handbook, Section 11.1: Workload Resources"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-2
+    title: "Infrastructure Engineering Handbook, Section 11.2: Requests, Limits and Quality of Service"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-3
+    title: "Infrastructure Engineering Handbook, Section 11.3: Affinity, Taints and Topology"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-4
+    title: "Infrastructure Engineering Handbook, Section 11.4: Pod Autoscaling"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-5
+    title: "Infrastructure Engineering Handbook, Section 11.5: Node Autoscaling"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-6
+    title: "Infrastructure Engineering Handbook, Section 11.6: Worked Example — Peak Day Autoscaling That Did Not Scale"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-13-1
+    title: "Infrastructure Engineering Handbook, Section 13.1: Custom Resources and Operators"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-2
+    title: "Infrastructure Engineering Handbook, Section 13.2: Managing Cloud Resources from Kubernetes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-3
+    title: "Infrastructure Engineering Handbook, Section 13.3: Cluster Add-ons"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-4
+    title: "Infrastructure Engineering Handbook, Section 13.4: Upgrading Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-5
+    title: "Infrastructure Engineering Handbook, Section 13.5: Fleet Operations"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-6
+    title: "Infrastructure Engineering Handbook, Section 13.6: Worked Example — Upgrading the Fleet in One Quarter"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-assumptions
+    title: "A slow API server, an autoscaler that froze on sale day, and 228 clusters upgraded in ten weeks: illustrative assumptions (cases/cluster-operations/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: co-handbook-19-6
+    title: "Infrastructure Engineering Handbook, Section 19.6: Worked Example — A Node Pool That Kept Restarting"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch19-diagnosing-infrastructure.qmd"
+  - id: net-handbook-14-1
+    title: "Infrastructure Engineering Handbook, Section 14.1: Addresses, Routes and Packets"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-3
+    title: "Infrastructure Engineering Handbook, Section 14.3: MTU, Fragmentation and NAT"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-4
+    title: "Infrastructure Engineering Handbook, Section 14.4: TLS on the Wire"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-5
+    title: "Infrastructure Engineering Handbook, Section 14.5: Routing Protocols in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-6
+    title: "Infrastructure Engineering Handbook, Section 14.6: Worked Example — The Packets That Were Too Large"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-15-2
+    title: "Infrastructure Engineering Handbook, Section 15.2: Packet Filtering with nftables"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-3
+    title: "Infrastructure Engineering Handbook, Section 15.3: eBPF in the Network Path"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-4
+    title: "Infrastructure Engineering Handbook, Section 15.4: Container Network Interfaces"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-5
+    title: "Infrastructure Engineering Handbook, Section 15.5: Kubernetes Services and Network Policies"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-6
+    title: "Infrastructure Engineering Handbook, Section 15.6: Worked Example — Moving Clusters to an eBPF Network Plugin"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-16-2
+    title: "Infrastructure Engineering Handbook, Section 16.2: Automating Network Devices"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: net-handbook-16-3
+    title: "Infrastructure Engineering Handbook, Section 16.3: Network Source of Truth"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: net-handbook-17-3
+    title: "Infrastructure Engineering Handbook, Section 17.3: VPNs with IPsec and WireGuard"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch17-dns-proxies-vpns-and-certificates.qmd"
+  - id: net-handbook-18-1
+    title: "Infrastructure Engineering Handbook, Section 18.1: Monitoring Networks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-handbook-18-2
+    title: "Infrastructure Engineering Handbook, Section 18.2: Flow Logs and Packet Capture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-handbook-18-3
+    title: "Infrastructure Engineering Handbook, Section 18.3: A Method for Finding the Fault"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-handbook-18-6
+    title: "Infrastructure Engineering Handbook, Section 18.6: Worked Example — The Store That Lost Its Payments at Noon"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-assumptions
+    title: "Packets too large for the 5G backup, four clusters on an eBPF plugin, and a camera that took the payments at noon: illustrative assumptions (cases/store-and-cluster-networks/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: am-handbook-4-3
+    title: "Infrastructure Engineering Handbook, Section 4.3: MicroVMs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: am-handbook-4-4
+    title: "Infrastructure Engineering Handbook, Section 4.4: Sandboxes for Agents Built In-House"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: am-handbook-4-6
+    title: "Infrastructure Engineering Handbook, Section 4.6: Worked Example — A MicroVM Sandbox for Coding Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: am-handbook-20-2
+    title: "Infrastructure Engineering Handbook, Section 20.2: Reviewing Agent Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-3
+    title: "Infrastructure Engineering Handbook, Section 20.3: Tool Servers for Clouds and Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-4
+    title: "Infrastructure Engineering Handbook, Section 20.4: Guardrails for Agents with Infrastructure Access"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-5
+    title: "Infrastructure Engineering Handbook, Section 20.5: Measuring the Effect"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-6
+    title: "Infrastructure Engineering Handbook, Section 20.6: Worked Example — An Agent in the Infrastructure Pipeline"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-21-4
+    title: "Infrastructure Engineering Handbook, Section 21.4: Model Storage and Distribution"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd"
+  - id: am-handbook-21-5
+    title: "Infrastructure Engineering Handbook, Section 21.5: Capacity Planning for Accelerators"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd"
+  - id: am-handbook-21-6
+    title: "Infrastructure Engineering Handbook, Section 21.6: Worked Example — Serving an Open-Weight Model in the Retailer's Cloud"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd"
+  - id: am-assumptions
+    title: "A sandbox that could read its host's credentials, an agent that removed a deletion protection, and a model that cost less after its first week: illustrative assumptions (cases/agents-and-models/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: iac-handbook-16-2
+    title: "Infrastructure Engineering Handbook, Section 16.2: Automating Network Devices"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: rr-handbook-1-6
+    title: "Infrastructure Engineering Handbook, Section 1.6: Worked Example — The Infrastructure Team of the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"

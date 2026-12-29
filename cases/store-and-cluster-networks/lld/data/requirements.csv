@@ -1,0 +1,7 @@
+id,requirement,design_element,test
+SC-01,"Every store keeps card payments, stock lookups, price files and label updates when its fibre fails.","Tunnels over fibre and 5G; segment size that fits the smaller path","Monthly failover test per country, with a large-file transfer since June 2027"
+SC-02,"Store routes stay small and stable in the hubs and the cloud.","One /22 per store, summarized at the hubs; each store announces only its /22","Route count check in the hubs' pipeline; BGP session alarms"
+SC-03,"Full-size packets never depend on fragmentation inside a tunnel.","TCP segment size clamped on both tunnels to 1,340 bytes","Large-file transfer over each link in the store lab and in failover tests"
+SC-04,"Senders learn the path size when a path is smaller than expected.","ICMP fragmentation-needed and packet-too-big allowed at the hubs and stores","Pipeline check of the hub firewall policy; probe with full-size packets"
+SC-05,"A change to the store template reaches stores in waves and can be rolled back.","Templates in the retailer's repository applied through the SD-WAN controller","Lab test of each router model; wave of pilot stores first"
+SC-06,"Card payment traffic keeps priority over other store traffic on both links.","Quality-of-service class for payments in the store template","Synthetic payment test from every store every minute"

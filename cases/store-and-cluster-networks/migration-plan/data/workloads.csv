@@ -1,0 +1,11 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+P-01,Sandbox cluster for the four-week trial,replatform,1,,low,Kubernetes platform team lead,"New plugin with kube-proxy replacement and flow records; feature checks in the image pipeline"
+P-02,Non-production cluster in the second region,replatform,2,P-01,medium,Kubernetes platform team lead,"Rebuilt from code with the new plugin"
+P-03,Non-production cluster in the primary region,replatform,2,P-02,medium,Kubernetes platform team lead,"Rebuilt from code with the new plugin"
+P-04,Third-party monitoring agent that captures traffic with its own iptables rules,retire,2,,medium,Observability and tooling team lead,"Removed from all clusters; replaced by the plugin's flow records"
+P-05,General node pool of the production cluster in the second region,replatform,3,P-03;P-04,high,Kubernetes platform team lead,"Migrated zone by zone in migration mode; order platform namespaces with flow records"
+P-06,General node pool of the production cluster in the primary region,replatform,3,P-05,high,Kubernetes platform team lead,"Migrated zone by zone; flow records ready for the mesh's first stage on 1 March"
+P-07,Memory and spot node pools of the production cluster in the second region,replatform,4,P-05,medium,Kubernetes platform team lead,"One pool per night, on nights without a mesh change"
+P-08,Memory and spot node pools of the production cluster in the primary region,replatform,4,P-06;P-07,medium,Kubernetes platform team lead,"One pool per night, on nights without a mesh change"
+P-09,Old plugin and kube-proxy in both production clusters,retire,5,P-08,low,Kubernetes platform team lead,"Removed; one network component per node"
+P-10,Host firewall rules in nftables from the image pipeline,retain,1,,low,Observability and tooling team lead,"Kept for host traffic; pod traffic leaves netfilter"

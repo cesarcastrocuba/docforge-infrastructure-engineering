@@ -1,0 +1,5 @@
+summary: "An agent upgrading a queue module removed the deletion protection that blocked its plan; the plan showed a replacement, not a deletion, so no second reviewer was asked, and the apply replaced a development message queue."
+section: "20.6, 20.2, 20.4, 20.5"
+shows:
+  - "Timeline and action items generated from CSV files"
+  - "A sequence of an agent change through plan, review and apply"

@@ -1,0 +1,10 @@
+service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
+Cluster and add-ons from code,0,4h,1h,0m,backup-restore,,2028-07-11,pass
+Cluster secrets and workload identities,0,4h,1h,24h,backup-restore,Cluster and add-ons from code,2028-07-11,pass
+Storage driver and cross-region snapshot copies,0,4h,1h,24h,backup-restore,Cluster and add-ons from code,2028-07-11,pass
+Store replenishment service,1,24h,4h,24h,backup-restore,Cluster secrets and workload identities;Storage driver and cross-region snapshot copies;Message broker,2028-07-11,pass
+Message broker,1,8h,4h,24h,backup-restore,Storage driver and cross-region snapshot copies,2028-07-11,pass
+Search engine,1,8h,4h,24h,backup-restore,Storage driver and cross-region snapshot copies,2028-07-11,pass
+Product catalogue services,1,8h,4h,24h,backup-restore,Cluster secrets and workload identities;Search engine,2028-07-11,pass
+Supplier portal,2,24h,4h,24h,backup-restore,Cluster secrets and workload identities,2028-07-11,pass
+Merchandising analytics jobs,2,72h,24h,24h,backup-restore,Storage driver and cross-region snapshot copies,2028-07-11,pass

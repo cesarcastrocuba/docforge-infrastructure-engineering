@@ -1,0 +1,5 @@
+summary: "The sandbox every agent runs code in: one microVM per task from a snapshot, default-deny network through an egress proxy, task-scoped tokens, results out before destruction, and the metadata path a security test found in month 20."
+section: "4.6, 4.3, 4.4, 21.3, 20.4"
+shows:
+  - "Architecture and solution building blocks with their coverage generated from a CSV file"
+  - "A reference design revised after a security test and a new kind of agent"

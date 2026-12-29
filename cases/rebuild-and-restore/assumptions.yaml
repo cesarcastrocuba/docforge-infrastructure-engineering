@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: rebuild-and-restore
+assumptions:
+  - id: calendar
+    value: "year 1 = 2026, month N = N months after December 2025; central GitOps agent installed in September 2026 after the clusters were rebuilt; decision record 20 October 2026, appended 25 January 2028; test environment rebuilds on the first Mondays of February to June 2027 (1 February, 1 March, 5 April, 3 May, 7 June; months 14 to 18); gap analysis 1.0 on 12 February 2027 and 1.1 on 18 June 2027; continuity plan 1.0 on 15 January 2027, 1.1 on 5 November 2027, 1.2 on 28 July 2028; regional restore drills on 12 October 2027 (month 22), 18 January 2028 (month 25), 11 April and 11 July 2028"
+    used_in: [case, adr, gap-analysis, bcdr]
+    why: "The handbook gives year 1 for GitOps, year 2 for the agents per cluster and the backups, months 14 to 18 for the rebuilds and months 22 and 25 for the drills; the calendar agreed for the cloud cases puts month 0 in December 2025."
+    status: proposed
+  - id: central-agent
+    value: "one GitOps agent in the non-production cluster of the primary region syncing the four shared clusters in 2026; store clusters configured by a script per store before the fleet tool; urgent fixes that skip the waits approved by the platform team lead"
+    used_in: [case, adr]
+    why: "The handbook gives GitOps in year 1, the reverted hand changes, one agent per cluster and the fleet tool in year 2, not the model of year 1."
+    status: proposed
+  - id: manual-steps
+    value: "the list of the 14 manual steps of the first rebuild in five groups; the waits that made up the two days; the question of a separate vault registry left to the order platform's exercises"
+    used_in: [gap-analysis]
+    why: "The handbook gives 14 manual steps including a DNS delegation and a hand-made certificate, the durations and steps of each rebuild and the fix after each."
+    status: proposed
+  - id: restore-plan
+    value: "the services of the plan with their tiers and objectives; backup and restore chosen over a warm standby of the shared cluster; the quarterly restores of 2027 inside the primary region; the drills of April and July 2028 (2 h 55 min and 2 h 35 min); roles during a restore"
+    used_in: [bcdr]
+    why: "The handbook gives the scope, the objective, the steps and times of the two drills, the backups and the test cadence; it says later drills stayed below three hours."
+    status: proposed
+  - id: review-additions
+    value: "the break-glass pause of two working days; one agent per sandbox cluster; the broker's RPO justified by republishing from the replenishment database; the search index rebuilt with snapshots to shorten the rebuild; the MTPD of the broker and catalogue"
+    used_in: [adr, bcdr]
+    why: "The handbook gives one agent per cluster, the write-back within two working days and the search engine rebuilt from source data."
+    status: proposed

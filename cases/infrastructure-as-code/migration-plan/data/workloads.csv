@@ -1,0 +1,12 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+B1-01,Transit hubs of both EU regions (routes and attachments),retain,1,,high,Network team lead,"About 500 resources imported into the shared network repository; plan with no changes"
+B1-02,DNS zones and resolvers,retain,1,,medium,Network team lead,"About 380 resources imported; every record keeps its time to live"
+B1-03,Shared services account (directory connector and tooling),retain,1,B1-01,medium,Cloud foundation team lead,"About 220 resources imported into the landing zone repository"
+B2-01,Data stores of 12 production accounts (databases and buckets and queues),retain,2,B1-01,high,Solution team leads,"About 1,300 resources imported; deletion protection kept on every data store"
+B2-02,Networks and firewall rules of 12 production accounts,retain,2,B1-01,high,Network team lead,"About 900 resources imported into each solution repository"
+B2-03,Compute of 12 production accounts (instance groups and functions),replatform,2,B2-02,medium,Solution team leads,"About 900 resources rebuilt from library modules by rolling replacement"
+B2-04,Old online order service on virtual machines,retire,2,,low,Head of digital commerce,"About 300 resources documented and left as they are until the service is switched off in November 2026"
+B2-05,Two older accounts on provider-native templates,retain,2,,medium,Cloud foundation team lead,"Templates kept and reviewed until the accounts are rebuilt in 2027"
+B3-01,Non-production networks and data of 14 accounts,replatform,3,B2-02,medium,Solution team leads,"About 1,000 resources rebuilt from modules; test data reloaded from masked copies"
+B3-02,Non-production compute of 14 accounts,replatform,3,B3-01,low,Solution team leads,"About 1,600 resources rebuilt from modules"
+B4-01,Engineer sandbox and a 2017 trial account,retire,4,,low,Cloud foundation team lead,"About 300 resources deleted or documented; sandbox replaced by vended sandboxes with nightly clean-up"

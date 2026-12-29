@@ -1,0 +1,17 @@
+id,name,kind,domain,realises,description,standard,lifecycle,owner
+REF-01,Task isolation,abb,technology,,Each agent task runs in its own microVM with its own kernel; destroyed at the end and never reused,,current,Kubernetes platform team lead
+REF-02,Controlled inputs,abb,technology,,A sandbox receives a copy of one repository and tools from an approved minimal image; nothing else is mounted,,current,Kubernetes platform team lead
+REF-03,Default-deny network,abb,technology,,No traffic leaves a sandbox except through an egress proxy with an allow list; no route to link-local addresses or internal networks,,current,Network team lead
+REF-04,Task-scoped identity,abb,technology,,A short-lived token scoped to one repository and one task; injected at start and revoked at the end; no host credentials visible to the guest,,current,Security architecture
+REF-05,Results and evidence out,abb,technology,,Results and logs leave the sandbox before destruction; every connection is logged,,current,Kubernetes platform team lead
+REF-06,Separated hosts,abb,technology,,Sandbox hosts run only the sandbox service in their own account; host roles hold the minimum,,current,Cloud foundation team
+REF-07,Lifetime and capacity limits,abb,technology,,Hard time limit per task; limits on concurrent sandboxes per agent and per host,,current,Kubernetes platform team lead
+SBB-01,Sandbox orchestrator,sbb,technology,"REF-01,REF-07",Service that receives tasks from agents; starts a microVM from a snapshot; enforces the 45-minute limit and concurrency quotas,,current,Kubernetes platform team lead
+SBB-02,MicroVM monitor on bare-metal hosts,sbb,technology,"REF-01,REF-06",Open-source microVM monitor on six bare-metal instances in the primary region; up to 150 concurrent sandboxes,,current,Kubernetes platform team lead
+SBB-03,Minimal sandbox images,sbb,technology,REF-02,Images per language with build tools; built and signed by the image pipeline; image tests include isolation tests,,current,Kubernetes platform team lead
+SBB-04,Egress proxy,sbb,technology,REF-03,Allow list of three internal services: code host; package mirrors; test database service; logs every connection,,current,Network team lead
+SBB-05,Host rule for link-local traffic,sbb,technology,REF-03,Host-level rule that drops all guest traffic to link-local addresses; tested in every image release,,current,Kubernetes platform team lead
+SBB-06,Task token broker,sbb,technology,REF-04,Issues a token for one repository valid for the task only; revokes it when the sandbox ends,,current,Security architecture
+SBB-07,Results bucket with per-task prefixes,sbb,technology,REF-05,Object storage in the sandbox account; a host may write only its own task prefix and cannot list others,,current,Kubernetes platform team lead
+SBB-08,Sandbox account,sbb,technology,REF-06,Dedicated cloud account for the sandbox hosts under the shared services organizational unit with its own guardrails; no peering to production,,current,Cloud foundation team
+SBB-09,Infrastructure agent profile,sbb,technology,"REF-03,REF-04",Allow list adds three read-only tool servers and the pipeline's plan endpoint; token scoped to one module repository,,current,Cloud foundation team lead
