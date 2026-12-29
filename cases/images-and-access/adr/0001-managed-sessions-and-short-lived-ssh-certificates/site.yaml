@@ -1,0 +1,6 @@
+summary: "Four shared bastions and about 2,300 SSH keys give way to the provider's managed sessions in the cloud and 8-hour SSH certificates after single sign-on everywhere else; a broken session agent in January 2027 tests the break-glass path."
+section: "2.6, 2.5, 2.4"
+shows:
+  - "Options compared by estate, with the method chosen for each"
+  - "How an engineer reaches a data centre server with a certificate signed after single sign-on"
+  - "A decision kept after an incident, with the appended note"

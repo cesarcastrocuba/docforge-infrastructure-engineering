@@ -1,0 +1,10 @@
+time,event,source
+2027-03-10T18:20:00+01:00,Server operations starts the build of eight warehouse integration servers on the colocation cluster from the new Linux golden image in the production channel,Change record
+2027-03-10T18:41:00+01:00,All eight virtual machines report running on the hypervisor; none registers in the inventory,Hypervisor console
+2027-03-10T19:05:00+01:00,The warehouse integration engineer cannot reach the servers and calls the server operations on-call,Incident channel
+2027-03-10T19:20:00+01:00,The on-call opens a console: servers have the image's default host name and no network address; the first-boot tool ran and found no configuration,Incident channel
+2027-03-10T19:50:00+01:00,The image engineer joins; the first-boot tool's enabled data sources list only the cloud metadata service,Incident channel
+2027-03-10T20:30:00+01:00,Decision: rebuild the eight servers by hand from the last cloned template so the weekend cutover can stay; the new image is withdrawn from the colocation production channel,Incident channel
+2027-03-11T02:40:00+01:00,Eighth server rebuilt by hand and registered; warehouse integration tests pass,Change record
+2027-03-15T17:00:00+01:00,Image definition enables the hypervisor's data source; boot test on the colocation cluster changed to use the real provisioning path,Change record
+2027-03-24T16:00:00+01:00,The eight hand-built servers replaced one at a time by servers from the corrected image; the hand-built ones deleted,Change record
