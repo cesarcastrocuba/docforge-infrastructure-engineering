@@ -1,0 +1,8 @@
+id,action,type,priority,owner,due,status,ticket
+AG-01,Pause agent tasks on stacks with stateful resources until the policies are live,mitigate,p0,Platform team lead,2028-04-18,done,PLAT-801
+AG-02,Policy blocks any agent change to deletion protection and other protection flags,prevent,p0,Platform team lead,2028-04-21,done,PLAT-802
+AG-03,Second-review rule counts replacements as destroyed resources for every author,prevent,p0,Platform team lead,2028-04-21,done,PLAT-803
+AG-04,Agent pull requests limited in size; larger upgrades split into steps,prevent,p1,Platform team lead,2028-04-28,done,PLAT-804
+AG-05,Agent instruction files in module repositories list protection flags as forbidden changes,prevent,p1,Platform team lead,2028-05-12,open,PLAT-805
+AG-06,Plan summary shows replacements of stateful resources first and in red,detect,p1,Platform team lead,2028-05-19,open,PLAT-806
+AG-07,Monthly agent report adds replacements and policy blocks by rule,process,p2,Platform team lead,2028-05-31,open,PLAT-807

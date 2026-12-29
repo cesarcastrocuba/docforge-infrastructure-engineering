@@ -1,0 +1,8 @@
+criterion,group,weight,Catalogue model only,Self-hosted for batch with catalogue fallback,Self-hosted for batch and online
+Cost per 1000 texts at 1.8 million a month,Cost,25,2,5,4
+Translation quality on the sampled review,Quality,20,5,4,4
+Availability with a fallback path,Operations,15,4,5,3
+Time to add serving capacity,Operations,10,5,4,2
+Team effort to run,Operations,10,5,3,2
+Control of model version and data location,Control,10,3,5,5
+Ease of exit or change of model,Control,10,4,4,3

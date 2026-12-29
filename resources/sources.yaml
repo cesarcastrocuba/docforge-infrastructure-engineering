@@ -461,3 +461,62 @@ sources:
     title: "Packets too large for the 5G backup, four clusters on an eBPF plugin, and a camera that took the payments at noon: illustrative assumptions (cases/store-and-cluster-networks/assumptions.yaml)"
     publisher: "DocForge infrastructure engineering examples"
     date: "2026-12-29"
+  - id: am-handbook-4-3
+    title: "Infrastructure Engineering Handbook, Section 4.3: MicroVMs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: am-handbook-4-4
+    title: "Infrastructure Engineering Handbook, Section 4.4: Sandboxes for Agents Built In-House"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: am-handbook-4-6
+    title: "Infrastructure Engineering Handbook, Section 4.6: Worked Example — A MicroVM Sandbox for Coding Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch04-virtualization-in-practice.qmd"
+  - id: am-handbook-20-2
+    title: "Infrastructure Engineering Handbook, Section 20.2: Reviewing Agent Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-3
+    title: "Infrastructure Engineering Handbook, Section 20.3: Tool Servers for Clouds and Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-4
+    title: "Infrastructure Engineering Handbook, Section 20.4: Guardrails for Agents with Infrastructure Access"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-5
+    title: "Infrastructure Engineering Handbook, Section 20.5: Measuring the Effect"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-20-6
+    title: "Infrastructure Engineering Handbook, Section 20.6: Worked Example — An Agent in the Infrastructure Pipeline"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch20-ai-assisted-infrastructure-engineering.qmd"
+  - id: am-handbook-21-4
+    title: "Infrastructure Engineering Handbook, Section 21.4: Model Storage and Distribution"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd"
+  - id: am-handbook-21-5
+    title: "Infrastructure Engineering Handbook, Section 21.5: Capacity Planning for Accelerators"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd"
+  - id: am-handbook-21-6
+    title: "Infrastructure Engineering Handbook, Section 21.6: Worked Example — Serving an Open-Weight Model in the Retailer's Cloud"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd"
+  - id: am-assumptions
+    title: "A sandbox that could read its host's credentials, an agent that removed a deletion protection, and a model that cost less after its first week: illustrative assumptions (cases/agents-and-models/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
