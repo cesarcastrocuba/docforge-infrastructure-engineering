@@ -1,0 +1,40 @@
+# Document types of the architecture pack, diagram types, styles and icon packs these cases do not
+# use yet. `docforge site coverage .` fails when an item is neither covered by a document nor
+# listed here, and when a covered item stays listed; each entry leaves this list when a case
+# uses it.
+#
+# Items that no case needs stay here: a document or a diagram is made because a case needs it.
+pending:
+  document_types:
+    - api-guidelines
+    - app-portfolio
+    - arch-contract
+    - arch-vision
+    - capability-map
+    - data-architecture
+    - domain-model
+    - interface-spec
+    - operating-model
+    - principles
+    - rfc
+    - risk-register
+    - roadmap
+    - tco
+    - tech-debt-register
+    - tech-eval
+    - value-stream
+  diagram_types:
+    - capability-map
+    - class-diagram
+    - context-map
+    - dataflow
+    - er-diagram
+    - layered-view
+    - mindmap
+    - module-dependencies
+    - state-machine
+    - swimlane
+    - units
+    - value-stream
+  styles: [cloud]
+  icon_packs: [aws, azure, concepts, gcp, k8s]

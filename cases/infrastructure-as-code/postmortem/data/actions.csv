@@ -1,0 +1,6 @@
+id,action,type,priority,owner,due,status,ticket
+AV-01,Pipeline reserves each range through the address management system's API in one atomic call; verified by two test runs started in the same second,prevent,p0,Cloud foundation team lead,2026-04-28,done,CF-118
+AV-02,Vending runs serialized with a lock in the pipeline; a second run waits until the first releases it,prevent,p0,Cloud foundation team lead,2026-04-28,done,CF-119
+AV-03,Hub attachment checked by a plan policy for overlapping routes before the account is created; verified with an overlapping test request,detect,p1,Network team lead,2026-05-29,done,NET-207
+AV-04,All existing spoke ranges imported into the address management system from the hubs' route tables and the spreadsheet retired,process,p1,Network team lead,2026-05-29,done,NET-208
+AV-05,Vending runbook lists what to do when a run fails half way: which resources to keep and which to destroy,process,p2,Cloud foundation team lead,2026-06-12,done,CF-124

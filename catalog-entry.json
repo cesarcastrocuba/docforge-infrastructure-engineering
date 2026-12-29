@@ -1,0 +1,10 @@
+{
+  "name": "docforge-infrastructure-engineering-examples",
+  "title": "DocForge infrastructure engineering examples",
+  "family": "architecture",
+  "summary": "Worked cloud and network architecture cases from the Infrastructure Engineering Handbook, with the documents an architect writes, built with DocForge.",
+  "site_url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/",
+  "licence": "CC-BY-SA-4.0",
+  "docforge": "0.15.1",
+  "cases": []
+}

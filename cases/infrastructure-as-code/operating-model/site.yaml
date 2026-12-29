@@ -1,0 +1,6 @@
+summary: "Three ticket-driven groups become five infrastructure product teams and a shrinking server operations team, with toil capped at half, pipelines as the only writers to production and, after a store outage in month 7, a responsibility table for every shared product."
+section: "1.5, 1.6, 1.4, 1.1"
+shows:
+  - "An Operating Model Canvas with current and target elements from a YAML file"
+  - "A swimlane of a change that reaches the stores, after the responsibility tables"
+  - "Engineers by team, year 0 and year 1"
