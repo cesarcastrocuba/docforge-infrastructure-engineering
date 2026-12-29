@@ -283,3 +283,92 @@ sources:
     title: "A GitOps agent in every cluster, a test environment rebuilt in two hours, and a cluster restored into the other region: illustrative assumptions (cases/rebuild-and-restore/assumptions.yaml)"
     publisher: "DocForge infrastructure engineering examples"
     date: "2026-12-29"
+  - id: co-handbook-10-1
+    title: "Infrastructure Engineering Handbook, Section 10.1: The Control Plane"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-10-4
+    title: "Infrastructure Engineering Handbook, Section 10.4: Nodes and the Container Runtime"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-10-5
+    title: "Infrastructure Engineering Handbook, Section 10.5: Upgrades and Versions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-10-6
+    title: "Infrastructure Engineering Handbook, Section 10.6: Worked Example — Diagnosing a Slow API Server"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: co-handbook-11-1
+    title: "Infrastructure Engineering Handbook, Section 11.1: Workload Resources"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-2
+    title: "Infrastructure Engineering Handbook, Section 11.2: Requests, Limits and Quality of Service"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-3
+    title: "Infrastructure Engineering Handbook, Section 11.3: Affinity, Taints and Topology"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-4
+    title: "Infrastructure Engineering Handbook, Section 11.4: Pod Autoscaling"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-5
+    title: "Infrastructure Engineering Handbook, Section 11.5: Node Autoscaling"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-11-6
+    title: "Infrastructure Engineering Handbook, Section 11.6: Worked Example — Peak Day Autoscaling That Did Not Scale"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: co-handbook-13-1
+    title: "Infrastructure Engineering Handbook, Section 13.1: Custom Resources and Operators"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-2
+    title: "Infrastructure Engineering Handbook, Section 13.2: Managing Cloud Resources from Kubernetes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-3
+    title: "Infrastructure Engineering Handbook, Section 13.3: Cluster Add-ons"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-4
+    title: "Infrastructure Engineering Handbook, Section 13.4: Upgrading Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-5
+    title: "Infrastructure Engineering Handbook, Section 13.5: Fleet Operations"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-handbook-13-6
+    title: "Infrastructure Engineering Handbook, Section 13.6: Worked Example — Upgrading the Fleet in One Quarter"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: co-assumptions
+    title: "A slow API server, an autoscaler that froze on sale day, and 228 clusters upgraded in ten weeks: illustrative assumptions (cases/cluster-operations/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"
+  - id: co-handbook-19-6
+    title: "Infrastructure Engineering Handbook, Section 19.6: Worked Example — A Node Pool That Kept Restarting"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch19-diagnosing-infrastructure.qmd"

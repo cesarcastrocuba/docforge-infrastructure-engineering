@@ -1,0 +1,17 @@
+id,pillar,question,status,risk,evidence,owner,due
+OE-01,operational-excellence,Do reporting and inventory tools run in their own low-priority level of the API server's fairness rules?,met,high,Fairness configuration in the platform repository since July; flood test in non-production,Platform team,
+OE-02,operational-excellence,Does every new controller or tool pass a load test against a non-production cluster and a review of its API use?,met,high,Review checklist; two tools reviewed since July,Platform team,
+OE-03,operational-excellence,Are events and old replica sets cleaned so that the primary production cluster stays near 120000 objects?,met,medium,Object count 118000 on 8 November,Platform team,
+OE-04,operational-excellence,Is the peak rota staffed with platform and order platform on-call engineers and an incident commander?,met,medium,Rota published 1 November,Head of digital commerce,
+OE-05,operational-excellence,Is the change freeze from 15 November 2027 to 7 January 2028 published to every team?,met,medium,Freeze notice and pipeline rule,Platform team,
+SE-01,security,Do the raised quotas and node pools keep the admission policies and the signed-image rule?,met,medium,Policy report for all six clusters,Security architecture,
+RE-01,reliability,Does every namespace have default requests and limits and a quota?,met,high,Policy report: 0 namespaces without quota,Platform team,
+RE-02,reliability,Do deployments with more than two replicas spread across three zones by default?,met,high,Admission default since January; 3 exceptions listed,Platform team,
+RE-03,reliability,Is about 8 % of node memory reserved for the system and kubelet on every pool?,met,medium,Node pool configuration,Platform team,
+RE-04,reliability,Do the order platform's critical services have disruption budgets and priority classes above batch?,partial,high,Checkout and basket done; two order services pending,Order platform team lead,2027-11-19
+PE-01,performance-efficiency,Do web pods scale on requests per second and workers on queue depth with tested minimums for the peak?,met,high,Scaling test of 2 November at three times a normal Saturday,Order platform team lead,
+PE-02,performance-efficiency,Is placeholder headroom raised from 10 % to 25 % for December?,partial,high,Change scheduled for 25 November,Platform team,2027-11-25
+PE-03,performance-efficiency,Were node and accelerator quotas raised six weeks before the peak?,met,high,Provider confirmations of 12 October,Platform team,
+PE-04,performance-efficiency,Do nodes join in about seven minutes from the scaling decision?,met,medium,Measured in the scaling test,Platform team,
+CO-01,cost-optimization,Is the December headroom scaled back by a scheduled change in January?,met,low,Scheduled change for 10 January 2028,Platform team,
+SU-01,sustainability,Are load test clusters deleted after each run?,met,low,Clusters deleted by pipeline,Platform team,

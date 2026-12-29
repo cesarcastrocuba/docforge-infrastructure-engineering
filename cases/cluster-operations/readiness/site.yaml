@@ -1,0 +1,5 @@
+summary: "The shared clusters reviewed for the 2027 peak, four months after a reporting tool flooded the primary cluster's API server: control plane, tenancy, scaling and headroom checked item by item, with two conditions before Black Friday."
+section: "10.6, 10.2, 10.4, 11.2, 11.3, 11.4, 11.5"
+shows:
+  - "A readiness checklist by pillar from a CSV file"
+  - "The scaling path of the order platform's web pods, as reviewed"

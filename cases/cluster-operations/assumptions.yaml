@@ -1,0 +1,26 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: cluster-operations
+assumptions:
+  - id: calendar
+    value: "year 2 = 2027, year 3 = 2028, month N = N months after December 2025; slow API server on Tuesday 13 July 2027 (month 19); readiness review 9 November 2027, approval 10 November; change freeze from 15 November 2027 to 7 January 2028; Black Friday 26 November 2027; sale on Saturday 4 December 2027; postmortem 17 December 2027; roadmap 1.0 on 20 January 2028 and 1.1 on 10 November 2028; third upgrade of 2028 from 28 August, store wave 2 failure in the night of 10 October 2028"
+    used_in: [case, readiness, postmortem, roadmap]
+    why: "The handbook gives month 19 for the slow API server, the first Saturday of December of year 2 for the sale and year 3 for the fleet upgrade; the calendar agreed for the cloud cases puts month 0 in December 2025."
+    status: proposed
+  - id: readiness-items
+    value: "the checklist items beyond the handbook's fixes, their statuses, owners and dates; the scaling test of 2 November at three times a normal Saturday; object count of 118,000 on 8 November; the two conditions and their fallbacks"
+    used_in: [readiness]
+    why: "The handbook gives the fixes after the slow API server, the defaults of the shared clusters, the headroom and the load test a week before the sale, not a readiness review."
+    status: proposed
+  - id: freeze-incident
+    value: "the times of detection and of the steps between 08:40 and 09:30 beyond the handbook's table; minimum replicas raised at 20:00 the evening before; ten minutes lost looking at nodes and quotas; the day's revenue above plan; the action items' owners and tickets"
+    used_in: [postmortem]
+    why: "The handbook gives the sale, the single adapter replica moved by consolidation at 08:40, 35 minutes at 24 pods, 2.1 seconds, about 3 % abandoned checkouts, the switch to CPU at 09:15 and the fixes."
+    status: proposed
+  - id: fleet-plan
+    value: "the nine work packages, their plateaus, quarters and owners; about 150 store clusters in January 2028; the start of the third upgrade on 28 August; the canary node pool as a 2028 work package"
+    used_in: [roadmap]
+    why: "The handbook gives the rings, the clusters, the store window, the failures and results of the year 3 upgrade, the operators, add-ons and controller rules; the canary pool comes from its Chapter 19."
+    status: proposed
