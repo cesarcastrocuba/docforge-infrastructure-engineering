@@ -45,7 +45,7 @@ Quillmere Retail Group's four shared clusters, production and non-production in 
 
 There was a second reason. The order platform will move to default deny network policies and mutual TLS from March 2027, and its architects want to build the policies from the calls that really happen (cloud and network architecture cases). The default plugin gives no flow visibility [@net-handbook-15-6]. This plan moves the four shared clusters to an eBPF plugin with kube-proxy replacement and flow records.
 
-**In scope:** the four shared clusters. **Out of scope:** the dedicated data and AI clusters, which change plugin at their next rebuild, and the 220 store clusters, whose lightweight distribution keeps its own plugin [@net-assumptions].
+**In scope:** the four shared clusters. **Out of scope:** the dedicated data and AI clusters, which change plugin at their next rebuild, and the store clusters, whose lightweight distribution keeps its own plugin [@net-assumptions].
 
 <!-- standards -->
 

@@ -1,4 +1,4 @@
-summary: "Six owned container base images and four server golden images, one pipeline that builds and signs them, weekly and monthly rebuilds with a 14-day redeploy limit, and the tests that two failures added."
+summary: "Six owned container base images and four server golden images, one pipeline that builds and signs them, weekly rebuilds with a 14-day redeploy limit, and the tests that two failures added."
 section: "3.6, 3.1, 3.4, 3.5, 7.2, 7.4, 7.6, 22.4"
 shows:
   - "A standards catalogue with active, deprecated and obsolete entries from a YAML file"

@@ -27,7 +27,7 @@ document_control:
     - version: "1.0.0"
       date: "2026-06-30"
       author: "Observability and tooling team lead"
-      changes: "Six container bases and four server images as the target; weekly and monthly rebuilds; the 14-day redeploy limit"
+      changes: "Six container bases and four server images as the target; weekly rebuilds; the 14-day redeploy limit"
     - version: "1.1.0"
       date: "2026-10-06"
       author: "Observability and tooling team lead"
@@ -123,7 +123,7 @@ messages:
 
 ## Rebuilds and redeploys {#sec-rebuilds}
 
-Container bases are rebuilt weekly and server images monthly, with an emergency path within 48 hours [@ima-handbook-22-5]. Each rebuild opens automated update requests in every repository that uses the base [@ima-handbook-3-6]. Running image age is a team measure: production workloads redeploy within 14 days of a new base [@ima-handbook-3-5]. Cloud servers outside Kubernetes run in immutable groups, so a new server image reaches them by rolling replacement [@ima-handbook-7-5]. Data centre servers are patched in place until the exit (IMG-18) [@ima-handbook-3-6].
+Container bases and server images are rebuilt weekly, with an emergency path within 48 hours [@ima-handbook-22-5]. Each rebuild opens automated update requests in every repository that uses the base [@ima-handbook-3-6]. Running image age is a team measure: production workloads redeploy within 14 days of a new base [@ima-handbook-3-5]. Cloud servers outside Kubernetes run in immutable groups, so a new server image reaches them by rolling replacement [@ima-handbook-7-5]. Data centre servers are patched in place until the exit (IMG-18) [@ima-handbook-3-6].
 
 From March 2027 the clusters admit only images signed by the enterprise pipelines, after two months in audit mode that listed every unsigned image still running [@ima-handbook-3-6] [@ima-handbook-3-4]. Bills of materials let the security team list the images affected by a critical library flaw within an hour [@ima-handbook-3-4].
 

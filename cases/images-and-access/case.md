@@ -18,7 +18,7 @@ Handbook* named in brackets; figures marked *(assumed)* are illustrative and lis
 Quillmere Retail Group is leaving its primary data centre by June 2028. In 2026 it runs about 1,190
 servers there, 980 virtual machines and 210 physical, about 70 % of them on Linux across four
 distributions and the rest on Windows Server *(handbook 2.1)*. About 450 servers run in the primary
-cloud, about 40 in a colocation site and 260 in the stores *(handbook 2.6)*. Six container base images
+cloud, about 140 in a colocation site and 260 in the stores *(handbook 2.6)*. Six container base images
 and four server images are the target *(handbook 3.1, 7.2)*.
 
 ## 2. Business context and drivers
@@ -40,11 +40,11 @@ and four server images are the target *(handbook 3.1, 7.2)*.
 | Cloud command line | Single sign-on profiles; read-only by default, write roles by one-hour elevation *(handbook 2.4)* |
 | Container base images | 41, about a third from public registries *(handbook 3.6)* |
 | Server images | 17, several built by hand *(handbook 7.2)* |
-| Configuration | An agentless tool on about 830 data centre servers; weekly runs fail on about 4 %, often unnoticed *(handbook 7.1)* |
+| Configuration | An agentless tool on about 830 Linux servers in the data centre; weekly runs fail on about 4 %, often unnoticed *(handbook 7.1)* |
 
 ## 4. The problem
 
-*How should engineers reach about 1,600 servers in four estates without shared accounts or long-lived
+*How should engineers reach about 2,000 servers in four estates without shared accounts or long-lived
 keys, and how should every server and container start from a small set of owned images that are rebuilt
 and redeployed on a schedule?*
 

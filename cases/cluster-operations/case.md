@@ -16,9 +16,9 @@ Engineering Handbook* named in brackets; figures marked *(assumed)* are illustra
 ## 1. Enterprise and background
 
 Quillmere Retail Group runs four shared and two dedicated clusters on a managed Kubernetes service, two
-sandbox clusters for upgrade tests and 220 store clusters of one node, two in the 12 largest stores
-*(handbook 10.1, 13.5, 13.6)*. The shared clusters run about 180 services from 14 delivery teams
-*(handbook 11.1)*. The order platform's web pods scale on requests per second and its workers on queue
+sandbox clusters for upgrade tests and store clusters of one node, two in the 12 largest stores: about
+150 at the end of 2027 and all 220 in 2028 *(handbook 10.1, 13.5, 13.6; enterprise cloud strategy
+cases)*. The shared clusters run about 180 services from nine of the 14 delivery teams *(handbook 11.1)*. The order platform's web pods scale on requests per second and its workers on queue
 depth *(handbook 11.4)*. December trading carries the year.
 
 ## 2. Business context and drivers
@@ -130,7 +130,8 @@ the handbook's and the roadmap's work packages are illustrative; `assumptions.ya
   took card payments through their fallback path until a rebuild at 05:10 *(handbook 13.6; month
   assumed)*.
 - **The outcome.** In 2028 all 228 clusters reached the new version in ten weeks, two weeks before the
-  freeze, for about 60 engineer-hours; the 2028 peak ran with checkout at 620 ms *(handbook 11.6,
+  freeze, for about 60 engineer-hours. On Black Friday 2028 checkout ran at 620 ms; the next day a
+  regional outage moved it to the second region (enterprise cloud strategy cases) *(handbook 11.6,
   13.6)*.
 
 ## Provenance

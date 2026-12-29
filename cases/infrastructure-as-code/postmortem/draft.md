@@ -73,7 +73,7 @@ The harm was small because the overlap was found at the hub attachment, before a
 type: sequence
 id: fig-race
 title: "Two runs, one free range"
-alt: "Pipeline run 1 and pipeline run 2 both read the address spreadsheet within the same minute and both receive the same first free /23. Run 1 creates its account and attaches its spoke to the transit hub. Run 2 creates its account with the same range; the transit hub rejects the attachment because the routes overlap, and run 2 stops."
+alt: "Pipeline run 1 and pipeline run 2 both read the address spreadsheet within the same minute and both receive the same first free /23. Run 1 creates its account and attaches its spoke to the transit hub, which accepts it. Run 2 creates its account with the same range; the transit hub rejects the attachment because the routes overlap, and run 2 stops."
 participants:
   - id: r1
     kind: container
@@ -95,15 +95,23 @@ messages:
     to: file
     label: Read first free /23
   - from: file
+    to: r1
+    label: First free /23
+    kind: reply
+  - from: file
     to: r2
     label: Same range for both
     kind: reply
   - from: r1
     to: hub
-    label: Attach spoke
+    label: Account created; attach spoke
+  - from: hub
+    to: r1
+    label: Attached
+    kind: reply
   - from: r2
     to: hub
-    label: Attach spoke
+    label: Account created, same range; attach spoke
   - from: hub
     to: r2
     label: Rejected, routes overlap
@@ -122,7 +130,7 @@ Two approvals at 10:12 and 10:14, from a queue of six requests that had waited f
 
 # Resolution {#sec-resolution}
 
-The cloud foundation on-call engineer paused vending at 11:20, and the network team marked the range used. The next day the supplier portal test account's empty network was destroyed and recreated in a range the network team reserved by hand [@iac-assumptions]. On 28 April the pipeline began to reserve ranges through the address management system's API, in one atomic call, and runs were serialized; the four held requests were then released [@iac-handbook-6-6].
+The cloud foundation on-call engineer paused vending at 11:20, and the network team marked the range used. The next day the supplier portal test account's empty network was destroyed and recreated in a range the network team reserved by hand [@iac-assumptions]. On 27 April the network team loaded every existing spoke range from the hubs' route tables into the address management system [@iac-assumptions]. On 28 April the pipeline began to reserve ranges through the address management system's API, in one atomic call, and runs were serialized; the four held requests were then released [@iac-handbook-6-6].
 
 # Detection {#sec-detection}
 
@@ -148,7 +156,7 @@ The pipeline failed loudly: the hub attachment error named the overlapping route
 
 ## Where we got lucky {#sec-got_lucky}
 
-- The first account had no workloads yet; the order archive moved in weeks later.
+- The first account had no workloads yet; the order archive is due to move in during May.
 - Both runs targeted the same hub, which detected the overlap at once.
 
 # Timeline {#sec-timeline}

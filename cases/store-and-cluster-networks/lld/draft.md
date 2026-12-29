@@ -66,7 +66,7 @@ From the store router's segments to the hubs, and the hubs' routes to the primar
 
 # Context {#sec-context}
 
-The hubs sit in colocation sites and exchange routes with the primary cloud over two interconnects using BGP [@net-handbook-14-5]. Web and SaaS traffic leaves the store locally through the security service edge; everything else goes through the tunnels (enterprise cloud strategy cases). Internal services use certificates from an internal authority with 90-day lifetimes from 2027 [@net-handbook-14-4]. VPN tunnels to the cloud back up the two interconnects [@net-handbook-17-3].
+The hubs sit in colocation sites and exchange routes with the primary cloud using BGP, over interconnects from each hub to both EU regions [@net-handbook-14-5]. Web and SaaS traffic leaves the store locally through the security service edge; everything else goes through the tunnels (enterprise cloud strategy cases). Internal services use certificates from an internal authority with 90-day lifetimes from 2027 [@net-handbook-14-4]. VPN tunnels to the cloud back up the interconnects [@net-handbook-17-3].
 
 # Composition {#sec-composition}
 
@@ -90,7 +90,7 @@ Each store receives one /22 from the sites block of the address plan during its 
 type: c4-component
 id: fig-site
 title: "A store's connectivity to the hubs"
-alt: "Inside the store, the segments of the site template connect to the SD-WAN router. The router holds two IPsec tunnels to the colocation hubs, one over the fibre or broadband link and one over the 5G backup link. Both tunnels clamp the TCP segment size. The hubs summarize store routes and exchange them with the primary cloud over two interconnects."
+alt: "Inside the store, the segments of the site template connect to the SD-WAN router. The router holds two IPsec tunnels to the colocation hubs, one over the fibre or broadband link and one over the 5G backup link. Both tunnels clamp the TCP segment size. The hubs summarize store routes and exchange them with the primary cloud over interconnects to both regions."
 relation_labels: technology
 elements:
   - {id: seg, kind: component, label: "Site segments", technology: "Seven, in one /22", description: "Tills, terminals, kit", at: [0, 0]}
@@ -98,7 +98,7 @@ elements:
   - {id: fibre, kind: component, label: "Fibre tunnel", technology: "IPsec", description: "Path about 1,430 bytes", at: [0, 2]}
   - {id: g5, kind: component, label: "5G tunnel", technology: "IPsec", description: "Path about 1,400 bytes", at: [1, 2]}
   - {id: hub, kind: system, external: true, label: "Colocation hubs", description: "Summarize store /22s", at: [0, 3]}
-  - {id: cloud, kind: system, external: true, label: "Primary cloud", description: "BGP over two interconnects", at: [1, 3]}
+  - {id: cloud, kind: system, external: true, label: "Primary cloud", description: "BGP over interconnects", at: [1, 3]}
 boundaries:
   - {id: store, label: "Store", contains: [seg, router, fibre, g5]}
 relations:
@@ -120,7 +120,7 @@ Every store is the same, apart from its /22 and its links. The router carries bo
 | :--- | :--- | :--- |
 | Fibre or broadband | Local carrier | 100 to 500 Mbit/s; tunnel to both hubs |
 | 5G backup | Mobile carrier | Carrier tunnel inside the link; tunnel to both hubs |
-| Hubs to cloud | Primary cloud | BGP over two interconnects; VPN tunnels as backup [@net-handbook-14-5] [@net-handbook-17-3] |
+| Hubs to cloud | Primary cloud | BGP over interconnects from each hub to both regions; VPN tunnels as backup [@net-handbook-14-5] [@net-handbook-17-3] |
 | Router management | SD-WAN controller of the provider | Templates from the retailer's repository [@net-handbook-16-2] |
 
 : Interfaces {#tbl-interfaces}

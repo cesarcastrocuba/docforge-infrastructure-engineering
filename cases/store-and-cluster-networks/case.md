@@ -16,8 +16,8 @@ figures marked *(assumed)* are illustrative and listed in `assumptions.yaml`.
 
 Quillmere Retail Group's 220 stores move from private circuits to fibre or broadband with a 5G backup,
 with traffic to two colocation hubs in IPsec tunnels over both links (enterprise cloud strategy cases;
-*handbook 14.3*). Each store gets one /22, and the hubs exchange routes with the primary cloud over two
-interconnects using BGP *(handbook 14.1, 14.5)*. In the cloud, four shared Kubernetes clusters use the
+*handbook 14.3*). Each store gets one /22, and the hubs exchange routes with the primary cloud using BGP
+over interconnects from each hub to both EU regions *(handbook 14.1, 14.5)*. In the cloud, four shared Kubernetes clusters use the
 provider's default network plugin with kube-proxy in iptables mode *(handbook 15.6)*.
 
 ## 2. Business context and drivers
@@ -37,7 +37,7 @@ provider's default network plugin with kube-proxy in iptables mode *(handbook 15
 | --- | --- |
 | Store links | Fibre or broadband with 5G backup; IPsec tunnels to the hubs over both *(handbook 14.3)* |
 | Store addresses | One /22 per store, summarized at the hubs *(handbook 14.1)* |
-| Cloud routes | BGP over two interconnects; each store announces only its /22 *(handbook 14.5)* |
+| Cloud routes | BGP over interconnects from each hub to both regions; each store announces only its /22 *(handbook 14.5)* |
 | Cluster networking | Default plugin, kube-proxy in iptables mode; non-routed /16 pod range per cluster *(handbook 15.4, 15.6)* |
 | Host firewall | Rules in nftables syntax loaded from the image pipeline from 2027 *(handbook 15.2)* |
 | Store monitoring | Router metrics; synthetic tests and flow export planned for 2027 *(handbook 18.1, 18.2)* |

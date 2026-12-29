@@ -28,7 +28,7 @@ document_control:
     - version: "1.0.0"
       date: "2026-02-20"
       author: "Cloud foundation team lead"
-      changes: "Four batches by account type; import for long-lived resources, rebuild for simple ones; console write removed after each batch"
+      changes: "Four batches by account type; import for long-lived resources, rebuild for simple ones; console write removed for each account when its code is merged"
     - version: "1.1.0"
       date: "2026-04-17"
       author: "Cloud foundation team lead"
@@ -41,7 +41,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-In January 2026 about 40 % of Quillmere Retail Group's cloud resources had been created in consoles [@iac-handbook-5-6]. They included networks, databases and firewall rules in the 31 accounts that had been built by hand, among the 42 the retailer had in that cloud at the end of the first exit wave [@iac-assumptions]. Some had no owner tag, and nobody could say whether a resource had been made in a console, by a script or by code, because the cloud team had used all three side by side [@iac-handbook-5-1].
+In January 2026 about 40 % of Quillmere Retail Group's cloud resources had been created in consoles [@iac-handbook-5-6]. Almost all of them were networks, databases and firewall rules in the 31 accounts built by hand. The retailer had 42 accounts in that cloud at the end of the first exit wave [@iac-assumptions]. Some had no owner tag, and nobody could say whether a resource had been made in a console, by a script or by code, because the cloud team had used all three side by side [@iac-handbook-5-1].
 
 The exit waves cannot build on that. A firewall rule changed in a console is invisible to review, a database without code cannot be rebuilt in another region, and a nightly plan cannot report drift on a resource it does not know [@iac-handbook-5-2]. This plan brings every resource of the 31 accounts into code, or retires it, while production keeps running.
 
@@ -55,7 +55,7 @@ The exit waves cannot build on that. A firewall rule changed in a console is inv
 | :--- | :--- |
 | Accounts | 31: 3 shared, 12 production, 14 non-production, 2 sandbox and legacy [@iac-handbook-5-6] |
 | Resources | About 7,400 [@iac-handbook-5-6] |
-| Made by hand | About 40 % of cloud resources [@iac-handbook-1-2] |
+| Made by hand | About 40 % of the retailer's cloud resources, almost all in these accounts; the rest of these accounts came from scripts or early code without shared state [@iac-handbook-1-2] [@iac-assumptions] |
 | Methods | Consoles, shell scripts, declarative code for a few accounts; provider-native templates in two older accounts [@iac-handbook-5-1] [@iac-handbook-5-3] |
 | Tool | One multi-provider declarative tool chosen as the default in January 2026 [@iac-handbook-5-3] |
 | State | None for the hand-made resources; local state files for some scripted ones [@iac-assumptions] |
@@ -73,11 +73,11 @@ The exit waves cannot build on that. A firewall rule changed in a console is inv
 
 # Strategy by Workload {#sec-strategy_by_workload}
 
-The units of this plan are groups of resources in an account, not applications. The 7 Rs are used as follows [@iac-assumptions]:
+The units of this plan are groups of resources in an account, not applications. This plan uses three methods of its own rather than the 7 Rs. The inventory's strategy column maps them to retain, replatform and retire only because the template requires it [@iac-assumptions]:
 
-- **Retain** means the resource stays where it is; in this plan a retained resource is also *imported*: code is generated from it, cleaned, and applied until the plan shows no changes. Networks, DNS and data stores are imported, because recreating them would interrupt production [@iac-handbook-5-6].
-- **Replatform** means the resource is *rebuilt* from a library module and the old one removed. Compute and non-production resources are rebuilt, because a module brings tags, logging and guardrails that a generated copy lacks [@iac-handbook-5-6].
-- **Retire** means the resource is deleted or documented and left to die with its service.
+- **Import** (shown as retain): code is generated from the live resource, cleaned, and applied until the plan shows no changes. Networks, DNS and data stores are imported, because recreating them would interrupt production [@iac-handbook-5-6].
+- **Rebuild** (shown as replatform): the resource is rebuilt from a library module and the old one removed. Compute and non-production resources are rebuilt, because a module brings tags, logging and guardrails that a generated copy lacks [@iac-handbook-5-6].
+- **Retire**: the resource is deleted, or documented and left to die with its service.
 
 <!-- migration-inventory -->
 
@@ -179,6 +179,7 @@ elements:
   - {id: state, kind: database, label: "State backend", technology: "Locked, encrypted", description: "Read by few", at: [1, 3]}
 relations:
   - {from: lib, to: net, label: "Modules", technology: "Pinned versions"}
+  - {from: lib, to: lz, label: "Modules", technology: "Pinned versions"}
   - {from: lib, to: sol, label: "Modules", technology: "Pinned versions"}
   - {from: net, to: hub, label: "Applies", technology: "Pipeline"}
   - {from: lz, to: hub, label: "Applies", technology: "Pipeline"}
@@ -207,7 +208,7 @@ What can go wrong is an apply that changes production while the code is still be
 type: sequence
 id: fig-ttl
 title: "How a cleaned default reached 220 DNS records"
-alt: "An engineer cleans generated DNS code by removing properties that equal the provider's documented defaults, including the time to live. The plan shows 220 records changing, but the change reads as a small edit in a long plan, and the pull request is merged. The pipeline applies, and the records' time to live moves from 300 seconds, set by hand years earlier, to the provider default of one hour. Two days later a planned failover test of the supplier portal waits for cached answers to expire."
+alt: "An engineer cleans generated DNS code by removing properties believed to equal the provider's documented defaults, including the time to live. The plan shows 220 records changing, but the change reads as a small edit in a long plan, and the pull request is merged. The pipeline applies, and the records' time to live moves from 300 seconds, set by hand years earlier, to the provider default of one hour. Two days later a planned failover test of the supplier portal waits for cached answers to expire."
 participants:
   - id: eng
     kind: person
@@ -255,8 +256,8 @@ Check 2 found what the owning teams had forgotten: in batch 2, about 180 resourc
 | Measure | Target | Result, April 2027 |
 | :--- | :--- | :--- |
 | Accounts in code or retired | 31 | 31 [@iac-assumptions] |
-| Console write access | Removed everywhere | Removed everywhere; 11 emergency console changes, each followed by a pull request within two working days [@iac-assumptions] |
-| Cloud resources from code | About 90 % by end of 2027 | About 85 %, the rest emergency console fixes not yet written back and documented exceptions [@iac-assumptions] |
+| Console write access | Removed everywhere | Removed everywhere; break-glass used for 11 emergency fixes, several not written back within two working days (see drift) [@iac-assumptions] |
+| Cloud resources from code | About 90 % by end of 2027 | About 85 %; the rest resources made by hand in engineers' sandbox accounts, emergency fixes not yet written back and documented exceptions with owners [@iac-assumptions] |
 | Drift found by nightly plans | Measured | About 6 % of stacks a week [@iac-handbook-5-2] |
 
 : Acceptance and results {#tbl-results}
@@ -267,13 +268,13 @@ The sandbox account and an analytics trial account from 2017 were closed in Janu
 
 ## A default that was not the default {#sec-v11}
 
-On 24 March 2026, in the first batch, an engineer cleaned the generated DNS code by removing properties that matched the provider's documented defaults [@iac-handbook-5-6]. One of them was each record's time to live. The provider's default is one hour; the records had been set to 300 seconds by hand years earlier. The plan listed the change on 220 records, the reviewer read it as tidying, and the apply raised every one of them to an hour [@iac-handbook-5-6].
+On 24 March 2026, in the first batch, an engineer cleaned the generated DNS code, removing properties thought to match the provider's defaults [@iac-handbook-5-6]. One of them was each record's time to live, and it did not match. The provider's default is one hour; the records had been set to 300 seconds by hand years earlier. The plan listed the change on 220 records, the reviewer read it as tidying, and the apply raised every one of them to an hour [@iac-handbook-5-6].
 
 Nothing broke at once. Two days later a planned failover test of the supplier portal moved its record to the standby and waited: resolvers kept the old answer for up to an hour, and the test overran its window [@iac-handbook-5-6] [@iac-assumptions]. Version 1.1 changed the method. Imported resources keep every property, defaults included, until the plan shows no changes; simplification comes afterwards, one property at a time, with a plan between steps [@iac-handbook-5-6]. The infrastructure code guide gained its first rule: a reviewer must understand the plan without running the code [@iac-handbook-5-5].
 
 ## What the programme left behind {#sec-v12}
 
-The last batch ended on 22 January 2027; acceptance checks and the removal of the last console write roles closed the programme on 30 April 2027 with every account in code [@iac-assumptions]. It also left habits. Nightly plans report drift to owners; in 2027 they found drift in about 6 % of stacks each week, most of it emergency console fixes never written back [@iac-handbook-5-2]. Code health reviews from 2027 and the pull request rule for emergency changes aim to bring that to about 2 % [@iac-handbook-23-5].
+The last batch ended on 22 January 2027; acceptance checks and the removal of the last console write roles closed the programme on 30 April 2027 with every account in code [@iac-assumptions]. The old online order service was switched off on 3 November 2026, before the freeze, and its resources deleted (cloud and network architecture cases). The two template accounts are scheduled for rebuild with the default tool in the third quarter of 2027 [@iac-assumptions]. It also left habits. Nightly plans report drift to owners; in 2027 they found drift in about 6 % of stacks each week, most of it emergency console fixes never written back [@iac-handbook-5-2]. Code health reviews from 2027 and the pull request rule for emergency changes aim to bring that to about 2 % [@iac-handbook-23-5].
 
 # Risks {#sec-risks}
 

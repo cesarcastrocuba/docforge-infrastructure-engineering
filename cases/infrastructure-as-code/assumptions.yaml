@@ -5,7 +5,7 @@
 case: infrastructure-as-code
 assumptions:
   - id: calendar
-    value: "year 0 = 2025, year 1 = 2026, month N = N months after December 2025; options for the organization compared in December 2025; operating model 1.0 on 20 January 2026, 1.1 on 18 August 2026, 1.2 on 15 December 2028; migration plan 1.0 on 20 February 2026, 1.1 on 17 April 2026, 1.2 on 14 May 2027; batch 1 from 2 March to 17 April 2026, batch 2 from 4 May to 7 August 2026, batch 3 from 7 September to 30 October 2026, batch 4 from 11 to 22 January 2027; DNS times to live changed on 24 March 2026 and the failover test two days later; account vending live in April 2026; overlapping ranges on Tuesday 14 April 2026 (month 4), postmortem 30 April 2026; store registry outage on Thursday 16 July 2026 (month 7)"
+    value: "year 0 = 2025, year 1 = 2026, month N = N months after December 2025; options for the organization compared in December 2025; operating model 1.0 on 20 January 2026, 1.1 on 18 August 2026, 1.2 on 15 December 2028; migration plan 1.0 on 20 February 2026, 1.1 on 17 April 2026, 1.2 on 14 May 2027; batch 1 from 2 March to 17 April 2026, batch 2 from 4 May to 7 August 2026, batch 3 from 7 September to 30 October 2026, batch 4 from 11 to 22 January 2027; DNS times to live changed on 24 March 2026 and the failover test two days later; account vending live in April 2026; overlapping ranges on Tuesday 14 April 2026 (month 4), existing spoke ranges loaded into the address management system on 27 April, postmortem 30 April 2026; store registry outage on Thursday 16 July 2026 (month 7)"
     used_in: [case, operating-model, migration-plan, postmortem]
     why: "The handbook gives year 1 for the teams and the import, month 4 for the overlapping ranges and month 7 for the store outage; the calendar agreed for the cloud cases puts month 0 in December 2025."
     status: proposed
@@ -20,17 +20,17 @@ assumptions:
     why: "The handbook gives the chosen model and its measures, not the options rejected or the intermediate target."
     status: proposed
   - id: batch-detail
-    value: "the split of each batch into kinds of resource and their counts (B1-01 to B4-01); the dates and the one-week delay of batch 1; about 180 untracked resources found in batch 2; 11 emergency console changes; about 85 % of resources from code in April 2027; the 2017 trial account; local state files of the old scripts; the supplier portal as the failover test that overran"
+    value: "the split of each batch into kinds of resource and their counts (B1-01 to B4-01); the dates and the one-week delay of batch 1; about 180 untracked resources found in batch 2; 11 emergency console fixes through break-glass, several not written back within two working days; about 85 % of resources from code in April 2027, the rest hand-made resources in engineers' sandbox accounts, emergency fixes not yet written back and documented exceptions; the two template accounts scheduled for rebuild in the third quarter of 2027; the 2017 trial account; local state files of the old scripts; the supplier portal as the failover test that overran"
     used_in: [migration-plan]
     why: "The handbook gives four batches with their accounts, resources, methods and weeks, the DNS failure and the results at the end of year 2 and in year 3, not the inside of each batch."
     status: proposed
   - id: vending-incident
-    value: "the order archive production account and the supplier portal test account; approvals at 10:12 and 10:14; a queue of six requests on the first busy morning; vending paused for two weeks with four requests held; the address management system bought but planned for May; the times of detection and repair"
+    value: "the order archive production account and the supplier portal test account; approvals at 10:12 and 10:14; a queue of six requests on the first busy morning; vending paused for two weeks with four requests held; the address management system bought but planned for May; the existing ranges loaded on 27 April before the first reservation through the API; the times of detection and repair; the tickets, owners and dates of the actions"
     used_in: [postmortem]
     why: "The handbook gives two concurrent requests, a spreadsheet read twice, overlapping ranges, one account unable to attach to the hub, and the move to the address management system's API with serialized runs."
     status: proposed
   - id: review-additions
-    value: "the 42 accounts at the end of the first exit wave, of which 31 hand-built and 11 from the landing zone's early code; the pipeline reading the shared spreadsheet through its API; reviewers confirming deletion protection in each import plan; four of server operations' six engineers moved to other teams and two kept for colocation; acceptance checks and the last console write roles removed by 30 April 2027; the remainder of resources not from code"
+    value: "the 42 accounts at the end of the first exit wave, of which 31 hand-built and 11 from the landing zone's early code; the pipeline reading the shared spreadsheet through its API; reviewers confirming deletion protection in each import plan; four of server operations' six engineers moved to other teams and two kept for colocation; acceptance checks and the last console write roles removed by 30 April 2027; the remainder of resources not from code; the exit waves raising new accounts from about 15 to about 30 a year (88 accounts in May 2027 and about 120 in 2028 follow the enterprise cloud strategy cases); the old online order service switched off on 3 November 2026, as in the cloud and network architecture cases"
     used_in: [case, migration-plan, operating-model, postmortem]
     why: "The account totals follow the enterprise cloud strategy cases; the rest was chosen for this case."
     status: proposed

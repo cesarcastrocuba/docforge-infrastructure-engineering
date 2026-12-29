@@ -55,7 +55,7 @@ Cost and quality weigh most, because the case for self-hosting is cost at an acc
 
 # The First Four Months {#sec-results}
 
-| Measure | Catalogue model | Self-hosted (month 4) |
+| Measure | Catalogue model | Self-hosted (fourth month of service) |
 | :--- | :--- | :--- |
 | Cost per 1,000 texts | 100 (index) | About 45 |
 | Translation quality score (sampled review) | 4.3 of 5 | 4.2 of 5 |
