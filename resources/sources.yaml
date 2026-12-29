@@ -194,3 +194,92 @@ sources:
     title: "Ten images instead of fifty-eight, SSH keys replaced by sessions, and servers that booted without a name: illustrative assumptions (cases/images-and-access/assumptions.yaml)"
     publisher: "DocForge infrastructure engineering examples"
     date: "2026-12-29"
+  - id: rr-handbook-9-1
+    title: "Infrastructure Engineering Handbook, Section 9.1: Reconciliation Loops"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-2
+    title: "Infrastructure Engineering Handbook, Section 9.2: GitOps Tools"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-3
+    title: "Infrastructure Engineering Handbook, Section 9.3: Promotion between Environments"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-4
+    title: "Infrastructure Engineering Handbook, Section 9.4: Rebuilding an Environment from Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-5
+    title: "Infrastructure Engineering Handbook, Section 9.5: Emergency Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-9-6
+    title: "Infrastructure Engineering Handbook, Section 9.6: Worked Example — Rebuilding the Test Environment in Two Hours"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch09-gitops-for-infrastructure.qmd"
+  - id: rr-handbook-10-1
+    title: "Infrastructure Engineering Handbook, Section 10.1: The Control Plane"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch10-kubernetes-internals.qmd"
+  - id: rr-handbook-11-1
+    title: "Infrastructure Engineering Handbook, Section 11.1: Workload Resources"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: rr-handbook-11-3
+    title: "Infrastructure Engineering Handbook, Section 11.3: Affinity, Taints and Topology"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch11-workloads-scheduling-and-autoscaling.qmd"
+  - id: rr-handbook-12-1
+    title: "Infrastructure Engineering Handbook, Section 12.1: Volumes and the Container Storage Interface"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-2
+    title: "Infrastructure Engineering Handbook, Section 12.2: Databases on Kubernetes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-3
+    title: "Infrastructure Engineering Handbook, Section 12.3: Backing up Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-4
+    title: "Infrastructure Engineering Handbook, Section 12.4: Restoring Clusters"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-5
+    title: "Infrastructure Engineering Handbook, Section 12.5: Restore Drills"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-12-6
+    title: "Infrastructure Engineering Handbook, Section 12.6: Worked Example — Restoring a Cluster into Another Region"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd"
+  - id: rr-handbook-13-5
+    title: "Infrastructure Engineering Handbook, Section 13.5: Fleet Operations"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch13-extending-and-operating-clusters.qmd"
+  - id: rr-handbook-17-1
+    title: "Infrastructure Engineering Handbook, Section 17.1: Running DNS"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch17-dns-proxies-vpns-and-certificates.qmd"
+  - id: rr-assumptions
+    title: "A GitOps agent in every cluster, a test environment rebuilt in two hours, and a cluster restored into the other region: illustrative assumptions (cases/rebuild-and-restore/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"

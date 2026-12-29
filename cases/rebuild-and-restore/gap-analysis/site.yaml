@@ -1,0 +1,6 @@
+summary: "The first rebuild of the order platform's test environment took about two days and 14 manual steps; four monthly rebuilds later it took two hours and none. The gaps, their order, and the one a passing rebuild hid: add-ons that pulled from the production registry."
+section: "9.6, 9.4, 9.3"
+shows:
+  - "Gap matrix between the first rebuild and a rebuild with no manual step, from a CSV file"
+  - "Work packages closed one rebuild at a time"
+  - "The rebuild path that pulls only from code, images and backups"

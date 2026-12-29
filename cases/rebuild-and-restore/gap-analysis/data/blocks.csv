@@ -1,0 +1,13 @@
+id,name,domain,baseline,target,resolution,category,solution,depends_on,work_package
+G-01,Cluster and node pools from infrastructure code,technology,yes,yes,,,,,
+G-02,Add-ons and services synced by the cluster's GitOps agent,application,yes,yes,,,,,
+G-03,Queues and buckets from the solution repository,technology,yes,yes,,,,,
+G-04,DNS zone delegation and records created by hand (3 steps),technology,yes,no,eliminate,tools,Subdomain delegation and records in the shared DNS stack; the rebuild creates them,,WP-01
+G-05,Certificates requested and installed by hand (4 steps),technology,yes,no,eliminate,tools,Certificates issued automatically for the environment's names; trust bundle in the cluster's code,G-04,WP-01
+G-06,Database restored from a snapshot in the console (3 steps),data,yes,no,eliminate,tools,Restore job in the bootstrap pipeline from the latest masked copy,,WP-02
+G-07,Masked copy of production data refreshed weekly,data,no,yes,develop,information,Weekly masking job writes the copy the rebuild restores,,WP-02
+G-08,Secrets bootstrap from the vault (2 steps),technology,no,yes,develop,tools,Bootstrap pipeline stored in the vault seeds the agent's credentials and the secrets key access,,WP-03
+G-09,Add-on manifests that name the production registry,application,yes,no,eliminate,tools,Registry setting per environment in every manifest,,WP-03
+G-10,Admission policy rejecting production registries in rebuild environments,technology,no,yes,develop,tools,Policy in the rebuild cluster's baseline,G-09,WP-03
+G-11,Node pools sized for the restore (2 steps),technology,no,yes,develop,tools,Node pools pre-sized for the restore jobs and scaled down after,,WP-04
+G-12,Rebuild duration as a team measure,business,no,yes,develop,measurement,Rebuild on the first Monday of each month; duration and manual steps reported,,WP-04
