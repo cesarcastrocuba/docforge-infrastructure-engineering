@@ -1,0 +1,26 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: store-and-cluster-networks
+assumptions:
+  - id: calendar
+    value: "year 2 = 2027, year 3 = 2028, month N = N months after December 2025; store connectivity design 1.0 on 25 September 2026 and 1.1 on 2 June 2027; failover test on Tuesday 11 May 2027 (month 17), repeat test 25 May, rollout to the stores on the new WAN by 1 June 2027; eBPF plan 1.0 on 14 December 2026, 1.1 on 19 February 2027, 1.2 on 9 July 2027; sandbox trial 4 to 29 January 2027; non-production rebuilds 1 to 12 February, primary region rebuilt on 8 February, agent failure on 9 February, agent retired 11 February; production general pools 15 to 26 February; other pools March to 17 June; old plugin removed 24 June 2027 (month 18); terminal firmware 11 April 2028; camera system installed the week before 24 April 2028 (month 28); store report 8 May 2028, mitigation 11 May, template 24 May, alert 9 June, postmortem 16 June 2028 (month 29)"
+    used_in: [case, lld, migration-plan, postmortem]
+    why: "The handbook gives month 17 for the failover test, months 13 to 18 for the plugin migration and months 28 and 29 for the camera and the payment failures; the calendar agreed for the cloud cases puts month 0 in December 2025, and the order platform's mesh begins on 1 March 2027."
+    status: proposed
+  - id: store-design
+    value: "the sizes of the seven segments in a store's /22; about 300 addresses in use in the largest store; four tunnels per router; a margin of 20 bytes on the 5G path; the 34 stores as those whose backup carrier adds its own tunnel; stores still moving receiving the fix with the template"
+    used_in: [lld]
+    why: "The handbook gives the /22 per store, the tunnels over both links, the BGP routes, the packet size table, the 34 stores, the fix and the rollout; the seven-segment template comes from the enterprise cloud strategy cases."
+    status: proposed
+  - id: plugin-plan
+    value: "the units and waves P-01 to P-10; the dedicated and store clusters out of scope; general pools first for the mesh; one change per cluster per night shared with the mesh; the migration night's checks and rollback; the agent failure one day after the rebuild; the agent's licence not renewed"
+    used_in: [migration-plan]
+    why: "The handbook gives the reasons, the plugin, the sandbox month, non-production rebuilt, production pool by pool in migration mode, second region first, the agent failure, and the results by month 18."
+    status: proposed
+  - id: noon-incident
+    value: "the firmware date; two weeks of loss in the synthetic test history before the report; the dates of the report, the mitigation, the template and the alert; no alert threshold on the synthetic test before June 2028; the tickets and owners of the actions"
+    used_in: [postmortem]
+    why: "The handbook gives one large store, about 15 minutes of failures most weekdays around noon, the link table, the camera system installed in month 28, payments classified by port, 60 stores with the firmware, 80 more cameras due and the fixes."
+    status: proposed

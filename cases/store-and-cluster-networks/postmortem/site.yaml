@@ -1,0 +1,5 @@
+summary: "One large store lost card payments for about 15 minutes most weekdays at noon: a new camera system uploaded at about 180 Mbit/s, and new terminal firmware had moved payments to a port the store's quality-of-service policy put in the default class."
+section: "18.6, 18.1, 18.2, 18.3"
+shows:
+  - "Timeline and action items generated from CSV files"
+  - "A sequence of payment traffic queued behind a camera upload"

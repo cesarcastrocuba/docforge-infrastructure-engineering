@@ -372,3 +372,92 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch19-diagnosing-infrastructure.qmd"
+  - id: net-handbook-14-1
+    title: "Infrastructure Engineering Handbook, Section 14.1: Addresses, Routes and Packets"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-3
+    title: "Infrastructure Engineering Handbook, Section 14.3: MTU, Fragmentation and NAT"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-4
+    title: "Infrastructure Engineering Handbook, Section 14.4: TLS on the Wire"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-5
+    title: "Infrastructure Engineering Handbook, Section 14.5: Routing Protocols in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-14-6
+    title: "Infrastructure Engineering Handbook, Section 14.6: Worked Example — The Packets That Were Too Large"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd"
+  - id: net-handbook-15-2
+    title: "Infrastructure Engineering Handbook, Section 15.2: Packet Filtering with nftables"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-3
+    title: "Infrastructure Engineering Handbook, Section 15.3: eBPF in the Network Path"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-4
+    title: "Infrastructure Engineering Handbook, Section 15.4: Container Network Interfaces"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-5
+    title: "Infrastructure Engineering Handbook, Section 15.5: Kubernetes Services and Network Policies"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-15-6
+    title: "Infrastructure Engineering Handbook, Section 15.6: Worked Example — Moving Clusters to an eBPF Network Plugin"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch15-linux-and-container-networking.qmd"
+  - id: net-handbook-16-2
+    title: "Infrastructure Engineering Handbook, Section 16.2: Automating Network Devices"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: net-handbook-16-3
+    title: "Infrastructure Engineering Handbook, Section 16.3: Network Source of Truth"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: net-handbook-17-3
+    title: "Infrastructure Engineering Handbook, Section 17.3: VPNs with IPsec and WireGuard"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch17-dns-proxies-vpns-and-certificates.qmd"
+  - id: net-handbook-18-1
+    title: "Infrastructure Engineering Handbook, Section 18.1: Monitoring Networks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-handbook-18-2
+    title: "Infrastructure Engineering Handbook, Section 18.2: Flow Logs and Packet Capture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-handbook-18-3
+    title: "Infrastructure Engineering Handbook, Section 18.3: A Method for Finding the Fault"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-handbook-18-6
+    title: "Infrastructure Engineering Handbook, Section 18.6: Worked Example — The Store That Lost Its Payments at Noon"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch18-network-monitoring-and-troubleshooting.qmd"
+  - id: net-assumptions
+    title: "Packets too large for the 5G backup, four clusters on an eBPF plugin, and a camera that took the payments at noon: illustrative assumptions (cases/store-and-cluster-networks/assumptions.yaml)"
+    publisher: "DocForge infrastructure engineering examples"
+    date: "2026-12-29"

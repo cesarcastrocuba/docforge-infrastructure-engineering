@@ -1,0 +1,6 @@
+summary: "Four shared clusters move from the provider's default network plugin and iptables kube-proxy to an eBPF plugin with flow records: a sandbox month, non-production rebuilt from code, production node pool by node pool at night; a monitoring agent's own rules break two services in non-production and the agent leaves."
+section: "15.6, 15.2, 15.3, 15.4, 15.5"
+shows:
+  - "Clusters and node pools with their strategy and wave, from a CSV file"
+  - "One node pool's migration night, with both plugins side by side"
+  - "How a monitoring agent's iptables rules intercepted pod traffic"

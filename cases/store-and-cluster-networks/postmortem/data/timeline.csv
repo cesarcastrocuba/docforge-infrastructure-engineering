@@ -1,0 +1,11 @@
+time,event,source
+2028-04-11T00:00:00+02:00,Payment terminal firmware update rolled out by the vendor to 60 stores including this one; payments move to another port,Vendor release record
+2028-04-24T12:02:00+02:00,First weekday on which the store's synthetic payment test shows loss around noon after the camera system's installation the week before,Synthetic test history
+2028-05-08T13:30:00+02:00,Store manager reports card payments failing around noon most days; terminals falling back to offline limits,Service desk
+2028-05-09T10:00:00+02:00,Network team opens a fault record using the troubleshooting template: symptom and scope,Fault record
+2028-05-09T12:02:00+02:00,One-minute link metrics: store fibre at 100 % from 12:02; synthetic payment loss 6 %,Observability platform
+2028-05-09T12:30:00+02:00,Flow records show the camera system uploading at about 180 Mbit/s to its cloud service; payments marked in the default class,Flow collector
+2028-05-10T09:00:00+02:00,Facilities confirms the camera system installed in April uploads recordings at noon; terminal vendor confirms the port change,Fault record
+2028-05-11T02:00:00+02:00,Camera uploads in this store moved to 02:00 with a rate limit; no payment loss at noon the same day,Change record
+2028-05-24T17:00:00+02:00,Store template classifies payments by application signature and destination; rolled out in waves,Change record
+2028-06-09T17:00:00+02:00,Synthetic payment test alert at 2 % loss live in every store; network review required for new store devices,Change record
