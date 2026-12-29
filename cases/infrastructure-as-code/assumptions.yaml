@@ -29,3 +29,8 @@ assumptions:
     used_in: [postmortem]
     why: "The handbook gives two concurrent requests, a spreadsheet read twice, overlapping ranges, one account unable to attach to the hub, and the move to the address management system's API with serialized runs."
     status: proposed
+  - id: review-additions
+    value: "the 42 accounts at the end of the first exit wave, of which 31 hand-built and 11 from the landing zone's early code; the pipeline reading the shared spreadsheet through its API; reviewers confirming deletion protection in each import plan; four of server operations' six engineers moved to other teams and two kept for colocation; acceptance checks and the last console write roles removed by 30 April 2027; the remainder of resources not from code"
+    used_in: [case, migration-plan, operating-model, postmortem]
+    why: "The account totals follow the enterprise cloud strategy cases; the rest was chosen for this case."
+    status: proposed

@@ -127,12 +127,12 @@ The decision is confirmed when no authorized keys remain on any server, the bast
 ## The provider's managed sessions everywhere {#sec-option-sessions}
 
 - Good, because one method and one runbook.
-- Bad, because servers outside the provider would need hybrid activation and agents reaching the provider from the data centre and every store, for servers with under three years to live [@ima-assumptions].
+- Bad, because servers outside the provider would need hybrid activation and agents reaching the provider from the data centre and every store, for data centre servers with under three years to live and store servers already reached through the store management service [@ima-assumptions].
 
 ## SSH certificates signed after single sign-on everywhere {#sec-option-certificates}
 
 - Good, because one method across all estates.
-- Bad, because cloud servers would need inbound SSH paths that the landing zone was built to avoid [@ima-handbook-2-6].
+- Bad, because it would reopen inbound SSH on the cloud management network, which managed sessions keep closed [@ima-handbook-2-6].
 
 ## Managed sessions in the cloud, SSH certificates elsewhere {#sec-option-hybrid}
 

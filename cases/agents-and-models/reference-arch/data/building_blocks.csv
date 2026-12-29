@@ -13,5 +13,5 @@ SBB-04,Egress proxy,sbb,technology,REF-03,Allow list of three internal services:
 SBB-05,Host rule for link-local traffic,sbb,technology,REF-03,Host-level rule that drops all guest traffic to link-local addresses; tested in every image release,,current,Kubernetes platform team lead
 SBB-06,Task token broker,sbb,technology,REF-04,Issues a token for one repository valid for the task only; revokes it when the sandbox ends,,current,Security architecture
 SBB-07,Results bucket with per-task prefixes,sbb,technology,REF-05,Object storage in the sandbox account; a host may write only its own task prefix and cannot list others,,current,Kubernetes platform team lead
-SBB-08,Sandbox account,sbb,technology,REF-06,Dedicated cloud account for the sandbox hosts under the sandbox organizational unit; no peering to production,,current,Cloud foundation team
-SBB-09,Infrastructure agent profile,sbb,technology,"REF-03,REF-04",Allow list adds three read-only tool servers and the pipeline's plan endpoint; token scoped to one module repository,,current,Platform team lead
+SBB-08,Sandbox account,sbb,technology,REF-06,Dedicated cloud account for the sandbox hosts under the shared services organizational unit with its own guardrails; no peering to production,,current,Cloud foundation team
+SBB-09,Infrastructure agent profile,sbb,technology,"REF-03,REF-04",Allow list adds three read-only tool servers and the pipeline's plan endpoint; token scoped to one module repository,,current,Cloud foundation team lead

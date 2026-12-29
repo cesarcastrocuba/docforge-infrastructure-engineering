@@ -77,7 +77,7 @@ The store replenishment service sets the plan's most visible deadline. Without i
 
 The strategy is backup and restore. A warm standby of the whole shared cluster would double its cost for services whose tolerances allow a restore [@rr-assumptions]. The backup tool copies cluster objects and volume snapshots daily to the vault, immutable for 35 days [@rr-handbook-12-3]. The cluster itself is not backed up: it is rebuilt from code, and its add-ons are synced from Git [@rr-handbook-12-6].
 
-The three storage classes, zonal standard, zonal fast and regional replicated, all have snapshot copies in the second region since November 2027 [@rr-handbook-12-1] [@rr-handbook-12-6]. The message broker runs three replicas and is restored from its volumes; the search engine is rebuilt from its source data rather than restored [@rr-handbook-12-2].
+The three storage classes, zonal standard, zonal fast and regional replicated, all have snapshot copies in the second region since November 2027 [@rr-handbook-12-1] [@rr-handbook-12-6]. The message broker runs three replicas and is restored from its volumes; its 24-hour RPO is acceptable because the replenishment service republishes the day's orders to stores from its own database after a restore [@rr-assumptions]. The search engine's index is rebuilt from its source data rather than restored; its snapshots are kept only to shorten that rebuild, which is why it is listed with the restored services [@rr-handbook-12-2] [@rr-assumptions].
 
 @fig-restore shows the restore in the order the first drill taught.
 

@@ -62,10 +62,10 @@ The harm was small because the overlap was found at the hub attachment, before a
 
 | Factor | What the design assumed | What was true on 14 April |
 | :--- | :--- | :--- |
-| Address source | The address management system reserves ranges | It was bought but not yet connected; the pipeline read a nightly export of the network team's spreadsheet [@iac-handbook-6-6] |
+| Address source | The address management system reserves ranges | It was bought but not yet connected; the pipeline read the network team's shared spreadsheet through its API [@iac-handbook-6-6] [@iac-assumptions] |
 | Concurrency | Requests arrive a few a month, one at a time | Vending had opened that month; six requests had waited for it and were approved in one morning [@iac-assumptions] |
-| Reservation | Reading a free range reserves it | The export was a file; reading it changed nothing, and the spreadsheet was updated by hand after each run [@iac-assumptions] |
-| Checks before creation | The hub rejects overlaps | It did, but only at attachment, after the account and its network existed [@iac-handbook-16-1] |
+| Reservation | Reading a free range reserves it | Reading a row changed nothing; a person marked the range used by hand after each run [@iac-assumptions] |
+| Checks before creation | The hub rejects overlaps | It did, but only at attachment, after the account and its network existed [@iac-assumptions] |
 
 : Factors and the information available {#tbl-factors}
 
@@ -73,7 +73,7 @@ The harm was small because the overlap was found at the hub attachment, before a
 type: sequence
 id: fig-race
 title: "Two runs, one free range"
-alt: "Pipeline run 1 and pipeline run 2 both read the address export file within the same minute and both receive the same first free /23. Run 1 creates its account and attaches its spoke to the transit hub. Run 2 creates its account with the same range; the transit hub rejects the attachment because the routes overlap, and run 2 stops."
+alt: "Pipeline run 1 and pipeline run 2 both read the address spreadsheet within the same minute and both receive the same first free /23. Run 1 creates its account and attaches its spoke to the transit hub. Run 2 creates its account with the same range; the transit hub rejects the attachment because the routes overlap, and run 2 stops."
 participants:
   - id: r1
     kind: container
@@ -83,7 +83,7 @@ participants:
     label: Run 2, supplier portal test
   - id: file
     kind: database
-    label: Address export file
+    label: Address spreadsheet
   - id: hub
     kind: container
     label: Transit hub
@@ -112,7 +112,7 @@ messages:
 
 # Root Causes {#sec-root_causes}
 
-**A read that was not a reservation.** The pipeline treated the first free range in a file as its own. Nothing recorded that it had taken the range until a person updated the spreadsheet after the run [@iac-handbook-6-6]. Any two runs close enough together would take the same range; the first busy morning made them close enough.
+**A read that was not a reservation.** The pipeline treated the first free range in the spreadsheet as its own. Nothing recorded that it had taken the range until a person updated the spreadsheet after the run [@iac-handbook-6-6]. Any two runs close enough together would take the same range; the first busy morning made them close enough.
 
 **A temporary shortcut that outlived its plan.** Vending was built in the first quarter of 2026 against the spreadsheet so that it could open in April, with the address management system to follow in May [@iac-assumptions]. The design note named the risk of concurrent runs and judged it unlikely at a few requests a month. It did not foresee the queue of requests waiting for vending to open.
 
@@ -126,7 +126,7 @@ The cloud foundation on-call engineer paused vending at 11:20, and the network t
 
 # Detection {#sec-detection}
 
-The pipeline failed loudly: the hub attachment error named the overlapping route. The on-call engineer read it seven minutes after the failure and found the cause in another 30 minutes [@iac-assumptions]. No alert covered overlapping ranges before an attachment; action AV-03 adds a plan policy that checks before the account is created.
+The pipeline failed loudly: the hub attachment error named the overlapping route. The on-call engineer read it seven minutes after the failure and found the same range in both accounts at once; vending was paused 35 minutes later, once the queued requests had been checked [@iac-assumptions]. No alert covered overlapping ranges before an attachment; action AV-03 adds a plan policy that checks before the account is created.
 
 # Action Items {#sec-action_items}
 

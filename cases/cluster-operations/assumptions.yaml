@@ -20,7 +20,12 @@ assumptions:
     why: "The handbook gives the sale, the single adapter replica moved by consolidation at 08:40, 35 minutes at 24 pods, 2.1 seconds, about 3 % abandoned checkouts, the switch to CPU at 09:15 and the fixes."
     status: proposed
   - id: fleet-plan
-    value: "the nine work packages, their plateaus, quarters and owners; about 150 store clusters in January 2028; the start of the third upgrade on 28 August; the canary node pool as a 2028 work package"
+    value: "the nine work packages (seven in version 1.0), their plateaus, quarters and owners; the start of the third upgrade on 28 August; the canary node pool as a 2028 work package"
     used_in: [roadmap]
     why: "The handbook gives the rings, the clusters, the store window, the failures and results of the year 3 upgrade, the operators, add-ons and controller rules; the canary pool comes from its Chapter 19."
+    status: proposed
+  - id: review-additions
+    value: "the adapter's slow start against the busy metrics backend; RE-04 closed by 19 November and PE-02 on 25 November 2027; the general pool covered by the consolidation pause"
+    used_in: [postmortem]
+    why: "The handbook gives the replaced node, the single adapter replica and the 35 minutes; the mechanism of the slow start is chosen for this case."
     status: proposed

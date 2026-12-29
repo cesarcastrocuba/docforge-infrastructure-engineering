@@ -3,5 +3,5 @@ FB-01,Enable the hypervisor's first-boot data source in the Linux image definiti
 FB-02,Boot tests on the cloud and the colocation cluster and the store test node use each platform's real provisioning path with first-boot data; no pre-configured networks,prevent,p0,Observability and tooling team lead,2027-03-15,done,IMG-302
 FB-03,Each image lists its enabled first-boot data sources and the pipeline checks the list against the platforms it publishes to,detect,p1,Observability and tooling team lead,2027-03-31,done,IMG-305
 FB-04,Replace the eight hand-built servers with servers from the corrected image,mitigate,p1,Server operations lead,2027-03-26,done,SO-412
-FB-05,A new image reaches a platform's production channel only after one real server on that platform has run it for a week,process,p1,Observability and tooling team lead,2027-04-30,done,IMG-309
-FB-06,Inventory alert when a new server does not register within 15 minutes of starting,detect,p2,Server operations lead,2027-05-28,done,SO-418
+FB-05,A new image reaches a platform's production channel only after one real server on that platform has run it for a week,process,p1,Observability and tooling team lead,2027-04-30,open,IMG-309
+FB-06,Inventory alert when a new server does not register within 15 minutes of starting,detect,p2,Server operations lead,2027-05-28,open,SO-418

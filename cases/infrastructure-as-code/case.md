@@ -24,7 +24,7 @@ colocation site, the cloud and the stores *(handbook 1.6)*.
 
 - **A migration that needs accounts quickly.** The exit waves need new cloud accounts every month, and
   a new account takes two to three weeks and four tickets *(handbook 6.6)*.
-- **Hand-made cloud resources.** About 40 % of the cloud resources in 31 accounts were created in
+- **Hand-made cloud resources.** About 40 % of the cloud resources in the 31 hand-built accounts were created in
   consoles, some without an owner tag, and production cannot stop for rebuilds *(handbook 5.6)*.
 - **Toil.** Engineers spend about 55 % of their time on manual tasks: account requests, certificate
   renewals and server patching *(handbook 1.1)*.
@@ -60,7 +60,7 @@ every change goes through review and a pipeline?*
 ## 6. Scope
 
 **In scope:** the infrastructure teams and their responsibilities; the import or rebuild of every
-resource in the 31 existing accounts; account vending from the landing zone repository.
+resource in the 31 hand-built accounts (the other 11 of the 42 came from the landing zone's early code); account vending from the landing zone repository.
 
 **Out of scope:** the landing zone's design and its guardrails (the enterprise cloud strategy cases),
 base images and administrative access (the images and access case of this site), the data centre

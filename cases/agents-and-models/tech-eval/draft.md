@@ -49,9 +49,9 @@ The decision of January was a trial. This evaluation is the review promised then
 
 # Criteria and Weights {#sec-criteria_and_weights}
 
-Cost and quality weigh most, because the case for self-hosting is cost at an acceptable quality. Operations and control together weigh as much as cost, because a cheaper model that fails on a Monday morning costs more than it saves, as the first week showed [@am-handbook-21-6]. The weights were agreed with the finance partner and the e-commerce content lead before the results were scored [@am-assumptions].
+Cost and quality weigh most, because the case for self-hosting is cost at an acceptable quality. Operations and control together weigh more than cost and quality combined, 55 against 45, because a cheaper model that fails on a Monday morning costs more than it saves, as the first week showed [@am-handbook-21-6]. The weights were agreed with the finance partner and the e-commerce content lead before the results were scored [@am-assumptions].
 
-**Quality threshold.** The e-commerce content lead set a threshold before the trial: at least 4.0 of 5 on the sampled review, with no country below 3.8 [@am-assumptions]. An option below it cannot be recommended, whatever its cost.
+**Quality threshold.** The e-commerce content lead set a threshold before the trial: at least 4.0 of 5 on the sampled review, with no country below 3.8 [@am-assumptions]. An option below it cannot be recommended, whatever its cost. In April 2028 the self-hosted model's lowest country scored 3.9 [@am-assumptions].
 
 # The First Four Months {#sec-results}
 

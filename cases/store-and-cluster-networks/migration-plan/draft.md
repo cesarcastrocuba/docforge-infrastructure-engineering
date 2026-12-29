@@ -41,7 +41,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-Quillmere Retail Group's four shared clusters, production and non-production in each EU region, use the provider's default network plugin with kube-proxy in iptables mode [@net-handbook-15-6]. In January 2027 the primary production cluster had about 1,900 services and endpoints objects. Endpoint changes took up to 40 seconds to reach every node, and each node carried about 31,000 netfilter rules [@net-handbook-15-6]. A pod that moved could receive traffic meant for its old address for most of a minute.
+Quillmere Retail Group's four shared clusters, production and non-production in each EU region, use the provider's default network plugin with kube-proxy in iptables mode [@net-handbook-15-6]. In January 2027 the primary production cluster had about 1,900 services and endpoints objects. Endpoint changes took up to 40 seconds to reach every node, and each node carried about 31,000 netfilter rules [@net-handbook-15-6]. When a pod moved, some nodes kept sending traffic to its old address for most of a minute.
 
 There was a second reason. The order platform will move to default deny network policies and mutual TLS from March 2027, and its architects want to build the policies from the calls that really happen (cloud and network architecture cases). The default plugin gives no flow visibility [@net-handbook-15-6]. This plan moves the four shared clusters to an eBPF plugin with kube-proxy replacement and flow records.
 
@@ -89,7 +89,7 @@ Non-production clusters were rebuilt from code with the new plugin, because a re
 | 1 | Sandbox trial | 4 to 29 January 2027 | As planned |
 | 2 | Non-production clusters rebuilt; monitoring agent retired | 1 to 12 February | Agent retired 11 February, after the failure of 9 February |
 | 3 | General pools of both production clusters, second region first | 15 to 26 February | As planned; flow records on every order platform namespace from 26 February |
-| 4 | Memory and spot pools of both production clusters | March to June | One pool per night, on nights without a mesh change; finished 17 June |
+| 4 | Memory and spot pools of both production clusters | March to June | One pool per zone per night, twelve pool-zones in all, on nights without a mesh change and outside the two promotion freezes of spring; finished 17 June |
 | 5 | Old plugin and kube-proxy removed | June | 24 June |
 
 : Waves [@net-handbook-15-6] [@net-assumptions] {#tbl-waves}

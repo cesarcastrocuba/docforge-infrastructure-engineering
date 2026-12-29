@@ -112,7 +112,7 @@ relations:
 
 # Logical Structure {#sec-logical_structure}
 
-Every store is the same, apart from its /22 and its links. The router carries both tunnels at all times and moves traffic to the 5G tunnel when the fibre tunnel fails its probes; payment traffic keeps its priority class on both [@net-handbook-14-3] [@net-assumptions]. The hubs accept from each store only its own /22 and summarize all store ranges towards the cloud, so the cloud's route tables hold one summary per hub instead of 220 store routes [@net-handbook-14-1] [@net-handbook-14-5].
+Every store is the same, apart from its /22 and its links. The router carries both tunnels at all times and moves traffic to the 5G tunnel when the fibre tunnel fails its probes; payment traffic keeps its priority class on both [@net-handbook-14-3] [@net-assumptions]. The hubs accept from each store only its own /22 and pass it to the cloud over BGP; towards the stores they summarize the cloud prefixes, so a store router holds a few summary routes instead of every cloud subnet [@net-handbook-14-1] [@net-handbook-14-5].
 
 # Interfaces {#sec-interfaces}
 
@@ -215,7 +215,7 @@ The monthly failover test switches every store of one country to its 5G link for
 
 On 11 May 2027 the test passed those checks, but the night's price file download stalled in 34 stores and label images failed to load on handhelds [@net-handbook-14-6]. Captures at a store router and at the hub during a repeat test showed small packets passing both ways, full-size packets from the hub never arriving, and no ICMP coming back [@net-handbook-14-6]. In a real fibre outage those stores would have opened with yesterday's prices; promotions starting that day would have shown wrong shelf prices [@net-handbook-14-6].
 
-Since version 1.1 the test also transfers a large file over the 5G tunnel in every store [@net-handbook-14-6]. A repeat test in the same country on 25 May passed in every store, and the change reached every store on the new WAN within two weeks, by 1 June; stores still moving receive it with the template [@net-handbook-14-6] [@net-assumptions]. The 34 stores were those whose backup carrier adds its own tunnel; stores of the same country on another carrier passed by a margin of a few bytes [@net-assumptions].
+Since version 1.1 the test also transfers a large file over the 5G tunnel in every store [@net-handbook-14-6]. A repeat test in the same country on 25 May passed in every store, and the change reached every store on the new WAN within two weeks, by 1 June; stores still moving receive it with the template [@net-handbook-14-6] [@net-assumptions]. The 34 stores were those whose backup carrier adds its own tunnel; stores of the same country on another carrier passed with no margin to spare, as the fibre path does [@net-assumptions].
 
 # Traceability {#sec-traceability}
 

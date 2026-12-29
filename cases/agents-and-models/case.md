@@ -1,6 +1,6 @@
 ---
 title: A sandbox that could read its host's credentials, an agent that removed a deletion protection, and a model that cost less after its first week
-summary: The Kubernetes platform team builds a microVM sandbox where coding agents run builds and tests, and closes a path to the host's credentials that a security test found; the platform team puts an agent to work on 600 infrastructure modules and learns from a development queue it replaced; and the AI platform team decides, after four months, where its self-hosted translation model belongs.
+summary: The Kubernetes platform team builds a microVM sandbox where coding agents run builds and tests, and closes a path to the host's credentials that a security test found; the cloud foundation team puts an agent to work on 600 infrastructure modules and learns from a development queue it replaced; and the AI platform team decides, after four months, where its self-hosted translation model belongs.
 source:
   title: Infrastructure Engineering Handbook
   url: https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd
@@ -8,7 +8,7 @@ source:
 ---
 # A sandbox that could read its host's credentials, an agent that removed a deletion protection, and a model that cost less after its first week
 
-This is the brief the Kubernetes platform team, the platform team and the AI platform team work from.
+This is the brief the Kubernetes platform team, the cloud foundation team and the AI platform team work from.
 Facts marked *(handbook 4.6)* or similar come from the section of the *Infrastructure Engineering
 Handbook* named in brackets; figures marked *(assumed)* are illustrative and listed in
 `assumptions.yaml`.
@@ -33,7 +33,7 @@ the cloud's *(handbook 21.6; cloud and network architecture cases)*.
 
 ## 3. Current state
 
-| Area | Late 2026 |
+| Area | Early 2027 |
 | --- | --- |
 | Agent runtime | Read-only diagnostic agent; analysis agent in a sandboxed runtime on the AI cluster *(handbook 4.3)* |
 | Infrastructure changes | Pipeline applies after review; plan summaries on every pull request *(handbook 20.2)* |
@@ -71,7 +71,7 @@ models (the AI governance and AI systems cases).
 | Role | Interest | Decision rights |
 | --- | --- | --- |
 | Kubernetes platform team lead | Sandbox hosts and their isolation | Owns the sandbox service (A) |
-| Platform team lead | Infrastructure modules and their pipeline | Owns the agent pilot (A) |
+| Cloud foundation team lead | Infrastructure modules and their pipeline | Owns the agent pilot (A) |
 | AI platform team lead | Model serving and accelerator capacity | Owns the translation service (A) |
 | Security architecture | Isolation, identities and tests | Consulted; runs the security tests (C) |
 | Developer platform lead | Coding agents that use the sandboxes | Consulted (C) |

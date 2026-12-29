@@ -21,7 +21,7 @@ document_control:
     - "Security architecture"
     - "Developer platform lead"
     - "Network team lead"
-    - "Platform team lead"
+    - "Cloud foundation team lead"
   approvers:
     - "Design authority"
   history:
@@ -158,7 +158,7 @@ In August 2027, month 20 of the retailer's calendar, a security test ran exactly
 
 ## Infrastructure agents {#sec-infra-agents}
 
-From January 2028 the platform team's agent takes infrastructure tasks: version upgrades, policy finding fixes and drift written back to code [@am-handbook-20-6] [@am-assumptions]. It uses the same sandbox with its own profile (SBB-09): the allow list adds the three read-only tool servers the retailer approved, for module and plan lookup, cloud inventory and cluster state, and the pipeline's plan endpoint, which runs plans with its read-only plan role [@am-handbook-20-3] [@am-handbook-20-6]. Its token opens one module repository. No profile gives an agent apply rights or a route to a production account [@am-handbook-20-4].
+From January 2028 the cloud foundation team's agent takes infrastructure tasks: version upgrades, policy finding fixes and drift written back to code [@am-handbook-20-6] [@am-assumptions]. It uses the same sandbox with its own profile (SBB-09): the allow list adds the three read-only tool servers the retailer approved, for module and plan lookup, cloud inventory and cluster state, and the pipeline's plan endpoint, which runs plans with its read-only plan role [@am-handbook-20-3] [@am-handbook-20-6]. Its token opens one module repository. No profile gives an agent apply rights or a route to a production account [@am-handbook-20-4].
 
 # Architecture Building Blocks {#sec-architecture_building_blocks}
 

@@ -4,7 +4,7 @@ doc_type: "operating-model"
 subtitle: "From three ticket-driven groups to five product teams and server operations, working as code"
 organization: "Quillmere Retail Group, infrastructure engineering"
 value_proposition: "Delivery teams get accounts, networks, clusters and servers that are built from code, owned by a named team and changed safely, within hours instead of weeks"
-horizon: "31 December 2026, end of year 1 of the data centre exit"
+horizon: "30 June 2028, the last hall of the data centre closed"
 integration: "high"
 standardization: "high"
 version: "1.2.0"
@@ -120,13 +120,13 @@ series: [{label: "Servers", counts: [10, 3]}, {label: "Network", counts: [8, 6]}
 
 **Toil, measured and capped.** Before choosing what to automate, every engineer recorded manual work for two weeks [@iac-handbook-1-6]. The three largest sources became the first automation targets: account vending, certificate renewal and image rebuilds. Toil is capped at half of each engineer's time; above the cap, the team's product work stops until automation brings it back [@iac-handbook-1-6].
 
-**Responsibility tables.** Since version 1.1, every shared product has a table of who builds it, who runs it and who repairs it, and which other teams can break it [@iac-handbook-1-6]. Teams that can be broken by a change get read access to that change and its rollback. @fig-store-change shows the path of a network change that reaches the stores.
+**Responsibility tables.** Since version 1.1, every shared product has a table of who builds it, who runs it and who repairs it, and which other teams can break it [@iac-handbook-1-6]. Teams that can be broken by a change get read access to that change and its rollback. @fig-store-change shows the path of a network change that reaches the stores once the pipeline drove the store routers' controller in 2027; in 2026 the same review led to a ticket for the managed service provider, with rollback instructions.
 
 ```diagram
 type: swimlane
 orientation: landscape
 id: fig-store-change
-title: "A network change that reaches the stores, since August 2026"
+title: "A network change that reaches the stores, from 2027"
 alt: "Swimlane with three lanes. The network team opens a pull request for a store network change. The pipeline checks whether the change touches store subnets or the paths to the registry and the hubs. If it does, the store and edge team reviews it. The pipeline applies the change in a pilot store first, then in waves. If store clusters lose the registry, the store and edge on-call can see the change and run its rollback."
 lanes:
   - {id: net, label: Network team}
@@ -146,7 +146,7 @@ flows:
   - {from: pilot, to: watch}
 ```
 
-**Suppliers.** A managed service provider still operates the store routers and their controller; from 2027 the retailer drives store network changes from its own repository through the controller's interface [@iac-handbook-16-1]. The migration partner of the exit works in the retailer's repositories under the same review rules.
+**Suppliers.** A managed service provider still operates the store routers and their controller; from 2027 the retailer drives store network changes from its own repository through the controller's interface [@iac-handbook-16-2]. The migration partner of the exit works in the retailer's repositories under the same review rules.
 
 # Changes and Transition {#sec-changes}
 
@@ -156,7 +156,7 @@ The changes ran in three steps [@iac-assumptions]:
 
 1. **January to March 2026: teams and measures.** Teams formed with their owners; two weeks of toil measurement; one default infrastructure tool; the landing zone, module library and shared network repositories created [@iac-handbook-5-3] [@iac-handbook-6-1].
 2. **March 2026 to April 2027: code and self-service.** Account vending from a pull request, live in April 2026; the import of the 31 existing accounts in four batches; certificate renewal automated; development containers in every repository [@iac-handbook-6-6] [@iac-handbook-5-6].
-3. **From January 2027: pipeline only.** Console write access removed account by account as each batch finished; the pipeline becomes the only writer to production [@iac-handbook-1-4].
+3. **From January 2027: pipeline only.** Console write access, removed account by account as each batch finished from April 2026, is gone everywhere; the pipeline becomes the only writer to production [@iac-handbook-1-4].
 
 **The July 2026 outage.** On 16 July 2026 a store network change by the network team broke the store edge clusters' access to the registry. The outage lasted 2 hours 10 minutes in 31 stores, which sold through offline tills [@iac-handbook-1-6]. The store and edge team was paged within minutes, but could not see the change or run its rollback; the network on-call found it. Version 1.1 added the responsibility tables, read access to changes for the teams they can break, and the edge review of store network changes.
 
@@ -173,4 +173,4 @@ The head of infrastructure owns the model and reviews it every year with the tea
 
 : Measures of the model {#tbl-measures}
 
-The 2028 review kept the model. Server operations remains until the last servers of the colocation site are retired; its six engineers moved to other teams as the data centre's halls closed, the last in June 2028 [@iac-handbook-23-4] [@iac-assumptions]. A new engineer's setup fell from about eight days to one day with the development containers [@iac-handbook-1-3].
+The 2028 review kept the model. Server operations shrank as the data centre's halls closed, the last in June 2028: four of its six engineers moved to other teams, and two remain for the colocation servers until they are retired [@iac-handbook-23-4] [@iac-assumptions]. A new engineer's setup fell from about eight days to one day with the development containers [@iac-handbook-1-3].

@@ -35,7 +35,7 @@ Two more clusters arrive with the data and AI platforms, and the 220 store clust
 - Blast radius: one agent's failure or compromise should reach one cluster, not all of them [@rr-handbook-9-2].
 - No production credentials outside production [@rr-assumptions].
 - A change to a shared add-on reaches primary production last, after it has run elsewhere [@rr-handbook-9-3].
-- Six engineers run the platform; the agents themselves must be cheap to operate [@rr-handbook-11-1] [@rr-assumptions].
+- Six engineers run the platform; the agents themselves must be cheap to operate [@rr-handbook-1-6] [@rr-assumptions].
 - 220 store clusters behind store links that can be offline for hours [@rr-handbook-13-5].
 
 # Considered Options {#sec-options}
@@ -52,14 +52,14 @@ Chosen option: "One agent per cluster, pulling from Git, and a fleet tool for th
 | :--- | :--- | :--- | :--- |
 | One central agent | All clusters | In the non-production cluster | One agent |
 | Push from pipelines | All clusters the pipeline reaches | In the pipeline | No agents; no drift correction |
-| Agent per cluster, fleet tool for stores | One cluster | Inside each cluster only | Six agents and one fleet tool |
+| Agent per cluster, fleet tool for stores | One cluster | Inside each cluster only | Six regional agents, one per sandbox cluster, and one fleet tool |
 
 : The options compared [@rr-handbook-9-2] [@rr-assumptions] {#tbl-options}
 
 - **Regional clusters.** One agent in each of the four shared and two dedicated clusters, pulling from the platform repository with read-only access [@rr-handbook-9-2].
 - **Store clusters.** The fleet tool applies the same repositories to the 220 store clusters in waves by country; a store that is offline catches up when its link returns [@rr-handbook-9-2] [@rr-handbook-13-5].
 - **Promotion.** Shared add-ons move through four folders: sandbox, non-production, production in the second region and production in the primary region. Each step waits 24 hours without new alerts [@rr-handbook-9-3]. @fig-promotion shows the path.
-- **Emergency changes.** Break-glass access stays for incidents. Every break-glass change is written back to Git within two working days, or the agent reverts it [@rr-handbook-9-5].
+- **Emergency changes.** Break-glass access stays for incidents. A break-glass change pauses the agent's sync for that resource; the pause expires after two working days, by when the change is written back to Git or the agent restores what Git says [@rr-handbook-9-5] [@rr-assumptions].
 
 ```diagram
 type: sequence
@@ -102,7 +102,7 @@ messages:
 
 - Good, because compromising one agent gives access to one cluster.
 - Good, because the second region's production cluster sees every add-on change a day before the primary one, which carries most traffic.
-- Bad, because six agents must be upgraded with their clusters and watched, and the promotion takes at least three days from sandbox to primary production.
+- Bad, because the six regional agents and those of the sandbox clusters must be upgraded with their clusters and watched, and the promotion takes at least three days from sandbox to primary production.
 - Bad, because an urgent fix needs break-glass or a skip of the waits, which the platform team lead must approve and record [@rr-assumptions].
 
 ## Confirmation {#sec-confirmation}

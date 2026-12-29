@@ -74,7 +74,7 @@ The sale's revenue for the day still exceeded the plan, because the window was s
 type: sequence
 id: fig-freeze
 title: "An autoscaler that kept its count"
-alt: "Node consolidation removes the node that holds the single metrics adapter replica. The replacement adapter pod waits for a node. The pod autoscaler asks for requests per second, finds the metric missing and keeps 24 web pods while load rises. An engineer switches the autoscaler to CPU, and it raises web pods to 52 in six minutes."
+alt: "Node consolidation removes the node that holds the single metrics adapter replica. The replacement adapter pod starts on another node at once but fails its readiness check: on start it loads its metric series from the metrics backend, which times out under sale-day load, and the pod restarts with back-off. The pod autoscaler asks for requests per second, finds the metric missing and keeps 24 web pods while load rises. An engineer switches the autoscaler to CPU, and it raises web pods to 52 in six minutes."
 participants:
   - id: cons
     kind: container
@@ -91,7 +91,7 @@ participants:
 messages:
   - from: cons
     to: adapter
-    label: Node replaced, pod pending
+    label: Pod moved, not ready
   - from: hpa
     to: adapter
     label: Requests per second?
@@ -115,7 +115,7 @@ messages:
 
 # Trigger {#sec-trigger}
 
-Node consolidation, enabled all year to remove under-used nodes, replaced the general pool node that held the adapter's pod [@co-handbook-11-6].
+Node consolidation, enabled all year to remove under-used nodes, replaced the general pool node that held the adapter's pod [@co-handbook-11-6]. Both open conditions of the readiness review had closed on time: the two order services had their disruption budgets by 19 November (RE-04), and headroom was raised to 25 % on 25 November (PE-02) [@co-assumptions]. Neither covered the adapter, a cluster add-on outside the order platform.
 
 # Resolution {#sec-resolution}
 

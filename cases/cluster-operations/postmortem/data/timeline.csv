@@ -1,13 +1,13 @@
 time,event,source
 2027-12-03T20:00:00+01:00,Minimum web replicas raised to 24 for the sale; quotas checked,Change record
 2027-12-04T08:00:00+01:00,Sale opens; load rising towards three times a normal Saturday,Order platform dashboard
-2027-12-04T08:40:00+01:00,Node consolidation replaces the general pool node that holds the single metrics adapter replica; the replacement pod waits for a node,Cluster events
+2027-12-04T08:40:00+01:00,Node consolidation replaces the general pool node that holds the single metrics adapter replica; the replacement pod starts on another node but times out loading its series from the busy metrics backend and restarts with back-off,Cluster events
 2027-12-04T08:41:00+01:00,The pod autoscaler reports the requests-per-second metric missing and keeps 24 web pods,Cluster events
 2027-12-04T08:52:00+01:00,Checkout latency at the 95th percentile passes 1 second; the order platform on-call is paged,Alerting
 2027-12-04T09:02:00+01:00,Platform on-call joins; nodes and quotas show free headroom; checkout latency 2.1 seconds,Incident channel
-2027-12-04T09:10:00+01:00,The autoscaler's status shows the missing metric; the adapter pod is still pending on a new node,Incident channel
+2027-12-04T09:10:00+01:00,The autoscaler's status shows the missing metric; the adapter pod is still restarting and not ready,Incident channel
 2027-12-04T09:15:00+01:00,An engineer switches the web autoscaler to CPU by a pipeline change approved by the incident commander,Change record
 2027-12-04T09:21:00+01:00,Web pods at 52,Cluster events
 2027-12-04T09:30:00+01:00,Checkout latency back below 800 ms,Order platform dashboard
-2027-12-04T09:34:00+01:00,The metrics adapter replica running again on a new node,Cluster events
+2027-12-04T09:34:00+01:00,The metrics adapter replica ready after a slower start completes,Cluster events
 2027-12-10T17:00:00+01:00,Adapter at three replicas with a disruption budget and priority class; CPU as a second metric on every autoscaler; consolidation paused for the order platform until 7 January,Change record

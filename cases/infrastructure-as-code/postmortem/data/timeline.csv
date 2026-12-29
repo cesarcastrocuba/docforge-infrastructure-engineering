@@ -1,11 +1,11 @@
 time,event,source
 2026-04-14T10:12:00+02:00,Vending request for the order archive production account approved by the requester's manager and the cloud foundation team; pipeline run 1 starts,Pipeline log
 2026-04-14T10:14:00+02:00,Vending request for the supplier portal test account approved; pipeline run 2 starts,Pipeline log
-2026-04-14T10:16:00+02:00,Both runs read the address export file and take the first free /23 in the primary region's spoke block,Pipeline log
+2026-04-14T10:16:00+02:00,Both runs read the address spreadsheet and take the first free /23 in the primary region's spoke block,Pipeline log
 2026-04-14T10:31:00+02:00,Run 1 creates the order archive account and attaches its spoke to the transit hub,Pipeline log
 2026-04-14T10:38:00+02:00,Run 2 creates the supplier portal test account; hub attachment fails because the route overlaps the order archive spoke; run stops,Pipeline log
 2026-04-14T10:45:00+02:00,The cloud foundation on-call engineer reads the failure and finds the same range in both accounts,Incident channel
 2026-04-14T11:20:00+02:00,Vending paused; the network team marks the range used in the spreadsheet; four queued requests held,Incident channel
 2026-04-15T15:00:00+02:00,Supplier portal test account's empty network destroyed and recreated from a range the network team reserved by hand; attachment succeeds,Change record
-2026-04-17T16:00:00+02:00,Spreadsheet export checked against the hubs' route tables: no other overlap,Audit record
+2026-04-17T16:00:00+02:00,Spreadsheet checked against the hubs' route tables: no other overlap,Audit record
 2026-04-28T17:00:00+02:00,Pipeline reserves ranges through the address management system's API; vending runs serialized; queued requests released,Change record

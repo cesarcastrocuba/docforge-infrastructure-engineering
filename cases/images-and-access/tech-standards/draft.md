@@ -148,7 +148,11 @@ Public bases pulled by each team (IMG-19) and hand-cloned colocation templates (
 
 # Exemptions {#sec-exemptions}
 
-An image outside the catalogue needs security architecture's approval, an owner and a review date. Two failures shaped the tests every image must pass instead of exemptions.
+An image outside the catalogue needs security architecture's approval, an owner and a review date.
+
+## Lessons behind the tests {#sec-lessons}
+
+Two failures shaped the tests every image must pass.
 
 **A shell that was gone.** On 15 September 2026 a weekly rebuild removed the shell from the Python slim image's runtime stage. A reporting job that started through a shell script had no start-up test; its update request merged automatically, and the nightly sales report to store managers failed for one night [@ima-handbook-3-6] [@ima-assumptions]. Start-up tests became mandatory for automatic merges (IMG-15), and entry scripts were replaced by direct commands [@ima-handbook-3-6].
 

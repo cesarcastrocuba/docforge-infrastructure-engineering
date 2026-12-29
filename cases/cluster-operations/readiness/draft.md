@@ -81,7 +81,7 @@ The order platform's web pods scale on requests per second through a custom metr
 type: sequence
 id: fig-scaling
 title: "How web pods follow load, as reviewed"
-alt: "Requests reach the web pods. The metrics adapter reads requests per second and serves them to the pod autoscaler. The autoscaler raises the number of web pods. When pods cannot be placed, the node autoscaler evicts placeholder pods that hold the headroom and adds nodes in about seven minutes."
+alt: "Requests reach the web pods. The metrics adapter reads requests per second and serves them to the pod autoscaler. The autoscaler raises the number of web pods. When pods cannot be placed, the scheduler preempts the placeholder pods that hold the headroom, and the node autoscaler adds nodes for the displaced placeholders in about seven minutes."
 participants:
   - id: web
     kind: container
@@ -96,9 +96,9 @@ participants:
     kind: container
     label: Node autoscaler
 messages:
-  - from: adapter
-    to: web
-    label: Read requests per second
+  - from: web
+    to: adapter
+    label: Requests per second, via metrics
   - from: hpa
     to: adapter
     label: Fetch custom metric

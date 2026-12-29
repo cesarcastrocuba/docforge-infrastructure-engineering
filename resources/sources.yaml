@@ -520,3 +520,13 @@ sources:
     title: "A sandbox that could read its host's credentials, an agent that removed a deletion protection, and a model that cost less after its first week: illustrative assumptions (cases/agents-and-models/assumptions.yaml)"
     publisher: "DocForge infrastructure engineering examples"
     date: "2026-12-29"
+  - id: iac-handbook-16-2
+    title: "Infrastructure Engineering Handbook, Section 16.2: Automating Network Devices"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch16-networks-as-code.qmd"
+  - id: rr-handbook-1-6
+    title: "Infrastructure Engineering Handbook, Section 1.6: Worked Example — The Infrastructure Team of the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch01-infrastructure-engineering-foundations.qmd"

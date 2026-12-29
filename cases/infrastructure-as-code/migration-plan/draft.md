@@ -41,11 +41,11 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-In January 2026 about 40 % of Quillmere Retail Group's cloud resources had been created in consoles [@iac-handbook-5-6]. They included networks, databases and firewall rules in the 31 accounts that existed before the data centre exit began. Some had no owner tag, and nobody could say whether a resource had been made in a console, by a script or by code, because the cloud team had used all three side by side [@iac-handbook-5-1].
+In January 2026 about 40 % of Quillmere Retail Group's cloud resources had been created in consoles [@iac-handbook-5-6]. They included networks, databases and firewall rules in the 31 accounts that had been built by hand, among the 42 the retailer had in that cloud at the end of the first exit wave [@iac-assumptions]. Some had no owner tag, and nobody could say whether a resource had been made in a console, by a script or by code, because the cloud team had used all three side by side [@iac-handbook-5-1].
 
 The exit waves cannot build on that. A firewall rule changed in a console is invisible to review, a database without code cannot be rebuilt in another region, and a nightly plan cannot report drift on a resource it does not know [@iac-handbook-5-2]. This plan brings every resource of the 31 accounts into code, or retires it, while production keeps running.
 
-**In scope:** every resource in the 31 accounts of January 2026, grouped in four batches. **Out of scope:** accounts vended after March 2026, which are born from code [@iac-handbook-6-6]; the data centre and store servers; the landing zone's organization policies, written as code from the start [@iac-handbook-6-5].
+**In scope:** every resource in the 31 hand-built accounts, grouped in four batches. **Out of scope:** the 11 accounts of the first exit wave, built from the landing zone's early code [@iac-assumptions]; accounts vended after March 2026, which are born from code [@iac-handbook-6-6]; the data centre and store servers; the landing zone's organization policies, written as code from the start [@iac-handbook-6-5].
 
 <!-- standards -->
 
@@ -75,7 +75,7 @@ The exit waves cannot build on that. A firewall rule changed in a console is inv
 
 The units of this plan are groups of resources in an account, not applications. The 7 Rs are used as follows [@iac-assumptions]:
 
-- **Retain** means the resource stays where it is and is *imported*: code is generated from it, cleaned, and applied until the plan shows no changes. Networks, DNS and data stores are imported, because recreating them would interrupt production [@iac-handbook-5-6].
+- **Retain** means the resource stays where it is; in this plan a retained resource is also *imported*: code is generated from it, cleaned, and applied until the plan shows no changes. Networks, DNS and data stores are imported, because recreating them would interrupt production [@iac-handbook-5-6].
 - **Replatform** means the resource is *rebuilt* from a library module and the old one removed. Compute and non-production resources are rebuilt, because a module brings tags, logging and guardrails that a generated copy lacks [@iac-handbook-5-6].
 - **Retire** means the resource is deleted or documented and left to die with its service.
 
@@ -189,7 +189,7 @@ relations:
 
 # Data Migration {#sec-data_migration}
 
-No data moved. Data stores were imported in place, so their contents never left them [@iac-handbook-5-6]. Every imported database, bucket and queue kept deletion protection, and the plan policy rejected any change that removed it [@iac-handbook-8-2]. Non-production data stores rebuilt in batch 3 were reloaded from masked copies of production, never from production itself [@iac-assumptions].
+No data moved. Data stores were imported in place, so their contents never left them [@iac-handbook-5-6]. Every imported production database, bucket and queue kept deletion protection, and the import checklist had reviewers confirm it in each plan [@iac-handbook-8-2] [@iac-assumptions]. Non-production data stores rebuilt in batch 3 were reloaded from masked copies of production, never from production itself [@iac-assumptions].
 
 # Cutover {#sec-cutover}
 
@@ -256,14 +256,14 @@ Check 2 found what the owning teams had forgotten: in batch 2, about 180 resourc
 | :--- | :--- | :--- |
 | Accounts in code or retired | 31 | 31 [@iac-assumptions] |
 | Console write access | Removed everywhere | Removed everywhere; 11 emergency console changes, each followed by a pull request within two working days [@iac-assumptions] |
-| Cloud resources from code | About 90 % by end of 2027 | About 85 %, the rest in the two template accounts and new resources awaiting import [@iac-assumptions] |
+| Cloud resources from code | About 90 % by end of 2027 | About 85 %, the rest emergency console fixes not yet written back and documented exceptions [@iac-assumptions] |
 | Drift found by nightly plans | Measured | About 6 % of stacks a week [@iac-handbook-5-2] |
 
 : Acceptance and results {#tbl-results}
 
 # Decommissioning {#sec-decommissioning}
 
-The sandbox account and an analytics trial account from 2017 were closed in January 2027 after their owners documented the few resources worth keeping [@iac-assumptions]. Engineers received vended sandbox accounts instead, each with a monthly budget of EUR 300 and nightly deletion of resources without an expiry tag [@iac-handbook-4-5]. The local state files of the old scripts were archived and the scripts deleted.
+The sandbox account and an analytics trial account from 2017 were closed in January 2027 after their owners documented the few resources worth keeping [@iac-assumptions]. Engineers already had vended sandbox accounts from 2026, each with a monthly budget of EUR 300 and nightly deletion of resources without an expiry tag [@iac-handbook-4-5]. The local state files of the old scripts were archived and the scripts deleted.
 
 ## A default that was not the default {#sec-v11}
 
@@ -273,14 +273,14 @@ Nothing broke at once. Two days later a planned failover test of the supplier po
 
 ## What the programme left behind {#sec-v12}
 
-The programme finished on 30 April 2027 with every account in code. It also left habits. Nightly plans report drift to owners; in 2027 they found drift in about 6 % of stacks each week, most of it emergency console fixes never written back [@iac-handbook-5-2]. Code health reviews from 2027 and the pull request rule for emergency changes aim to bring that to about 2 % [@iac-handbook-23-5].
+The last batch ended on 22 January 2027; acceptance checks and the removal of the last console write roles closed the programme on 30 April 2027 with every account in code [@iac-assumptions]. It also left habits. Nightly plans report drift to owners; in 2027 they found drift in about 6 % of stacks each week, most of it emergency console fixes never written back [@iac-handbook-5-2]. Code health reviews from 2027 and the pull request rule for emergency changes aim to bring that to about 2 % [@iac-handbook-23-5].
 
 # Risks {#sec-risks}
 
 | Risk | Effect | Response |
 | :--- | :--- | :--- |
 | An apply changes production during cleaning | Outage or slower recovery | Keep every property until no changes; plan between simplifications (from 1.1) |
-| A data store is replaced instead of imported | Data loss | Deletion protection on every data store; plan policy blocks its removal [@iac-handbook-8-2] |
+| A data store is replaced instead of imported | Data loss | Deletion protection on every production data store, confirmed by the reviewer in each import plan [@iac-handbook-8-2] [@iac-assumptions] |
 | Two tools manage one resource | Each undoes the other | Template accounts left on their templates until rebuilt [@iac-handbook-5-3] |
 | Secrets appear in generated code or state | Credential exposure | Secret scan before every merge; state readable by few [@iac-handbook-6-4] |
 | Console changes after cutover | Drift | Write access removed; nightly plans; pull request within two working days |

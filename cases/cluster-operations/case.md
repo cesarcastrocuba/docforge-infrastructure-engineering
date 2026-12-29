@@ -89,7 +89,7 @@ case of this site).
 
 - A managed control plane, with limited access *(handbook 10.6)*.
 - A change freeze through the peak *(handbook 13.6)*.
-- A platform team of six *(handbook 13.1; team size from the cloud and network architecture cases)*.
+- A platform team of six *(handbook 1.6)*.
 
 ## 10. Assumptions and open questions
 

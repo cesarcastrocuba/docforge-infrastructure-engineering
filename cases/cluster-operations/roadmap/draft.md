@@ -2,7 +2,7 @@
 title: "Roadmap: The Cluster Fleet in 2028"
 subtitle: "Three upgrades in five rings, 228 clusters in a quarter, and a fleet ready for the peak"
 doc_type: "roadmap"
-baseline: "Six regional clusters upgraded three times a year in five rings, two sandbox clusters, about 150 store clusters joining the fleet as the store kit rolls out; one fleet upgrade cost about 400 engineer-hours in 2026; 14 operators, 3 of them owned outside the platform team; a scaling freeze on sale day in December 2027"
+baseline: "Six regional clusters upgraded three times a year in five rings, two sandbox clusters, 220 store clusters; one fleet upgrade cost about 400 engineer-hours in 2026; 14 operators, 3 of them owned outside the platform team; a scaling freeze on sale day in December 2027"
 target: "Every cluster, regional and store, on each new Kubernetes version within a quarter of its arrival on the managed service and before the December freeze; add-ons and operators owned per version; the scaling path of the order platform free of single points"
 horizon: "2028-Q1 to 2028-Q4"
 language: "en"
@@ -24,18 +24,18 @@ document_control:
     - version: "1.0.0"
       date: "2028-01-20"
       author: "Kubernetes platform team lead"
-      changes: "Nine work packages in three plateaus; the third upgrade to finish before the freeze"
+      changes: "Seven work packages in three plateaus; the third upgrade to finish before the freeze"
     - version: "1.1.0"
       date: "2028-11-10"
       author: "Kubernetes platform team lead"
-      changes: "Third upgrade done in ten weeks; disk check added after three stores failed in wave 2 (WP-08)"
+      changes: "Canary node pool added after a node image restarted a node pool in July (WP-06); third upgrade done in ten weeks; disk check added after three stores failed in wave 2 (WP-08)"
 ---
 
 # Context and Drivers {#sec-context_and_drivers}
 
-Quillmere Retail Group runs four shared clusters and two dedicated ones for the data and AI platforms on a managed Kubernetes service, two sandbox clusters for upgrade tests, and a growing fleet of store clusters [@co-handbook-10-1] [@co-handbook-13-6]. Each store cluster runs a lightweight distribution on one node, two in the 12 largest stores, and one fleet tool applies the same repository to them in waves by country [@co-handbook-13-5]. By mid-2028 all 220 stores have one.
+Quillmere Retail Group runs four shared clusters and two dedicated ones for the data and AI platforms on a managed Kubernetes service, two sandbox clusters for upgrade tests, and 220 store clusters [@co-handbook-10-1] [@co-handbook-13-6]. Each store cluster runs a lightweight distribution on one node, two in the 12 largest stores, and one fleet tool applies the same repository to them in waves by country [@co-handbook-13-5].
 
-In 2026 the clusters ran two minor versions behind, and one upgrade of the fleet took about 400 engineer-hours [@co-handbook-10-5] [@co-handbook-13-6]. From 2027 the platform team upgraded three times a year in five rings, each healthy for 48 hours before the next [@co-handbook-13-4]. Two things press on 2028. Store clusters can only change between 22:00 and 06:00 local time, and there are about to be 220 of them [@co-handbook-13-6]. And the December 2027 sale showed that a cost feature and a single replica can undo a peak's preparation [@co-handbook-11-6].
+In 2026 the clusters ran two minor versions behind, and one upgrade of the fleet took about 400 engineer-hours [@co-handbook-10-5] [@co-handbook-13-6]. From 2027 the platform team upgraded three times a year in five rings, each healthy for 48 hours before the next [@co-handbook-13-4]. Two things press on 2028. Store clusters can only change between 22:00 and 06:00 local time, and there are 220 of them [@co-handbook-13-6]. And the December 2027 sale showed that a cost feature and a single replica can undo a peak's preparation [@co-handbook-11-6].
 
 <!-- standards -->
 
@@ -45,7 +45,7 @@ In 2026 the clusters ran two minor versions behind, and one upgrade of the fleet
 | :--- | :--- |
 | Regional clusters | Four shared, two dedicated; production upgraded within two months of a new version [@co-handbook-10-5] |
 | Sandbox clusters | Two, for upgrade tests [@co-handbook-13-6] |
-| Store clusters | About 150 of 220, one node each, two in the largest stores [@co-handbook-13-5] [@co-assumptions] |
+| Store clusters | 220, one node each, two in the 12 largest stores [@co-handbook-13-5] |
 | Add-ons | 16 on regional clusters and 7 on store clusters, pinned in Git [@co-handbook-13-3] |
 | Operators | 14; the platform team owns 11, data and AI teams 3 with a named contact each [@co-handbook-13-1] |
 | Cloud resources from clusters | Databases and networks only from infrastructure code pipelines [@co-handbook-13-2] |

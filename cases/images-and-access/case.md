@@ -19,7 +19,7 @@ Quillmere Retail Group is leaving its primary data centre by June 2028. In 2026 
 servers there, 980 virtual machines and 210 physical, about 70 % of them on Linux across four
 distributions and the rest on Windows Server *(handbook 2.1)*. About 450 servers run in the primary
 cloud, about 40 in a colocation site and 260 in the stores *(handbook 2.6)*. Six container base images
-and four server images are the target the security architecture set *(handbook 3.1, 7.2)*.
+and four server images are the target *(handbook 3.1, 7.2)*.
 
 ## 2. Business context and drivers
 
@@ -44,7 +44,7 @@ and four server images are the target the security architecture set *(handbook 3
 
 ## 4. The problem
 
-*How should engineers reach about 1,500 servers in four estates without shared accounts or long-lived
+*How should engineers reach about 1,600 servers in four estates without shared accounts or long-lived
 keys, and how should every server and container start from a small set of owned images that are rebuilt
 and redeployed on a schedule?*
 
@@ -142,5 +142,5 @@ Handbook*, with hardening from Section 22.4.
 These cases of other handbooks take up a related subject.
 
 - *Secure software delivery cases*: [19 of 19: an emergency patch that was not running](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/emergency-patch/index.html)
-- *Security architecture cases*: [Day-1 security for the acquired chain](https://cesarcastrocuba.github.io/docforge-security-architecture/site/acquired-chain-day-one/index.html)
 - *Enterprise cloud strategy cases*: [Closing the primary data centre and leaving a virtualization contract](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/datacentre-exit/index.html)
+- *Security architecture cases*: [Zero trust access for store and warehouse staff](https://cesarcastrocuba.github.io/docforge-security-architecture/site/store-zero-trust/index.html)
