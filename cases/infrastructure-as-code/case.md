@@ -138,3 +138,12 @@ handbook's are illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 1.1 to 1.6, 5.1 to 5.6 and 6.1 to 6.6 of the *Infrastructure Engineering
 Handbook*, with the public storage rule from Section 8.6.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise cloud strategy cases*: [A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/landing-zone-sovereignty/index.html)
+- *Enterprise cloud strategy cases*: [Closing the primary data centre and leaving a virtualization contract](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/datacentre-exit/index.html)
+- *Security architecture cases*: [Security guardrails for the first cloud migration wave](https://cesarcastrocuba.github.io/docforge-security-architecture/site/cloud-wave-guardrails/index.html)
+- *Secure software delivery cases*: [The delivery platform as tier 0](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/platform-tier-zero/index.html)

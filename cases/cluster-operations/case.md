@@ -137,3 +137,11 @@ the handbook's and the roadmap's work packages are illustrative; `assumptions.ya
 
 The facts come from Sections 10.1 to 10.6, 11.1 to 11.6 and 13.1 to 13.6 of the *Infrastructure
 Engineering Handbook*.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Cloud and network architecture cases*: [Six clusters for 180 services, five compute platforms, and a report that evicted checkout](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/shared-clusters/index.html)
+- *Cloud and network architecture cases*: [Halving the transfer bill and getting through Black Friday, where the network hides its costs and limits](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/peak-and-transfer/index.html)
+- *Cloud and network architecture cases*: [The infrastructure design of the new order platform, and a sign-in that lived in one region](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/order-platform-design/index.html)

@@ -139,3 +139,12 @@ the scores are illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 4.3, 4.4, 4.6, 20.2 to 20.6, 21.3, 21.4, 21.5 and 21.6 of the
 *Infrastructure Engineering Handbook*.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Secure software delivery cases*: [A coding agent that opens pull requests](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/coding-agent/index.html)
+- *Secure software delivery cases*: [An open model in product search](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/open-model-search/index.html)
+- *Cloud and network architecture cases*: [Mutual TLS for 38 services without a release freeze, and a night-time agent that may only do six things](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/mesh-and-agents/index.html)
+- *Detection and response cases*: [When the agent is the incident](https://cesarcastrocuba.github.io/docforge-detection-response/site/agent-incident/index.html)

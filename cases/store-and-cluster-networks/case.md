@@ -136,3 +136,12 @@ are illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 14.1 to 14.6, 15.1 to 15.6 and 18.1 to 18.6 of the *Infrastructure
 Engineering Handbook*, with the store router automation from Section 16.2.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise cloud strategy cases*: [A new WAN for 220 stores, two colocation hubs and addresses that no longer overlap](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/store-network/index.html)
+- *Cloud and network architecture cases*: [A network for the order platform in two regions, private paths to models and an entry that moves checkout in steps](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/two-region-network/index.html)
+- *Cloud and network architecture cases*: [Mutual TLS for 38 services without a release freeze, and a night-time agent that may only do six things](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/mesh-and-agents/index.html)
+- *Security architecture cases*: [Zero trust access for store and warehouse staff](https://cesarcastrocuba.github.io/docforge-security-architecture/site/store-zero-trust/index.html)

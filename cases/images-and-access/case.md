@@ -136,3 +136,11 @@ illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 2.1 to 2.6, 3.1 to 3.6 and 7.1 to 7.6 of the *Infrastructure Engineering
 Handbook*, with hardening from Section 22.4.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Secure software delivery cases*: [19 of 19: an emergency patch that was not running](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/emergency-patch/index.html)
+- *Security architecture cases*: [Day-1 security for the acquired chain](https://cesarcastrocuba.github.io/docforge-security-architecture/site/acquired-chain-day-one/index.html)
+- *Enterprise cloud strategy cases*: [Closing the primary data centre and leaving a virtualization contract](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/datacentre-exit/index.html)

@@ -9,32 +9,33 @@ pending:
     - api-guidelines
     - app-portfolio
     - arch-contract
+    - arch-review
     - arch-vision
+    - business-case
     - capability-map
     - data-architecture
     - domain-model
     - interface-spec
-    - operating-model
     - principles
+    - quality-scenarios
     - rfc
     - risk-register
-    - roadmap
+    - sad
     - tco
     - tech-debt-register
-    - tech-eval
     - value-stream
   diagram_types:
+    - c4-context
     - capability-map
     - class-diagram
     - context-map
     - dataflow
     - er-diagram
+    - infra-model
     - layered-view
     - mindmap
     - module-dependencies
     - state-machine
-    - swimlane
-    - units
     - value-stream
   styles: [cloud]
   icon_packs: [aws, azure, concepts, gcp, k8s]

@@ -137,3 +137,12 @@ illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 9.1 to 9.6 and 12.1 to 12.6 of the *Infrastructure Engineering
 Handbook*, with the clusters from Sections 10.1, 11.1 and 13.5.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Cloud and network architecture cases*: [Finding the single zone in a multi-zone design, and rebuilding the order platform from the vault](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/zone-and-region-recovery/index.html)
+- *Security architecture cases*: [Cyber recovery vault for important business services](https://cesarcastrocuba.github.io/docforge-security-architecture/site/cyber-recovery-vault/index.html)
+- *Detection and response cases*: [Restoring click and collect from the recovery vault](https://cesarcastrocuba.github.io/docforge-detection-response/site/click-and-collect-vault/index.html)
+- *Enterprise cloud strategy cases*: [An exit plan the auditors accepted, and a region outage on a Saturday](https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/site/exit-region-outage/index.html)
