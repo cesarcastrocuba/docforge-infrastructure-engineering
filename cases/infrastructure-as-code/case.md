@@ -76,7 +76,7 @@ servers that retire with the exit.
 | Cloud foundation team lead | Accounts, guardrails and modules from code | Owns the import programme and vending (R) |
 | Network team lead | Address plan, hubs and store networks | Owns address allocation (R) |
 | Store and edge team lead | Store clusters that keep trading | Consulted on changes that reach stores (C) |
-| Solution teams | Accounts on time, no outage during import | Approve the batch of their own accounts (A) |
+| Solution teams (for example the order platform team lead and the head of digital commerce) | Accounts on time, no outage during import | Approve the batch of their own accounts (A) |
 | Head of cloud platform | The landing zone's design and guardrail policies, which the cloud foundation team builds and runs | Approves changes to the landing zone code (A) |
 | Security architecture | No standing write access to production | Consulted (C) |
 
@@ -141,8 +141,8 @@ site's release; later events belong to the illustrative calendar.
 
 ## Provenance
 
-The facts come from Sections 1.1 to 1.6, 5.1 to 5.6 and 6.1 to 6.6 of the *Infrastructure Engineering
-Handbook*, with the public storage rule from Section 8.6.
+The facts come from Sections 1.1 to 1.6, 4.5, 5.1 to 5.6, 6.1 to 6.6, 8.3, 16.2, 22.3, 23.4 and 23.5 of
+the *Infrastructure Engineering Handbook*.
 
 ## Related cases in the library
 

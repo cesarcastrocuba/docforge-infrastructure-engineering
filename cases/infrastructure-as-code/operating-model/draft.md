@@ -105,7 +105,9 @@ The product teams were chosen because only they give each delivery team one owne
 
 : Teams, products and toil {#tbl-teams}
 
-@fig-teams shows the change in numbers: servers became server operations, cloud became cloud foundation and the Kubernetes platform, and store and edge and observability and tooling drew engineers from all three groups. No one was hired or let go for the reorganization; the year 0 split is the head of infrastructure's count [@iac-assumptions].
+@fig-teams shows the change in numbers. The server group kept six engineers as server operations and sent 14 to store and edge and to observability and tooling. Two network engineers joined those teams and two joined cloud foundation. The cloud group became cloud foundation and the Kubernetes platform. No one was hired or let go for the reorganization; the year 0 split is the head of infrastructure's count [@iac-assumptions].
+
+The server group's 20 engineers were the five data centre engineers and nine server administrators of the data centre exit, and six engineers for store and colocation servers (enterprise cloud strategy cases). Server operations kept the five data centre engineers and one administrator until the exit [@iac-assumptions].
 
 ```diagram
 type: units
@@ -118,9 +120,20 @@ series: [{label: "Servers", counts: [10, 3]}, {label: "Network", counts: [8, 6]}
 
 **Working as code.** Every product is defined in code and changed through review and a pipeline [@iac-handbook-1-4]. From May 2027 the pipeline is the only writer to production accounts; engineers keep read access and elevate through break-glass roles for incidents [@iac-handbook-1-4]. Every infrastructure repository has a development container with the same pinned tools as the pipeline runners [@iac-handbook-1-3].
 
-**Toil, measured and capped.** Before choosing what to automate, every engineer recorded manual work for two weeks [@iac-handbook-1-6]. The three largest sources became the first automation targets: account vending, certificate renewal and image rebuilds. Toil is capped at half of each engineer's time; above the cap, the team's product work stops until automation brings it back [@iac-handbook-1-6].
+**Toil, measured and capped.** Before choosing what to automate, every engineer recorded manual work for two weeks [@iac-handbook-1-6]. The three largest sources became the first automation targets: account vending, certificate renewal and image rebuilds. Toil is capped at half of each engineer's time; above the cap, the team stops new feature work and spends that time automating its largest source of toil until it is back under the cap [@iac-handbook-1-6].
 
-**Responsibility tables.** Since version 1.1, every shared product has a table of who builds it, who runs it and who repairs it, and which other teams can break it [@iac-handbook-1-6]. Teams that can be broken by a change get read access to that change and its rollback. @fig-store-change shows the path of a network change that reaches the stores once the pipeline drove the store routers' controller in 2027; in 2026 the same review led to a ticket for the managed service provider, with rollback instructions.
+**Responsibility tables.** Since version 1.1, every shared product has a table of who builds it, who runs it and who repairs it, and which other teams can break it [@iac-handbook-1-6]. Teams that can be broken by a change get read access to that change and its rollback. Two rows of the tables show the form [@iac-assumptions].
+
+| Shared product | Builds | Runs | Repairs | Can be broken by a change |
+| :--- | :--- | :--- | :--- | :--- |
+| Store network | Network team | Managed service provider; the pipeline through the controller from 2027 | Network on-call | Store and edge: read access to the change and its rollback |
+| Shared clusters and add-ons | Kubernetes platform | Kubernetes platform | Kubernetes platform on-call | Solution teams and store and edge: upgrade notices and test clusters first |
+
+: Two rows of the responsibility tables {#tbl-responsibility}
+
+Each team also publishes its service levels. For example, cloud foundation vends a non-production account in under an hour and a production account in a day [@iac-handbook-6-6]. The network team makes a standard firewall rule change within one working day, and the Kubernetes platform upgrades the shared clusters three times a year [@iac-assumptions].
+
+@fig-store-change shows the path of a network change that reaches the stores once the pipeline drove the store routers' controller in 2027; in 2026 the same review led to a ticket for the managed service provider, with rollback instructions.
 
 ```diagram
 type: swimlane
@@ -156,7 +169,7 @@ The changes ran in three steps [@iac-assumptions]:
 
 1. **January to March 2026: teams and measures.** Teams formed with their owners; two weeks of toil measurement; one default infrastructure tool; the landing zone, module library and shared network repositories created [@iac-handbook-5-3] [@iac-handbook-6-1].
 2. **March 2026 to April 2027: code and self-service.** Account vending from a pull request, live in April 2026; the import of the 31 existing accounts in four batches; certificate renewal automated [@iac-handbook-6-6] [@iac-handbook-5-6].
-3. **From May 2027: pipeline only.** From April 2026 console write access was removed for each account on the day its code was merged. It was gone everywhere on 30 April 2027. The pipeline is the only writer to production [@iac-handbook-1-4]. Development containers reached every repository during 2027 [@iac-handbook-1-3].
+3. **From May 2027: pipeline only.** From April 2026 console write access was removed for each account on the day its code was merged. The last organization-wide console write roles, not tied to one account, were removed on 30 April 2027. The pipeline is the only writer to production [@iac-handbook-1-4]. Development containers reached every repository during 2027 [@iac-handbook-1-3].
 
 **The July 2026 outage.** On 16 July 2026 a store network change broke the store edge clusters' access to the registry. The network team had requested it, and the managed service provider applied it. The outage lasted 2 hours 10 minutes in the 12 pilot stores, which sold through offline tills [@iac-handbook-1-6]. The store and edge team was paged within minutes, but could not see the change or run its rollback; the network on-call found it. Version 1.1 added the responsibility tables, read access to changes for the teams they can break, and the edge review of store network changes.
 
@@ -164,10 +177,10 @@ The changes ran in three steps [@iac-assumptions]:
 
 The head of infrastructure owns the model and reviews it every year with the team leads. Four measures are reported every quarter to the chief information officer, with toil by team [@iac-handbook-1-5]:
 
-| Measure | Year 0 | Targets in 1.0 (year 1 / year 3) | Year 3 (2028) |
+| Measure | Start (January 2026) | Targets in 1.0 (year 1 / year 3) | Year 3 (2028) |
 | :--- | :--- | :--- | :--- |
-| Lead time for a new account | Two to three weeks | Under one day | Under an hour for non-production; one day for production, after security review [@iac-handbook-6-6] |
-| Cloud resources from code | About 60 %, much of it scripts or code without remote state | About 90 % by end of 2027 | About 97 %; the rest documented exceptions [@iac-handbook-1-2] |
+| Lead time for a new account | Two to three weeks | Under one day | Under an hour for non-production; one day for production, after security review, which is kept deliberately: target met for non-production only [@iac-handbook-6-6] |
+| Cloud resources from code | About 60 % not made by hand, much of it scripts or code without remote state, which the measure does not count | About 90 % by end of 2027 | About 97 %; the rest documented exceptions [@iac-handbook-1-2] |
 | Infrastructure change failure rate | About 14 % | Under 7 % / about 5 % | About 5 % [@iac-handbook-1-5] |
 | Toil | About 55 % | Below the cap of half / about 30 % | About 30 % [@iac-handbook-1-6] |
 
