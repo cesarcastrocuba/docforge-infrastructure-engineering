@@ -73,7 +73,7 @@ The exit waves cannot build on that. A firewall rule changed in a console is inv
 
 # Strategy by Workload {#sec-strategy_by_workload}
 
-The units of this plan are groups of resources in an account, not applications. This plan uses three methods of its own rather than the 7 Rs. The inventory's strategy column maps them to retain, replatform and retire only because the template requires it [@iac-assumptions]:
+The units of this plan are groups of resources in an account, not applications. This plan uses three methods of its own. In the inventory's 7 Rs column, import appears as retain, because the resource stays where it is, unchanged; rebuild appears as replatform. The strategy summary counts inventory rows, not resources [@iac-assumptions]:
 
 - **Import** (shown as retain): code is generated from the live resource, cleaned, and applied until the plan shows no changes. Networks, DNS and data stores are imported, because recreating them would interrupt production [@iac-handbook-5-6].
 - **Rebuild** (shown as replatform): the resource is rebuilt from a library module and the old one removed. Compute and non-production resources are rebuilt, because a module brings tags, logging and guardrails that a generated copy lacks [@iac-handbook-5-6].
@@ -190,7 +190,7 @@ relations:
 
 # Data Migration {#sec-data_migration}
 
-No data moved. Data stores were imported in place, so their contents never left them [@iac-handbook-5-6]. Every imported production database, bucket and queue kept deletion protection, and the import checklist had reviewers confirm it in each plan [@iac-handbook-8-2] [@iac-assumptions]. Non-production data stores rebuilt in batch 3 were reloaded from masked copies of production, never from production itself [@iac-assumptions].
+No data moved. Data stores were imported in place, so their contents never left them [@iac-handbook-5-6]. Every imported production database, bucket and queue kept deletion protection, and the import checklist had reviewers confirm it in each plan [@iac-handbook-8-3] [@iac-assumptions]. Non-production data stores rebuilt in batch 3 were reloaded from masked copies of production, never from production itself [@iac-assumptions].
 
 # Cutover {#sec-cutover}
 
@@ -257,10 +257,12 @@ Check 2 found what the owning teams had forgotten: in batch 2, about 180 resourc
 | :--- | :--- | :--- |
 | Accounts in code or retired | 31 | 31 [@iac-assumptions] |
 | Console write access | Removed everywhere | Removed everywhere; break-glass used for 11 emergency fixes, several not written back within two working days (see drift) [@iac-assumptions] |
-| Cloud resources from code | About 90 % by end of 2027 | About 85 %; the rest resources made by hand in engineers' sandbox accounts, emergency fixes not yet written back and documented exceptions with owners [@iac-assumptions] |
+| Cloud resources from code | About 90 % by end of 2027 | About 85 %; the rest the two template accounts (B2-05), resources made in consoles in vended non-production and sandbox accounts, emergency fixes not yet written back and documented exceptions [@iac-assumptions] |
 | Drift found by nightly plans | Measured | About 6 % of stacks a week [@iac-handbook-5-2] |
 
 : Acceptance and results {#tbl-results}
+
+"From code" counts the resources of all the retailer's accounts that sit in the remote state of a stack in the default tool, applied by a pipeline. Scripts, local state and provider-native templates do not count, so the year 0 share on this definition was well below the 60 % of the operating model, which counted scripts [@iac-assumptions].
 
 # Decommissioning {#sec-decommissioning}
 
@@ -270,18 +272,18 @@ The sandbox account and an analytics trial account from 2017 were closed in Janu
 
 On 24 March 2026, in the first batch, an engineer cleaned the generated DNS code, removing properties thought to match the provider's defaults [@iac-handbook-5-6]. One of them was each record's time to live, and it did not match. The provider's default is one hour; the records had been set to 300 seconds by hand years earlier. The plan listed the change on 220 records, the reviewer read it as tidying, and the apply raised every one of them to an hour [@iac-handbook-5-6].
 
-Nothing broke at once. Two days later a planned failover test of the supplier portal moved its record to the standby and waited: resolvers kept the old answer for up to an hour, and the test overran its window [@iac-handbook-5-6] [@iac-assumptions]. Version 1.1 changed the method. Imported resources keep every property, defaults included, until the plan shows no changes; simplification comes afterwards, one property at a time, with a plan between steps [@iac-handbook-5-6]. The infrastructure code guide gained its first rule: a reviewer must understand the plan without running the code [@iac-handbook-5-5].
+Nothing broke at once. Two days later a planned failover test of the supplier portal moved its record to the standby and waited: resolvers kept the old answer for up to an hour, and the test overran its window [@iac-handbook-5-6] [@iac-assumptions]. Version 1.1 changed the method; the rule applied from 25 March, and version 1.1 recorded it at the end of batch 1. Imported resources keep every property, defaults included, until the plan shows no changes; simplification comes afterwards, one property at a time, with a plan between steps [@iac-handbook-5-6]. The infrastructure code guide gained its first rule: a reviewer must understand the plan without running the code [@iac-handbook-5-5].
 
 ## What the programme left behind {#sec-v12}
 
-The last batch ended on 22 January 2027; acceptance checks and the removal of the last console write roles closed the programme on 30 April 2027 with every account in code [@iac-assumptions]. The old online order service was switched off on 3 November 2026, before the freeze, and its resources deleted (cloud and network architecture cases). The two template accounts are scheduled for rebuild with the default tool in the third quarter of 2027 [@iac-assumptions]. It also left habits. Nightly plans report drift to owners; in 2027 they found drift in about 6 % of stacks each week, most of it emergency console fixes never written back [@iac-handbook-5-2]. Code health reviews from 2027 and the pull request rule for emergency changes aim to bring that to about 2 % [@iac-handbook-23-5].
+The last batch ended on 22 January 2027, and each account lost console write access on the day its code was merged. The acceptance checks of batches 3 and 4 and the removal of the organization-wide console write roles, not tied to one account, closed the programme on 30 April 2027 [@iac-assumptions]. The old online order service was switched off on 3 November 2026, before the freeze, and its resources deleted (cloud and network architecture cases). The two template accounts are scheduled for rebuild with the default tool in the third quarter of 2027 [@iac-assumptions]. It also left habits. Nightly plans report drift to owners; in 2027 they found drift in about 6 % of stacks each week, most of it emergency console fixes never written back [@iac-handbook-5-2]. Code health reviews from 2027 and the pull request rule for emergency changes aim to bring that to about 2 % [@iac-handbook-23-5].
 
 # Risks {#sec-risks}
 
 | Risk | Effect | Response |
 | :--- | :--- | :--- |
 | An apply changes production during cleaning | Outage or slower recovery | Keep every property until no changes; plan between simplifications (from 1.1) |
-| A data store is replaced instead of imported | Data loss | Deletion protection on every production data store, confirmed by the reviewer in each import plan [@iac-handbook-8-2] [@iac-assumptions] |
+| A data store is replaced instead of imported | Data loss | Deletion protection on every production data store, confirmed by the reviewer in each import plan [@iac-handbook-8-3] [@iac-assumptions] |
 | Two tools manage one resource | Each undoes the other | Template accounts left on their templates until rebuilt [@iac-handbook-5-3] |
 | Secrets appear in generated code or state | Credential exposure | Secret scan before every merge; state readable by few [@iac-handbook-6-4] |
 | Console changes after cutover | Drift | Write access removed; nightly plans; pull request within two working days |

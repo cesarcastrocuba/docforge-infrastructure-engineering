@@ -39,7 +39,7 @@ No production service was affected. The second account, a test account for the s
 
 <!-- postmortem-metrics -->
 
-Mitigation is recorded when vending was paused and the range marked used; resolution when the pipeline reserved ranges through the API.
+Mitigation is recorded when vending was paused and the range marked used; resolution when the pipeline reserved ranges through the API. The impact duration of 1 h 4 min runs from the failure to containment. The service impact was the vending pause, from 11:20 on 14 April to 17:00 on 28 April.
 
 <!-- standards -->
 

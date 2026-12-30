@@ -86,6 +86,11 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch08-testing-infrastructure-code.qmd"
+  - id: iac-handbook-8-3
+    title: "Infrastructure Engineering Handbook, Section 8.3: Plan and Unit Tests"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/blob/main/manuscript/chapters/ch08-testing-infrastructure-code.qmd"
   - id: iac-handbook-16-1
     title: "Infrastructure Engineering Handbook, Section 16.1: Cloud Networks in Code"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
