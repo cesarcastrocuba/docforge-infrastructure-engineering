@@ -4,6 +4,9 @@
 # uses it.
 #
 # Items that no case needs stay here: a document or a diagram is made because a case needs it.
+# DiagramForge 0.12.0 to 0.14.0 (DocForge 0.16.0 and 0.17.0) added diagram types that no case here
+# draws yet: account-hierarchy, bars, decision-tree, durations, event-flow, fishbone, lineage,
+# network-map, pipeline, responsibility, star-schema, use-case.
 pending:
   document_types:
     - api-guidelines
@@ -25,17 +28,29 @@ pending:
     - tech-debt-register
     - value-stream
   diagram_types:
+    - account-hierarchy
+    - bars
     - c4-context
     - capability-map
     - class-diagram
     - context-map
     - dataflow
+    - decision-tree
+    - durations
     - er-diagram
+    - event-flow
+    - fishbone
     - infra-model
     - layered-view
+    - lineage
     - mindmap
     - module-dependencies
+    - network-map
+    - pipeline
+    - responsibility
+    - star-schema
     - state-machine
+    - use-case
     - value-stream
   styles: [cloud]
   icon_packs: [aws, azure, concepts, gcp, k8s]
