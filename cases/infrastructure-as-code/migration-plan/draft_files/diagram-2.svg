@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 916.8 366.0" width="916.8pt" height="366.0pt" role="img">
+<title>Diagram</title>
+<desc>Three kinds of repository feed one pipeline. The module library provides modules to the landing zone repository, the shared network repository and each solution repository. The shared network repository manages the transit hubs and DNS in the shared accounts. The landing zone repository manages the shared services account and the organization's policies. Each solution repository manages its own production and non-production accounts. All state is kept in one remote backend.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="166.0" y1="56.0" x2="262.2" y2="56.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="262.2,56.0 254.2,60.0 254.2,52.0" fill="#424242"/>
+<polyline points="166.0,92.2 174.0,92.2 174.0,135.8 262.2,135.8" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="262.2,135.8 254.2,139.8 254.2,131.8" fill="#424242"/>
+<polyline points="141.2,106.0 141.2,230.0 287.0,230.0 287.0,238.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="287.0,238.0 283.0,230.0 291.0,230.0" fill="#424242"/>
+<line x1="422.2" y1="56.0" x2="506.5" y2="56.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="506.5,56.0 498.5,60.0 498.5,52.0" fill="#424242"/>
+<polyline points="422.2,134.0 430.2,134.0 430.2,94.0 506.5,94.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="506.5,94.0 498.5,98.0 498.5,90.0" fill="#424242"/>
+<line x1="422.2" y1="288.0" x2="506.5" y2="288.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="506.5,288.0 498.5,292.0 498.5,284.0" fill="#424242"/>
+<polyline points="666.5,94.0 674.5,94.0 674.5,134.0 750.8,134.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="750.8,134.0 742.8,138.0 742.8,130.0" fill="#424242"/>
+<polyline points="666.5,250.0 674.5,250.0 674.5,210.0 750.8,210.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="750.8,210.0 742.8,214.0 742.8,206.0" fill="#424242"/>
+<rect x="6.0" y="6.0" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="86.0" y="48.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Module library</text>
+<text x="86.0" y="60.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: Repository]</text>
+<text x="86.0" y="71.9" font-size="9.0" text-anchor="middle" fill="#1565C0">Versioned modules</text>
+<rect x="262.2" y="6.0" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="342.2" y="48.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Shared network</text>
+<text x="342.2" y="60.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: Repository]</text>
+<text x="342.2" y="71.9" font-size="9.0" text-anchor="middle" fill="#1565C0">Hubs and DNS</text>
+<rect x="262.2" y="122.0" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="342.2" y="164.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Landing zone</text>
+<text x="342.2" y="176.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: Repository]</text>
+<text x="342.2" y="187.9" font-size="9.0" text-anchor="middle" fill="#1565C0">Shared services, policies</text>
+<rect x="262.2" y="238.0" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="342.2" y="280.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Solution repositories</text>
+<text x="342.2" y="292.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: One per solution]</text>
+<text x="342.2" y="303.9" font-size="9.0" text-anchor="middle" fill="#1565C0">Production and non-production</text>
+<rect x="506.5" y="6.0" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="586.5" y="48.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Shared accounts</text>
+<text x="586.5" y="60.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: Cloud]</text>
+<text x="586.5" y="71.9" font-size="9.0" text-anchor="middle" fill="#1565C0">3 accounts</text>
+<rect x="506.5" y="238.0" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="586.5" y="280.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Solution accounts</text>
+<text x="586.5" y="292.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: Cloud]</text>
+<text x="586.5" y="303.9" font-size="9.0" text-anchor="middle" fill="#1565C0">26 accounts</text>
+<path d="M 750.8,134.0 L 750.8,210.0 A 80.0,12.0 0 0 0 910.8,210.0 L 910.8,134.0 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="830.8" cy="134.0" rx="80.0" ry="12.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="830.8" y="164.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">State backend</text>
+<text x="830.8" y="176.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Database: Locked, encrypted]</text>
+<text x="830.8" y="187.9" font-size="9.0" text-anchor="middle" fill="#1565C0">Read by few</text>
+<rect x="177.1" y="50.0" width="74.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="214.1" y="59.5" font-size="8.0" text-anchor="middle" fill="#222222">Pinned versions</text>
+<rect x="177.1" y="129.8" width="74.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="214.1" y="139.3" font-size="8.0" text-anchor="middle" fill="#222222">Pinned versions</text>
+<rect x="177.1" y="224.0" width="74.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="214.1" y="233.5" font-size="8.0" text-anchor="middle" fill="#222222">Pinned versions</text>
+<rect x="442.8" y="50.0" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="464.4" y="59.5" font-size="8.0" text-anchor="middle" fill="#222222">Pipeline</text>
+<rect x="446.8" y="88.0" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="468.4" y="97.5" font-size="8.0" text-anchor="middle" fill="#222222">Pipeline</text>
+<rect x="442.8" y="282.0" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="464.4" y="291.5" font-size="8.0" text-anchor="middle" fill="#222222">Pipeline</text>
+<rect x="639.7" y="108.0" width="69.6" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="674.5" y="117.5" font-size="8.0" text-anchor="middle" fill="#222222">Remote backend</text>
+<rect x="639.7" y="224.0" width="69.6" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="674.5" y="233.5" font-size="8.0" text-anchor="middle" fill="#222222">Remote backend</text>
+<g class="diagram-legend">
+<rect x="20.0" y="346.0" width="26.0" height="14.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="51.0" y="356.0" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<path d="M 106.6,349.5 L 106.6,356.5 A 13.0,3.5 0 0 0 132.6,356.5 L 132.6,349.5 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="119.6" cy="349.5" rx="13.0" ry="3.5" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="137.6" y="356.0" font-size="8.0" text-anchor="start" fill="#444444">Database</text>
+<line x1="188.8" y1="353.0" x2="214.8" y2="353.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="214.8,353.0 206.8,357.0 206.8,349.0" fill="#424242"/>
+<text x="219.8" y="356.0" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>

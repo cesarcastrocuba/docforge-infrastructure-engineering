@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 372.0" width="890.0pt" height="372.0pt" role="img">
+<title>Diagram</title>
+<desc>The cloud foundation engineer opens a pull request with code generated from the account's existing resources. The pipeline runs a plan. The engineer keeps every property until the plan shows no changes; then simplifies the code one step at a time, with a plan between steps. The owning team reviews and merges. The pipeline applies, which changes nothing, and console write access to the account is removed. From then on a nightly plan reports drift to the owner.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="80.0" x2="100.0" y2="352.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="352.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="80.0" x2="560.0" y2="352.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="790.0" y1="80.0" x2="790.0" y2="352.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="114.0" x2="330.0" y2="114.0" stroke="#424242" stroke-width="1"/>
+<polygon points="330.0,114.0 322.0,118.0 322.0,110.0" fill="#424242"/>
+<line x1="330.0" y1="148.0" x2="790.0" y2="148.0" stroke="#424242" stroke-width="1"/>
+<polygon points="790.0,148.0 782.0,152.0 782.0,144.0" fill="#424242"/>
+<line x1="330.0" y1="182.0" x2="100.0" y2="182.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="108.0,178.0 100.0,182.0 108.0,186.0" fill="none" stroke="#424242" stroke-width="1"/>
+<line x1="100.0" y1="216.0" x2="330.0" y2="216.0" stroke="#424242" stroke-width="1"/>
+<polygon points="330.0,216.0 322.0,220.0 322.0,212.0" fill="#424242"/>
+<line x1="560.0" y1="250.0" x2="330.0" y2="250.0" stroke="#424242" stroke-width="1"/>
+<polygon points="330.0,250.0 338.0,246.0 338.0,254.0" fill="#424242"/>
+<line x1="330.0" y1="284.0" x2="790.0" y2="284.0" stroke="#424242" stroke-width="1"/>
+<polygon points="790.0,284.0 782.0,288.0 782.0,280.0" fill="#424242"/>
+<line x1="330.0" y1="318.0" x2="560.0" y2="318.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="552.0,322.0 560.0,318.0 552.0,314.0" fill="none" stroke="#424242" stroke-width="1"/>
+<rect x="20.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<text x="100.0" y="41.6" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#2E7D32">Cloud foundation</text>
+<text x="100.0" y="55.4" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#2E7D32">engineer</text>
+<text x="100.0" y="67.1" font-size="9.0" text-anchor="middle" fill="#2E7D32">[Person]</text>
+<rect x="250.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Pipeline</text>
+<text x="330.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="480.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<text x="560.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#2E7D32">Owning team</text>
+<text x="560.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#2E7D32">[Person]</text>
+<rect x="710.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="790.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Cloud account</text>
+<text x="790.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<text x="215.0" y="104.0" font-size="8.0" text-anchor="middle" fill="#444444">Pull request, every property kept</text>
+<text x="445.0" y="138.0" font-size="8.0" text-anchor="middle" fill="#444444">Plan</text>
+<text x="215.0" y="172.0" font-size="8.0" text-anchor="middle" fill="#444444">Changes shown, until none remain</text>
+<text x="215.0" y="206.0" font-size="8.0" text-anchor="middle" fill="#444444">One simplification, plan again</text>
+<text x="445.0" y="240.0" font-size="8.0" text-anchor="middle" fill="#444444">Review and merge</text>
+<text x="445.0" y="274.0" font-size="8.0" text-anchor="middle" fill="#444444">Apply with no changes; console write removed</text>
+<text x="445.0" y="308.0" font-size="8.0" text-anchor="middle" fill="#444444">Nightly drift report</text>
+</g>
+</svg>

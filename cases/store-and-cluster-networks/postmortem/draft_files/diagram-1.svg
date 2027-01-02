@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 270.0" width="890.0pt" height="270.0pt" role="img">
+<title>Diagram</title>
+<desc>At noon the camera system starts uploading recordings to its cloud service at about 180 Mbit/s through the store router. The payment terminal sends a payment on its new port. The router's policy does not recognize the port and puts the payment in the default class with the upload. The fibre link is full, packets in the default class are dropped, and the terminal falls back to offline limits.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="80.0" x2="100.0" y2="250.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="250.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="80.0" x2="560.0" y2="250.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="790.0" y1="80.0" x2="790.0" y2="250.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="114.0" x2="560.0" y2="114.0" stroke="#424242" stroke-width="1"/>
+<polygon points="560.0,114.0 552.0,118.0 552.0,110.0" fill="#424242"/>
+<line x1="330.0" y1="148.0" x2="560.0" y2="148.0" stroke="#424242" stroke-width="1"/>
+<polygon points="560.0,148.0 552.0,152.0 552.0,144.0" fill="#424242"/>
+<line x1="560.0" y1="182.0" x2="790.0" y2="182.0" stroke="#424242" stroke-width="1"/>
+<polygon points="790.0,182.0 782.0,186.0 782.0,178.0" fill="#424242"/>
+<line x1="560.0" y1="216.0" x2="330.0" y2="216.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="338.0,212.0 330.0,216.0 338.0,220.0" fill="none" stroke="#424242" stroke-width="1"/>
+<rect x="20.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="100.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Camera system</text>
+<text x="100.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="250.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Payment terminal</text>
+<text x="330.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="480.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="560.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Store router</text>
+<text x="560.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="710.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="790.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Payment processor</text>
+<text x="790.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<text x="215.0" y="104.0" font-size="8.0" text-anchor="middle" fill="#444444">Upload at noon, about 180 Mbit/s</text>
+<text x="445.0" y="138.0" font-size="8.0" text-anchor="middle" fill="#444444">Payment on the new port</text>
+<text x="675.0" y="172.0" font-size="8.0" text-anchor="middle" fill="#444444">Default class, behind the upload</text>
+<text x="445.0" y="206.0" font-size="8.0" text-anchor="middle" fill="#444444">Packets dropped; offline limits</text>
+</g>
+</svg>

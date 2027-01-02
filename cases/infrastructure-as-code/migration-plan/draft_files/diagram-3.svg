@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 304.0" width="890.0pt" height="304.0pt" role="img">
+<title>Diagram</title>
+<desc>An engineer cleans generated DNS code by removing properties believed to equal the provider's documented defaults, including the time to live. The plan shows 220 records changing, but the change reads as a small edit in a long plan, and the pull request is merged. The pipeline applies, and the records' time to live moves from 300 seconds, set by hand years earlier, to the provider default of one hour. Two days later a planned failover test of the supplier portal waits for cached answers to expire.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="80.0" x2="100.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="80.0" x2="560.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="790.0" y1="80.0" x2="790.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="114.0" x2="330.0" y2="114.0" stroke="#424242" stroke-width="1"/>
+<polygon points="330.0,114.0 322.0,118.0 322.0,110.0" fill="#424242"/>
+<line x1="330.0" y1="148.0" x2="100.0" y2="148.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="108.0,144.0 100.0,148.0 108.0,152.0" fill="none" stroke="#424242" stroke-width="1"/>
+<line x1="330.0" y1="182.0" x2="560.0" y2="182.0" stroke="#424242" stroke-width="1"/>
+<polygon points="560.0,182.0 552.0,186.0 552.0,178.0" fill="#424242"/>
+<line x1="790.0" y1="216.0" x2="560.0" y2="216.0" stroke="#424242" stroke-width="1"/>
+<polygon points="560.0,216.0 568.0,212.0 568.0,220.0" fill="#424242"/>
+<line x1="560.0" y1="250.0" x2="790.0" y2="250.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="782.0,254.0 790.0,250.0 782.0,246.0" fill="none" stroke="#424242" stroke-width="1"/>
+<rect x="20.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<text x="100.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#2E7D32">Engineer</text>
+<text x="100.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#2E7D32">[Person]</text>
+<rect x="250.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Pipeline</text>
+<text x="330.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="480.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="560.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">DNS zones</text>
+<text x="560.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="710.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<text x="790.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#2E7D32">Failover test team</text>
+<text x="790.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#2E7D32">[Person]</text>
+<text x="215.0" y="104.0" font-size="8.0" text-anchor="middle" fill="#444444">Removes properties equal to defaults</text>
+<text x="215.0" y="138.0" font-size="8.0" text-anchor="middle" fill="#444444">Plan shows 220 records changing</text>
+<text x="445.0" y="172.0" font-size="8.0" text-anchor="middle" fill="#444444">Apply; 300 s becomes 1 h</text>
+<text x="675.0" y="206.0" font-size="8.0" text-anchor="middle" fill="#444444">Switch supplier portal to standby</text>
+<text x="675.0" y="240.0" font-size="8.0" text-anchor="middle" fill="#444444">Old answers cached up to an hour</text>
+</g>
+</svg>

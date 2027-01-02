@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 304.0" width="890.0pt" height="304.0pt" role="img">
+<title>Diagram</title>
+<desc>Node consolidation removes the node that holds the single metrics adapter replica. The replacement adapter pod starts on another node at once but fails its readiness check: on start it loads its metric series from the metrics backend, which times out under sale-day load, and the pod restarts with back-off. The pod autoscaler asks for requests per second, finds the metric missing and keeps 24 web pods while load rises. An engineer switches the autoscaler to CPU, and it raises web pods to 52 in six minutes.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="80.0" x2="100.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="80.0" x2="560.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="790.0" y1="80.0" x2="790.0" y2="284.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="114.0" x2="330.0" y2="114.0" stroke="#424242" stroke-width="1"/>
+<polygon points="330.0,114.0 322.0,118.0 322.0,110.0" fill="#424242"/>
+<line x1="560.0" y1="148.0" x2="330.0" y2="148.0" stroke="#424242" stroke-width="1"/>
+<polygon points="330.0,148.0 338.0,144.0 338.0,152.0" fill="#424242"/>
+<line x1="330.0" y1="182.0" x2="560.0" y2="182.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="552.0,186.0 560.0,182.0 552.0,178.0" fill="none" stroke="#424242" stroke-width="1"/>
+<line x1="560.0" y1="216.0" x2="790.0" y2="216.0" stroke="#424242" stroke-width="1"/>
+<polygon points="790.0,216.0 782.0,220.0 782.0,212.0" fill="#424242"/>
+<line x1="560.0" y1="250.0" x2="790.0" y2="250.0" stroke="#424242" stroke-width="1"/>
+<polygon points="790.0,250.0 782.0,254.0 782.0,246.0" fill="#424242"/>
+<rect x="20.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="100.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Node consolidation</text>
+<text x="100.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="250.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="41.6" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Metrics adapter, one</text>
+<text x="330.0" y="55.4" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">replica</text>
+<text x="330.0" y="67.1" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="480.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="560.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Web pod autoscaler</text>
+<text x="560.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<rect x="710.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="790.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Web pods</text>
+<text x="790.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container]</text>
+<text x="215.0" y="104.0" font-size="8.0" text-anchor="middle" fill="#444444">Pod moved, not ready</text>
+<text x="445.0" y="138.0" font-size="8.0" text-anchor="middle" fill="#444444">Requests per second?</text>
+<text x="445.0" y="172.0" font-size="8.0" text-anchor="middle" fill="#444444">Missing</text>
+<text x="675.0" y="206.0" font-size="8.0" text-anchor="middle" fill="#444444">Keep 24 for 35 minutes</text>
+<text x="675.0" y="240.0" font-size="8.0" text-anchor="middle" fill="#444444">On CPU at 09:15, 52 in 6 minutes</text>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954.0 328.0" width="954.0pt" height="328.0pt" role="img">
+<title>Diagram</title>
+<desc>Swimlane with three lanes: tests, regional production and stores. In week 1 the two sandbox clusters upgrade and two add-ons are updated. In week 2 the two non-production clusters upgrade and six services that block node drains are fixed by their teams. In week 4 production in the second region and the data cluster upgrade, and in week 5 production in the primary region and the AI cluster, each healthy for 48 hours. From week 6 to week 10 the 220 store clusters upgrade in five waves by country, between 22:00 and 06:00, starting with the two smallest countries.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#424242" stroke-width="1.25"/>
+<line x1="110.0" y1="20.0" x2="110.0" y2="116.0" stroke="#424242" stroke-width="1.25"/>
+<rect x="20.0" y="116.0" width="914.0" height="96.0" fill="#FFFFFF" stroke="#424242" stroke-width="1.25"/>
+<line x1="110.0" y1="116.0" x2="110.0" y2="212.0" stroke="#424242" stroke-width="1.25"/>
+<rect x="20.0" y="212.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#424242" stroke-width="1.25"/>
+<line x1="110.0" y1="212.0" x2="110.0" y2="308.0" stroke="#424242" stroke-width="1.25"/>
+<line x1="242.0" y1="68.0" x2="282.0" y2="68.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="282.0,68.0 274.0,72.0 274.0,64.0" fill="#424242"/>
+<polyline points="402.0,68.0 502.0,68.0 502.0,136.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="502.0,136.0 498.0,128.0 506.0,128.0" fill="#424242"/>
+<line x1="562.0" y1="164.0" x2="602.0" y2="164.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="602.0,164.0 594.0,168.0 594.0,160.0" fill="#424242"/>
+<polyline points="722.0,164.0 822.0,164.0 822.0,232.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="822.0,232.0 818.0,224.0 826.0,224.0" fill="#424242"/>
+<rect x="122.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="182.0" y="65.5" font-size="10.0" text-anchor="middle" fill="#1565C0">Ring 0: 2 sandbox,</text>
+<text x="182.0" y="78.0" font-size="10.0" text-anchor="middle" fill="#1565C0">week 1</text>
+<rect x="282.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="342.0" y="59.2" font-size="10.0" text-anchor="middle" fill="#1565C0">Ring 1: 2</text>
+<text x="342.0" y="71.8" font-size="10.0" text-anchor="middle" fill="#1565C0">non-production, week</text>
+<text x="342.0" y="84.2" font-size="10.0" text-anchor="middle" fill="#1565C0">2</text>
+<rect x="442.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="502.0" y="155.2" font-size="10.0" text-anchor="middle" fill="#1565C0">Ring 2: second</text>
+<text x="502.0" y="167.8" font-size="10.0" text-anchor="middle" fill="#1565C0">region and data,</text>
+<text x="502.0" y="180.2" font-size="10.0" text-anchor="middle" fill="#1565C0">week 4</text>
+<rect x="602.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="662.0" y="155.2" font-size="10.0" text-anchor="middle" fill="#1565C0">Ring 3: primary</text>
+<text x="662.0" y="167.8" font-size="10.0" text-anchor="middle" fill="#1565C0">region and AI, week</text>
+<text x="662.0" y="180.2" font-size="10.0" text-anchor="middle" fill="#1565C0">5</text>
+<rect x="762.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="822.0" y="251.2" font-size="10.0" text-anchor="middle" fill="#1565C0">Ring 4: 220 stores,</text>
+<text x="822.0" y="263.8" font-size="10.0" text-anchor="middle" fill="#1565C0">five waves, weeks</text>
+<text x="822.0" y="276.2" font-size="10.0" text-anchor="middle" fill="#1565C0">6-10</text>
+<text x="452.0" y="62.0" font-size="8.0" text-anchor="middle" fill="#444444">drain blockers fixed</text>
+<rect x="553.6" y="158.0" width="56.8" height="12.0" fill="#FFFFFF"/>
+<text x="582.0" y="167.0" font-size="8.0" text-anchor="middle" fill="#444444">48 h healthy</text>
+<text x="772.0" y="158.0" font-size="8.0" text-anchor="middle" fill="#444444">48 h healthy</text>
+<rect x="22.0" y="61.4" width="28.8" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="71.4" font-size="9.0" text-anchor="start" fill="#424242">Tests</text>
+<rect x="22.0" y="151.8" width="53.5" height="24.5" fill="#FFFFFF"/>
+<text x="24.0" y="161.8" font-size="9.0" text-anchor="start" fill="#424242">Regional</text>
+<text x="24.0" y="173.0" font-size="9.0" text-anchor="start" fill="#424242">production</text>
+<rect x="22.0" y="253.4" width="33.7" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="263.4" font-size="9.0" text-anchor="start" fill="#424242">Stores</text>
+</g>
+</svg>

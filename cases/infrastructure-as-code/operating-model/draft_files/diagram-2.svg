@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954.0 328.0" width="954.0pt" height="328.0pt" role="img">
+<title>Diagram</title>
+<desc>Swimlane with three lanes. The network team opens a pull request for a store network change. The pipeline checks whether the change touches store subnets or the paths to the registry and the hubs. If it does, the store and edge team reviews it. The pipeline applies the change in a pilot store first, then in waves. If store clusters lose the registry, the store and edge on-call can see the change and run its rollback.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#424242" stroke-width="1.25"/>
+<line x1="110.0" y1="20.0" x2="110.0" y2="116.0" stroke="#424242" stroke-width="1.25"/>
+<rect x="20.0" y="116.0" width="914.0" height="96.0" fill="#FFFFFF" stroke="#424242" stroke-width="1.25"/>
+<line x1="110.0" y1="116.0" x2="110.0" y2="212.0" stroke="#424242" stroke-width="1.25"/>
+<rect x="20.0" y="212.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#424242" stroke-width="1.25"/>
+<line x1="110.0" y1="212.0" x2="110.0" y2="308.0" stroke="#424242" stroke-width="1.25"/>
+<polyline points="242.0,68.0 342.0,68.0 342.0,132.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="342.0,132.0 338.0,124.0 346.0,124.0" fill="#424242"/>
+<polyline points="362.0,181.8 502.0,181.8 502.0,232.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="502.0,232.0 498.0,224.0 506.0,224.0" fill="#424242"/>
+<line x1="387.0" y1="164.0" x2="602.0" y2="164.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="602.0,164.0 594.0,168.0 594.0,160.0" fill="#424242"/>
+<polyline points="562.0,260.0 662.0,260.0 662.0,192.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="662.0,192.0 666.0,200.0 658.0,200.0" fill="#424242"/>
+<polyline points="722.0,164.0 822.0,164.0 822.0,232.0" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="822.0,232.0 818.0,224.0 826.0,224.0" fill="#424242"/>
+<rect x="122.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="182.0" y="71.8" font-size="10.0" text-anchor="middle" fill="#1565C0">Pull request</text>
+<polygon points="342.0,132.0 387.0,164.0 342.0,196.0 297.0,164.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="342.0" y="161.8" font-size="9.0" text-anchor="middle" fill="#1565C0">Touches</text>
+<text x="342.0" y="173.0" font-size="9.0" text-anchor="middle" fill="#1565C0">stores?</text>
+<rect x="442.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="502.0" y="263.8" font-size="10.0" text-anchor="middle" fill="#1565C0">Edge review</text>
+<rect x="602.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="662.0" y="161.5" font-size="10.0" text-anchor="middle" fill="#1565C0">Pilot store, then</text>
+<text x="662.0" y="174.0" font-size="10.0" text-anchor="middle" fill="#1565C0">waves</text>
+<rect x="762.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="822.0" y="257.5" font-size="10.0" text-anchor="middle" fill="#1565C0">Sees change, can</text>
+<text x="822.0" y="270.0" font-size="10.0" text-anchor="middle" fill="#1565C0">roll back</text>
+<text x="380.6" y="193.8" font-size="8.0" text-anchor="middle" fill="#444444">yes</text>
+<text x="403.4" y="176.0" font-size="8.0" text-anchor="middle" fill="#444444">no</text>
+<rect x="22.0" y="61.4" width="63.4" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="71.4" font-size="9.0" text-anchor="start" fill="#424242">Network team</text>
+<rect x="22.0" y="157.4" width="43.6" height="13.2" fill="#FFFFFF"/>
+<text x="24.0" y="167.4" font-size="9.0" text-anchor="start" fill="#424242">Pipeline</text>
+<rect x="22.0" y="247.8" width="73.3" height="24.5" fill="#F5F7FA"/>
+<text x="24.0" y="257.8" font-size="9.0" text-anchor="start" fill="#424242">Store and edge</text>
+<text x="24.0" y="269.0" font-size="9.0" text-anchor="start" fill="#424242">team</text>
+</g>
+</svg>

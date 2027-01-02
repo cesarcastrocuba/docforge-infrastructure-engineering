@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 831.8 307.2" width="831.8pt" height="307.2pt" role="img">
+<title>Diagram</title>
+<desc>A coding agent sends a task to the sandbox orchestrator in the sandbox account. The orchestrator starts a microVM from a snapshot on a bare-metal host. The microVM reaches the code host, the package mirrors and the test database service only through the egress proxy. Results and logs go to the results bucket under the task's own prefix. The token broker gives the microVM a token for one repository. Traffic from the guest to the host's metadata address is dropped at the host.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="1.0" y="138.0" width="824.8" height="141.2" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="93.0" y1="106.0" x2="93.0" y2="150.0" stroke="#707070" stroke-width="1"/>
+<polygon points="93.0,150.0 89.0,142.0 97.0,142.0" fill="#707070"/>
+<line x1="173.0" y1="200.0" x2="234.6" y2="200.0" stroke="#707070" stroke-width="1"/>
+<polygon points="234.6,200.0 226.6,204.0 226.6,196.0" fill="#707070"/>
+<line x1="314.6" y1="106.0" x2="314.6" y2="150.0" stroke="#707070" stroke-width="1"/>
+<polygon points="314.6,150.0 310.6,142.0 318.6,142.0" fill="#707070"/>
+<polyline points="394.6,220.5 428.2,220.5 428.2,258.0 633.0,258.0 633.0,220.5 653.8,220.5" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="653.8,220.5 645.8,224.5 645.8,216.5" fill="#707070"/>
+<line x1="394.6" y1="200.0" x2="444.2" y2="200.0" stroke="#707070" stroke-width="1"/>
+<polygon points="444.2,200.0 436.2,204.0 436.2,196.0" fill="#707070"/>
+<line x1="524.2" y1="150.0" x2="524.2" y2="106.0" stroke="#707070" stroke-width="1"/>
+<polygon points="524.2,106.0 528.2,114.0 520.2,114.0" fill="#707070"/>
+<rect x="13.0" y="6.0" width="160.0" height="100.0" rx="6" ry="6" fill="#999999" stroke="#999999" stroke-width="1"/>
+<text x="93.0" y="48.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Coding agent</text>
+<text x="93.0" y="60.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="93.0" y="71.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Developer platform</text>
+<rect x="13.0" y="150.0" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="93.0" y="192.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Sandbox orchestrator</text>
+<text x="93.0" y="204.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Sandbox account]</text>
+<text x="93.0" y="215.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Snapshots, limits</text>
+<rect x="234.6" y="6.0" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="314.6" y="48.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Token broker</text>
+<text x="314.6" y="60.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Security platform]</text>
+<text x="314.6" y="71.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">One repository, one task</text>
+<rect x="234.6" y="150.0" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="314.6" y="192.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">MicroVM per task</text>
+<text x="314.6" y="204.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Bare-metal host]</text>
+<text x="314.6" y="215.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Repository copy, tools</text>
+<path d="M 653.8,162.0 L 653.8,238.0 A 80.0,12.0 0 0 0 813.8,238.0 L 813.8,162.0 Z" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="733.8" cy="162.0" rx="80.0" ry="12.0" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="733.8" y="192.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Results bucket</text>
+<text x="733.8" y="204.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Database: Object storage]</text>
+<text x="733.8" y="215.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Prefix per task</text>
+<rect x="444.2" y="150.0" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="524.2" y="192.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Egress proxy</text>
+<text x="524.2" y="204.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Sandbox account]</text>
+<text x="524.2" y="215.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Allow list of three</text>
+<rect x="444.2" y="6.0" width="160.0" height="100.0" rx="6" ry="6" fill="#999999" stroke="#999999" stroke-width="1"/>
+<text x="524.2" y="48.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Internal services</text>
+<text x="524.2" y="60.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="524.2" y="71.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Code host, mirrors, test DB</text>
+<rect x="82.4" y="122.0" width="21.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="93.0" y="131.5" font-size="8.0" text-anchor="middle" fill="#222222">API</text>
+<rect x="178.2" y="194.0" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="199.8" y="203.5" font-size="8.0" text-anchor="middle" fill="#222222">Snapshot</text>
+<rect x="293.0" y="122.0" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="314.6" y="131.5" font-size="8.0" text-anchor="middle" fill="#222222">Per task</text>
+<rect x="515.6" y="252.0" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="530.6" y="261.5" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="400.4" y="194.0" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="415.4" y="203.5" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="509.2" y="122.0" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="524.2" y="131.5" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="5.0" y="261.0" width="157.5" height="13.2" fill="#FFFFFF"/>
+<text x="7.0" y="273.2" font-size="9.0" text-anchor="start" fill="#444444">Sandbox account, primary region</text>
+<g class="diagram-legend">
+<rect x="20.0" y="287.2" width="26.0" height="14.0" rx="6" ry="6" fill="#999999" stroke="#999999" stroke-width="1"/>
+<text x="51.0" y="297.2" font-size="8.0" text-anchor="start" fill="#444444">External Software System</text>
+<rect x="172.6" y="287.2" width="26.0" height="14.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="203.6" y="297.2" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<path d="M 259.2,290.8 L 259.2,297.8 A 13.0,3.5 0 0 0 285.2,297.8 L 285.2,290.8 Z" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="272.2" cy="290.8" rx="13.0" ry="3.5" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="290.2" y="297.2" font-size="8.0" text-anchor="start" fill="#444444">Database</text>
+<rect x="341.4" y="288.2" width="26.0" height="12.0" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="372.4" y="297.2" font-size="8.0" text-anchor="start" fill="#444444">Boundary</text>
+<line x1="423.6" y1="294.2" x2="449.6" y2="294.2" stroke="#707070" stroke-width="1"/>
+<polygon points="449.6,294.2 441.6,298.2 441.6,290.2" fill="#707070"/>
+<text x="454.6" y="297.2" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>

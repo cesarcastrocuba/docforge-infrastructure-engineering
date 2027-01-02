@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 919.6 305.5" width="919.6pt" height="305.5pt" role="img">
+<title>Diagram</title>
+<desc>The bootstrap pipeline, stored in the vault, creates the account, cluster and node pools from infrastructure code, delegates DNS and issues certificates, seeds secrets from the vault and starts the GitOps agent. The agent syncs add-ons and services from the platform repository, pulling images from the environment's registry setting, never from the production registry. A restore job loads the weekly masked copy of the database.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="243.2" y="14.0" width="433.2" height="130.2" fill="none" stroke="#424242" stroke-width="1.25"/>
+<line x1="166.0" y1="82.2" x2="255.2" y2="82.2" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="255.2,82.2 247.2,86.2 247.2,78.2" fill="#424242"/>
+<line x1="335.2" y1="132.2" x2="335.2" y2="177.5" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="335.2,177.5 331.2,169.5 339.2,169.5" fill="#424242"/>
+<polyline points="415.2,82.2 423.2,82.2 423.2,227.5 504.4,227.5" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="504.4,227.5 496.4,231.5 496.4,223.5" fill="#424242"/>
+<polyline points="166.0,52.2 235.2,52.2 235.2,6.0 484.1,6.0 484.1,52.2 504.4,52.2" fill="none" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="504.4,52.2 496.4,56.2 496.4,48.2" fill="#424242"/>
+<line x1="753.6" y1="82.2" x2="664.4" y2="82.2" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="664.4,82.2 672.4,78.2 672.4,86.2" fill="#424242"/>
+<rect x="6.0" y="32.2" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="86.0" y="63.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Bootstrap pipeline</text>
+<text x="86.0" y="75.6" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: Stored in the</text>
+<text x="86.0" y="86.9" font-size="9.0" text-anchor="middle" fill="#1565C0">vault]</text>
+<text x="86.0" y="98.1" font-size="9.0" text-anchor="middle" fill="#1565C0">Account, cluster, DNS,</text>
+<text x="86.0" y="109.4" font-size="9.0" text-anchor="middle" fill="#1565C0">certificates, secrets</text>
+<path d="M 255.2,189.5 L 255.2,265.5 A 80.0,12.0 0 0 0 415.2,265.5 L 415.2,189.5 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="335.2" cy="189.5" rx="80.0" ry="12.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="335.2" y="220.4" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Platform repository</text>
+<text x="335.2" y="232.1" font-size="9.0" text-anchor="middle" fill="#1565C0">[Database: Git]</text>
+<text x="335.2" y="243.4" font-size="9.0" text-anchor="middle" fill="#1565C0">Add-ons and services</text>
+<rect x="255.2" y="32.2" width="160.0" height="100.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="335.2" y="75.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">GitOps agent</text>
+<text x="335.2" y="86.9" font-size="9.0" text-anchor="middle" fill="#1565C0">[Container: In the cluster]</text>
+<text x="335.2" y="98.1" font-size="9.0" text-anchor="middle" fill="#1565C0">Syncs from Git</text>
+<path d="M 504.4,189.5 L 504.4,265.5 A 80.0,12.0 0 0 0 664.4,265.5 L 664.4,189.5 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="584.4" cy="189.5" rx="80.0" ry="12.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="584.4" y="220.4" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Environment registry</text>
+<text x="584.4" y="232.1" font-size="9.0" text-anchor="middle" fill="#1565C0">[Database: Signed images]</text>
+<text x="584.4" y="243.4" font-size="9.0" text-anchor="middle" fill="#1565C0">Set per environment</text>
+<path d="M 504.4,44.2 L 504.4,120.2 A 80.0,12.0 0 0 0 664.4,120.2 L 664.4,44.2 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="584.4" cy="44.2" rx="80.0" ry="12.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="584.4" y="75.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Test database</text>
+<text x="584.4" y="86.9" font-size="9.0" text-anchor="middle" fill="#1565C0">[Database: Managed service]</text>
+<text x="584.4" y="98.1" font-size="9.0" text-anchor="middle" fill="#1565C0">Weekly masked copy</text>
+<path d="M 753.6,44.2 L 753.6,120.2 A 80.0,12.0 0 0 0 913.6,120.2 L 913.6,44.2 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="833.6" cy="44.2" rx="80.0" ry="12.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="833.6" y="75.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Masked copy</text>
+<text x="833.6" y="86.9" font-size="9.0" text-anchor="middle" fill="#1565C0">[Database: Backup storage]</text>
+<text x="833.6" y="98.1" font-size="9.0" text-anchor="middle" fill="#1565C0">Refreshed weekly</text>
+<rect x="189.0" y="76.2" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="210.6" y="85.8" font-size="8.0" text-anchor="middle" fill="#222222">Pipeline</text>
+<rect x="311.4" y="148.9" width="47.6" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="335.2" y="158.4" font-size="8.0" text-anchor="middle" fill="#222222">Read-only</text>
+<rect x="384.0" y="148.9" width="78.4" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="423.2" y="158.4" font-size="8.0" text-anchor="middle" fill="#222222">Registry setting</text>
+<rect x="338.0" y="0.0" width="43.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="359.6" y="9.5" font-size="8.0" text-anchor="middle" fill="#222222">Pipeline</text>
+<rect x="689.6" y="76.2" width="38.8" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="709.0" y="85.8" font-size="8.0" text-anchor="middle" fill="#222222">Restore</text>
+<rect x="247.2" y="19.0" width="216.9" height="13.2" fill="#FFFFFF"/>
+<text x="249.2" y="29.0" font-size="9.0" text-anchor="start" fill="#424242">Rebuilt test environment · Separate account</text>
+<g class="diagram-legend">
+<rect x="20.0" y="285.5" width="26.0" height="14.0" rx="6" ry="6" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="51.0" y="295.5" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<path d="M 106.6,289.0 L 106.6,296.0 A 13.0,3.5 0 0 0 132.6,296.0 L 132.6,289.0 Z" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<ellipse cx="119.6" cy="289.0" rx="13.0" ry="3.5" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="137.6" y="295.5" font-size="8.0" text-anchor="start" fill="#444444">Database</text>
+<rect x="188.8" y="286.5" width="26.0" height="12.0" fill="none" stroke="#424242" stroke-width="1.25"/>
+<text x="219.8" y="295.5" font-size="8.0" text-anchor="start" fill="#444444">Deployment node</text>
+<line x1="301.8" y1="292.5" x2="327.8" y2="292.5" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="327.8,292.5 319.8,296.5 319.8,288.5" fill="#424242"/>
+<text x="332.8" y="295.5" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>
